@@ -153,7 +153,7 @@ export default function RootLayout() {
 
   useEffect(() => {
     // Kickstart the stores
-    const memListener = AppState.addEventListener('memoryWarning', (_s) => {
+    const memListener = AppState.addEventListener('memoryWarning', () => {
       Image.clearMemoryCache();
     });
 
