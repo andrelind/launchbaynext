@@ -1,14 +1,43 @@
 import { Feather } from '@expo/vector-icons';
 import React, { FC, ReactElement, useCallback, useRef } from 'react';
-import {
-  Animated,
-  StyleSheet,
-  TouchableOpacity,
-  View,
-  ViewStyle,
-} from 'react-native';
-import { RectButton, Swipeable } from 'react-native-gesture-handler';
+import { StyleSheet, TouchableOpacity, View, ViewStyle } from 'react-native';
+import { RectButton } from 'react-native-gesture-handler';
+import Swipeable, {
+  SwipeableMethods,
+  SwipeDirection,
+} from 'react-native-gesture-handler/ReanimatedSwipeable';
+import Animated, {
+  interpolate,
+  SharedValue,
+  useAnimatedStyle,
+} from 'react-native-reanimated';
 import { blue, red } from '../theme';
+
+type ActionProps = {
+  color: string;
+  x: number;
+  progress: SharedValue<number>;
+  onPress: () => void;
+  children: ReactElement;
+};
+
+const SwipeAction: FC<ActionProps> = ({ color, x, progress, onPress, children }) => {
+  const animatedStyle = useAnimatedStyle(() => ({
+    opacity: progress.value,
+    transform: [{ translateX: interpolate(progress.value, [0, 1], [x, 0]) }],
+  }));
+
+  return (
+    <Animated.View style={[styles.actionWrapper, animatedStyle]}>
+      <RectButton
+        style={[styles.action, { backgroundColor: color }]}
+        onPress={onPress}
+      >
+        {children}
+      </RectButton>
+    </Animated.View>
+  );
+};
 
 type Props = {
   style?: ViewStyle;
@@ -29,66 +58,24 @@ export const SwipeComponent: FC<Props> = ({
   onLeftAction,
   onRightAction,
 }) => {
-  const swiper = useRef<Swipeable>(null);
+  const swiper = useRef<SwipeableMethods>(null);
 
   const [isSwiping, setIsSwiping] = React.useState(false);
 
-  const renderAction = (
-    text: ReactElement,
-    color: string,
-    x: number,
-    progress: Animated.AnimatedInterpolation<number>,
-    fn: () => void
-  ) => {
-    const trans = progress.interpolate({
-      inputRange: [0, 1],
-      outputRange: [x, 0],
-    });
-    const opacity = progress.interpolate({
-      inputRange: [0, 1],
-      outputRange: [0, 1],
-    });
-
-    return (
-      <Animated.View
-        // eslint-disable-next-line react-native/no-inline-styles
-        style={{
-          flex: 1,
-          transform: [{ translateX: trans }],
-          opacity,
-        }}
-      >
-        <RectButton
-          style={[styles.action, { backgroundColor: color }]}
-          onPress={fn}
-        >
-          {text}
-        </RectButton>
-      </Animated.View>
-    );
-  };
-
   const renderLeftActions = useCallback(
-    (
-      progress: Animated.AnimatedInterpolation<number>,
-      _dragAnimatedValue: Animated.AnimatedInterpolation<number>
-    ) => {
+    (progress: SharedValue<number>) => {
       if (!onLeftAction) {
         return null;
       }
       return (
         <View style={styles.buttonWrapper}>
-          {renderAction(
-            showFlip ? (
+          <SwipeAction color={blue} x={-64} progress={progress} onPress={onLeftAction}>
+            {showFlip ? (
               <Feather name="rotate-cw" color={'white'} size={24} />
             ) : (
               <Feather name="copy" color={'white'} size={24} />
-            ),
-            blue,
-            -64,
-            progress,
-            onLeftAction
-          )}
+            )}
+          </SwipeAction>
         </View>
       );
     },
@@ -105,22 +92,15 @@ export const SwipeComponent: FC<Props> = ({
   }, [onLeftAction]);
 
   const renderRightActions = useCallback(
-    (
-      progress: Animated.AnimatedInterpolation<number>,
-      _dragAnimatedValue: Animated.AnimatedInterpolation<number>
-    ) => {
+    (progress: SharedValue<number>) => {
       if (!onRightAction) {
         return null;
       }
       return (
         <View style={styles.buttonWrapper}>
-          {renderAction(
-            <Feather name="trash" color={'white'} size={24} />,
-            red,
-            64,
-            progress,
-            onRightAction
-          )}
+          <SwipeAction color={red} x={64} progress={progress} onPress={onRightAction}>
+            <Feather name="trash" color={'white'} size={24} />
+          </SwipeAction>
         </View>
       );
     },
@@ -147,7 +127,7 @@ export const SwipeComponent: FC<Props> = ({
       onSwipeableWillOpen={() => setIsSwiping(true)}
       onSwipeableWillClose={() => setIsSwiping(false)}
       onSwipeableOpen={(direction) => {
-        direction === 'left' ? onLeftOpen() : onRightOpen();
+        direction === SwipeDirection.LEFT ? onLeftOpen() : onRightOpen();
       }}
       onSwipeableOpenStartDrag={() => {
         setIsSwiping(true);
@@ -169,6 +149,7 @@ export const SwipeComponent: FC<Props> = ({
 
 const styles = StyleSheet.create({
   container: { flex: 1 },
+  actionWrapper: { flex: 1 },
   action: {
     alignItems: 'center',
     flex: 1,
