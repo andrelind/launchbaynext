@@ -250,9 +250,13 @@ Use:
 
 After updating, verify generated changes in `packages/core/src/assets` before committing.
 
-To sync a Legacy release into the live database, run this from `apps/web`. Without `--apply` it connects read-only and only writes the report. Only fields upstream changed since the last synced release are touched, hand edits are kept and listed, and new, removed and renamed rows are only reported:
+To sync an upstream release into the live database (Legacy: `SogeMoge/xwing-data2-legacy`, XWA: `gregkash16/xwing-data2`), run this from `apps/web`. Without `--apply` it connects read-only and only writes the report. Only fields upstream changed since the last synced release are touched, hand edits are kept and listed, and new, removed and renamed rows are only reported:
 
 ```bash
 bun run sync:legacy --ref 3.13.0 --out report.md
 bun run sync:legacy --ref 3.13.0 --out report.md --apply
+bun run sync:xwa --ref 4.0 --out report.md
+bun run sync:xwa --ref 4.0 --out report.md --apply
 ```
+
+The first apply for a ruleset has no previous release to compare against (`GameDataVersions.UpstreamVersion` is empty), so it needs `--baseline`. That takes every upstream change over the live values and overwrites hand edits, so read the dry-run report first.

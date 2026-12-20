@@ -1,5 +1,5 @@
 /**
- * One-off: applies what sync-legacy.ts only reports for Legacy 3.12.0.
+ * One-off: applies what sync-upstream.ts only reports for Legacy 3.12.0.
  *
  * - Adds the condition liberated-wat1, which tarfful-wat1 already references.
  * - Adds the pilot enricpryde-wat1 to the existing upsilonclassshuttle ship, with a new manifest ID.

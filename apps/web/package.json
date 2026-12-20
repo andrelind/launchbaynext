@@ -10,7 +10,8 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:seed": "bun run src/server/scripts/seed.ts",
-    "sync:legacy": "bun run src/server/scripts/sync-legacy.ts"
+    "sync:legacy": "bun run src/server/scripts/sync-upstream.ts --ruleset legacy",
+    "sync:xwa": "bun run src/server/scripts/sync-upstream.ts --ruleset xwa"
   },
   "dependencies": {
     "@headlessui/react": "^1.7.19",

@@ -1,0 +1,10931 @@
+# xwa sync: 4.0 (manifest 3.9.2), applied
+
+Compared against nothing, this is the baseline sync. Existing images are kept, upstream images only fill empty values.
+
+## To apply
+
+| Field | Real | Cosmetic |
+|---|---|---|
+| condition Image | 12 | 0 |
+| pilot Ability | 7 | 0 |
+| pilot Charges | 14 | 0 |
+| pilot Cost | 708 | 0 |
+| pilot Engagement | 2 | 0 |
+| pilot Force | 1 | 0 |
+| pilot Initiative | 8 | 0 |
+| pilot Keywords | 6 | 0 |
+| pilot Limited | 7 | 0 |
+| pilot Loadout | 527 | 0 |
+| pilot PilotStats | 17 | 0 |
+| pilot ShipAbility | 362 | 2 |
+| pilot ShipActions | 6 | 0 |
+| pilot Slots | 563 | 0 |
+| pilot Standard | 80 | 0 |
+| pilot StandardLoadout | 17 | 0 |
+| pilot Text | 9 | 0 |
+| ship Actions | 12 | 0 |
+| ship Dial | 3 | 0 |
+| ship DialCodes | 106 | 0 |
+| ship Name | 4 | 0 |
+| ship Stats | 13 | 0 |
+| upgrade Cost | 113 | 0 |
+| upgrade Extended | 7 | 0 |
+| upgrade Limited | 25 | 0 |
+| upgrade Restrictions | 23 | 0 |
+| upgrade Sides[].ability | 104 | 5 |
+| upgrade Sides[].attack | 8 | 0 |
+| upgrade Sides[].charges | 3 | 0 |
+| upgrade Sides[].conditions | 1 | 0 |
+| upgrade Sides[].device | 10 | 0 |
+| upgrade Sides[].grants | 25 | 0 |
+| upgrade Sides[].restrictions | 1 | 0 |
+| upgrade Sides[].shipAbility | 4 | 0 |
+| upgrade Sides[].slots | 5 | 0 |
+| upgrade Sides[].text | 1 | 0 |
+| upgrade Sides[].title | 13 | 1 |
+| upgrade Standard | 29 | 0 |
+| upgrade Standarized | 4 | 0 |
+
+## Problems
+
+None
+
+## New upstream, not in the live database (not applied)
+
+- pilot firstorder/cerrafellian-sl (cost 8)
+- pilot firstorder/gideonhask-sl (cost 13)
+- condition guarded
+- condition trialsofthedarksaber
+- condition primedforspeed
+- condition brokentrust
+- condition sickeningmaneuver
+
+## In the live database, not upstream (never deleted)
+
+- ship galacticrepublic/gozanticlasscruiser
+- ship resistance/cr90corelliancorvette
+- ship resistance/btanr2wywing
+- pilot firstorder/cerrafellian-epicsl
+- pilot firstorder/tamararyvora-legendsandrelics
+- pilot galacticrepublic/quinlanvos-legendsandrelics
+- pilot galacticrepublic/ursawren-legendsandrelics
+- pilot rebelalliance/herasyndulla-legendsandrelics
+- pilot resistance/leiaorgana-epicsl
+- pilot resistance/kazudaxiono-legendsandrelics
+- pilot resistance/zoriibliss-wartime
+- pilot resistance/tezanasz-wartime
+- pilot resistance/wilsateshlo-wartime
+- pilot resistance/shasazaro-wartime
+- pilot resistance/legafossang-wartime
+- pilot resistance/aftabackbar-wartime
+- pilot resistance/coruskapellim-wartime
+- pilot resistance/caithrenalli-wartime
+- pilot resistance/newrepublicpatrol-wartime
+- pilot resistance/kijimispicerunner-wartime
+- pilot separatistalliance/disl9b2-legendsandrelics
+- pilot scumandvillainy/thweek-legendsandrelics
+- pilot galacticempire/carnorjax-legendsandrelics
+- pilot rebelalliance/raymusantilles-epicsl-rebelalliance
+- pilot firstorder/gideonhask-epicsl
+- pilot galacticrepublic/raymusantilles-epicsl-galacticrepublic
+- pilot galacticrepublic/wezsynat-epicsl
+- upgrade crew/bailorgana-epicsl
+- upgrade astromech/modifiedr4punit-legendsandrelics
+- upgrade astromech/flightassistastromech-legendsandrelics
+- upgrade cannon/precisiontunedcannons-legendsandrelics
+- upgrade cargo/illegalcountermeasures-epicsl
+- upgrade cargo/secretprovisions-epicsl
+- upgrade cargo/endlesshordes-epicsl
+- upgrade command/initforthemoney
+- upgrade command/asajjventress
+- upgrade command/generalgrievous-command
+- upgrade command/hondoohnaka-command
+- upgrade configuration/graviticwell-legendsandrelics
+- upgrade configuration/wingedreversal-legendsandrelics
+- upgrade crew/ga75-epicsl
+- upgrade crew/agentterex-epicsl
+- upgrade crew/protectorategleb-epicsl
+- upgrade crew/leebo
+- upgrade crew/leiaorgana-epicsl
+- upgrade crew/c3po-epicsl
+- upgrade crew/r2d2-epicsl
+- upgrade crew/thrawn-epicsl
+- upgrade crew/caijvanda-epicsl
+- upgrade crew/azmorigan-epicsl
+- upgrade crew/niennunb-epicsl
+- upgrade crew/urcosfurdam-epicsl
+- upgrade crew/clonecommandercody-epicsl
+- upgrade crew/aqseriesbattledroids-epicsl
+- upgrade crew/bobafett-crew
+- upgrade crew/maul-doublecrew
+- upgrade crew/fennecshand-legendsandrelics
+- upgrade crew/captive-legendsandrelics
+- upgrade crew/ursawren-crew-rebel
+- upgrade crew/landocalrissian-crew-rebel
+- upgrade crew/sabinewren-crew
+- upgrade crew/garsaxon-crew
+- upgrade crew/ahsokatano-legendsandrelics
+- upgrade crew/ursawren-rebel-crew
+- upgrade forcepower/roilinganger-legendsandrelics
+- upgrade gunner/hansolo-rebel
+- upgrade gunner/wedgeantilles-legendsandrelics
+- upgrade hardpoint/pointdefensebattery-epicsl
+- upgrade hardpoint/turbolaserbattery-epicsl
+- upgrade hardpoint/planetaryionbombardment-epicsl
+- upgrade hardpoint/twinmissilelauncher-epicsl
+- upgrade hardpoint/heavylasercannonturret-epicsl
+- upgrade hardpoint/tractortentacles-epicsl
+- upgrade hardpoint/drillbeak-epicsl
+- upgrade hardpoint/modifieddorsalturret-epicsl
+- upgrade hardpoint/ioncannonbattery-epicsl
+- upgrade missile/seekermissiles-legendsandrelics
+- upgrade talent/mandaloriantactics-evacuationofdqar
+- upgrade modification/retrofittedautothrusters-legendsandrelics
+- upgrade modification/targetingmatrix-legendsandrelics
+- upgrade tacticalrelay/tx25-epicsl
+- upgrade sensor/blindspottargeter-legendsandrelics
+- upgrade talent/efficientprocessing
+- upgrade talent/mercenary
+- upgrade talent/crimelord-evacuationofdqar
+- upgrade talent/persistanttracker-armedanddangerous
+- upgrade talent/fanatical-epicsl
+- upgrade talent/bornforthis-epicsl
+- upgrade team/infernosquad-epicsl
+- upgrade team/jinatasecurityforces-epicsl
+- upgrade tech/synchronizedhandling-evacuationofdqar
+- upgrade tech/tsj1atargetingcomputer-legendsandrelics
+- upgrade tech/targetingrelay-legendsandrelics
+- upgrade title/corvus-epicsl
+- upgrade title/bloodcrow-epicsl
+- upgrade title/nautolansrevenge-epicsl
+- upgrade title/brokenhorn-epicsl
+- upgrade title/tantiveiv-epicsl
+- upgrade title/tantiveiv-epicsl-resistance
+- upgrade title/hosnianlament-epicsl
+- upgrade title/precursor-epicsl
+- upgrade title/malefactor-epicsl
+- upgrade title/tantiveiv-epicsl-galacticrepublic
+- upgrade title/spectreofnayr-epicsl
+- upgrade title/trident-epicsl
+- upgrade title/alpharevue-epicsl
+- upgrade turret/burstlaserturret-legendsandrelics
+- upgrade crew/zoriibliss-legendsandrelics
+- upgrade talent/partinggift-legendsandrelics
+- upgrade modification/automatedloaders-legendsandrelics
+- upgrade missile/seekermissiles
+- upgrade command/sabinewren-command
+- upgrade crew/thrawn-legendsandrelics
+- upgrade astromech/unhingedastromech-legendsandrelics
+- upgrade astromech/r7t1-legendsandrelics
+
+## Possible renames (not applied)
+
+None
+
+## Conflicts: changed upstream and edited here (not applied)
+
+None
+
+## Hand edits kept: upstream didn't change these
+
+None
+
+## Skipped on purpose
+
+None
+
+## Cleared: upstream has no value (not applied)
+
+- **pilot rebelalliance/bladesquadronveteran** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/bluesquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/kashyyykdefender** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/goldsquadronveteran** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/graysquadronbomber** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/wardensquadronpilot** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/knavesquadronescort** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/roguesquadronescort** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/rebelscout** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/outerrimsmuggler** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/hansolo-battleofyavin** `Charges` (last edited 2026-05-31)
+  - live: {"value":4,"recovers":0}
+  - upstream: null
+- **pilot rebelalliance/greensquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/phoenixsquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/bluesquadronescort** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/cavernangelszealot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/redsquadronveteran** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/bluesquadronscout** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/partisanrenegade** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/lothalrebel** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/wildspacefringer** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/leebo-swz103-rebelalliance** `PilotStats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":3},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+  - upstream: null
+- **pilot rebelalliance/dashrendar-swz103-rebelalliance** `PilotStats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":3},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+  - upstream: null
+- **pilot rebelalliance/leebo-swz103-sl-rebelalliance** `PilotStats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":3},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+  - upstream: null
+- **pilot rebelalliance/dashrendar-swz103-sl-rebelalliance** `PilotStats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":3},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+  - upstream: null
+- **pilot rebelalliance/banditsquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot rebelalliance/talasquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/crymorahgoon** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/hiredgun** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/amaxinewarrior** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/jinatasecurityofficer** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/freightercaptain** `Caption` (last edited 2026-06-08)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/freightercaptain** `Restricted` (last edited 2026-06-08)
+  - live: 1
+  - upstream: null
+- **pilot scumandvillainy/skullsquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/zealousrecruit** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/bountyhunter** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/gandfindsman** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/shadowcollectiveoperator** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/spicerunner** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/contractedscout** `Caption` (last edited 2026-06-08)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/contractedscout** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **pilot scumandvillainy/blacksunace** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/cartelmarauder** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/shadowporthunter** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/cartelexecutioner** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/cartelspacer** `Caption` (last edited 2026-06-08)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/cartelspacer** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **pilot scumandvillainy/tansariipointveteran** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/miningguildsurveyor** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/miningguildsentry** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/jakkugunrunner** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/outerrimhunter** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/lokrevenant** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/outerrimenforcer** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/blacksunassassin** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/blacksunenforcer** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/trandoshanslaver** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/leebo-swz103-sl-scumandvillainy** `PilotStats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":3},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+  - upstream: null
+- **pilot scumandvillainy/dashrendar-swz103-sl-scumandvillainy** `PilotStats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":3},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+  - upstream: null
+- **pilot scumandvillainy/binayrepirate** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot scumandvillainy/blacksunsoldier** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/nusquadronpilot** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/rhosquadronpilot** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/imperialsupercommando** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/omicrongrouppilot** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/baronoftheempire** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/inquisitor** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/stormsquadronace** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/tempestsquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/alphasquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/sabersquadronace** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/scarifbasepilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/deltasquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/onyxsquadronace** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/coloneljendon-battleoverendor** `Charges` (last edited 2026-05-31)
+  - live: {"value":2,"recovers":0}
+  - upstream: null
+- **pilot galacticempire/onyxsquadronscout** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/sienarspecialist** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/cutlasssquadronpilot** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/academypilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/blacksquadronace** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/obsidiansquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/backstabber-battleofyavin** `Charges` (last edited 2026-05-31)
+  - live: {"value":1,"recovers":1}
+  - upstream: null
+- **pilot galacticempire/imdaartestpilot** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/sigmasquadronace** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/gammasquadronace** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/scimitarsquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/blacksquadronscout** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/planetarysentinel** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/patrolleader** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/caridaacademycadet** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticempire/onyxsquadronsentry** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot resistance/cobaltsquadronbomber** `Caption` (last edited 2026-06-09)
+  - live: 
+  - upstream: null
+- **pilot resistance/resistancesympathizer** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot resistance/greensquadronexpert** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot resistance/bluesquadronrecruit** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot resistance/bluesquadronrookie** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot resistance/redsquadronexpert** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot resistance/blacksquadronace-t70xwing** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot resistance/logisticsdivisionpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot resistance/colossusstationmechanic** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/firstorderprovocateur** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/omegasquadronace** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/zetasquadronpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/epsilonsquadroncadet** `Caption` (last edited 2026-06-08)
+  - live: 
+  - upstream: null
+- **pilot firstorder/epsilonsquadroncadet** `Restricted` (last edited 2026-06-08)
+  - live: 4
+  - upstream: null
+- **pilot firstorder/omegasquadronexpert** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/zetasquadronsurvivor** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/firstordertestpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/sienarjaemusengineer** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/firstordercourier** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot firstorder/dread** `Text` (last edited 2026-05-31)
+  - live: ???
+  - upstream: null
+- **pilot firstorder/firstordercadet** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/sienarjaemustestpilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/nightfall** `Text` (last edited 2026-05-31)
+  - live: ???
+  - upstream: null
+- **pilot firstorder/whirlwind** `Text` (last edited 2026-05-31)
+  - live: ???
+  - upstream: null
+- **pilot firstorder/709thlegionace** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot firstorder/redfuryzealot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/tradefederationdrone** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/separatistdrone** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/feethanottrawautopilot** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/skakoanace** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/darkcourier** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/technounionbomber** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/separatistbomber** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/stalgasinhiveguard** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/petranakiarenaace** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/separatistinterceptor** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/colicoidinterceptor** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/baktoiddrone** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/separatistpredator** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/separatistracketeer** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot separatistalliance/magnaguardexecutioner** `Caption` (last edited 2026-08-17)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/104thbattalionpilot** `Caption` (last edited 2026-06-08)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/104thbattalionpilot** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **pilot galacticrepublic/squadsevenveteran** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/jediknight** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/jediknight-delta7baethersprite** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/bluesquadronprotector** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/goldsquadrontrooper** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/bravoflightofficer** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/shadowsquadronveteran** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/redsquadronbomber** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/jedigeneral** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/wilhufftarkin** `Keywords` (last edited 2026-06-02)
+  - live: ["TIE"]
+  - upstream: null
+- **pilot galacticrepublic/shadowsquadronescort** `Caption` (last edited 2026-06-02)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/loyalistvolunteer** `Caption` (last edited 2026-08-11)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/loyalistvolunteer** `Keywords` (last edited 2026-08-11)
+  - live: ["TIE"]
+  - upstream: null
+- **pilot galacticrepublic/transgalmegcontrollink** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/7thskycorpspilot** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **pilot galacticrepublic/reapersquadronscout** `Caption` (last edited 2026-05-31)
+  - live: 
+  - upstream: null
+- **upgrade astromech/q7astromech** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade cannon/autoblasters** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **upgrade cannon/underslungblastercannon** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["resistance"]},{"keywords":["X-wing"]}]
+  - upstream: null
+- **upgrade cannon/precisiontunedcannons-battleoverendor** `Sides[0].charges` (last edited 2026-05-31)
+  - live: {"value":2,"recovers":1}
+  - upstream: none
+- **upgrade command/agentoftheempire** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 732
+  - upstream: none
+- **upgrade command/dreadnoughthunter** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 735
+  - upstream: none
+- **upgrade command/firstorderelite** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 733
+  - upstream: none
+- **upgrade command/veteranwingleader** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 734
+  - upstream: none
+- **upgrade command/admiralozzel** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 724
+  - upstream: none
+- **upgrade command/azmorigan** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 725
+  - upstream: none
+- **upgrade command/captainneeda** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 726
+  - upstream: none
+- **upgrade command/carlistrieekan** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 728
+  - upstream: none
+- **upgrade command/jandodonna** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 729
+  - upstream: none
+- **upgrade command/raymusantilles** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 730
+  - upstream: none
+- **upgrade command/stalwartcaptain** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 731
+  - upstream: none
+- **upgrade command/strategiccommander** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 727
+  - upstream: none
+- **upgrade command/jedicommander** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 835
+  - upstream: none
+- **upgrade command/jedicommander** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 834
+  - upstream: none
+- **upgrade command/b6bladewingprototype-command** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 903
+  - upstream: none
+- **upgrade command/b6bladewingprototype-command** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Gunner","value":1}]
+  - upstream: none
+- **upgrade command/bounty** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 905
+  - upstream: none
+- **upgrade command/bounty** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 904
+  - upstream: none
+- **upgrade command/phoenixsquadron** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 909
+  - upstream: none
+- **upgrade command/phoenixsquadron** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 908
+  - upstream: none
+- **upgrade command/shadowwing** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 911
+  - upstream: none
+- **upgrade command/shadowwing** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 910
+  - upstream: none
+- **upgrade command/skystrikeacademyclass** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 913
+  - upstream: none
+- **upgrade command/skystrikeacademyclass** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 912
+  - upstream: none
+- **upgrade command/initforthemoneyrebellion** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 907
+  - upstream: none
+- **upgrade command/initforthemoneyrebellion** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 906
+  - upstream: none
+- **upgrade command/martuuk** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 930
+  - upstream: none
+- **upgrade command/rifftamson** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 931
+  - upstream: none
+- **upgrade command/zealouscaptain** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 932
+  - upstream: none
+- **upgrade command/combatboardingtube** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade configuration/integratedsfoils** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 486
+  - upstream: none
+- **upgrade configuration/integratedsfoils** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 487
+  - upstream: none
+- **upgrade configuration/os1arsenalloadout** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 350
+  - upstream: none
+- **upgrade configuration/pivotwing** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 332
+  - upstream: none
+- **upgrade configuration/pivotwing** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 331
+  - upstream: none
+- **upgrade configuration/swivelwing** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade configuration/swivelwing** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade configuration/servomotorsfoils** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 334
+  - upstream: none
+- **upgrade configuration/servomotorsfoils** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 333
+  - upstream: none
+- **upgrade configuration/xg1assaultconfiguration** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 351
+  - upstream: none
+- **upgrade configuration/grapplingstruts** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 555
+  - upstream: none
+- **upgrade configuration/grapplingstruts** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 535
+  - upstream: none
+- **upgrade configuration/delta7b** `Cost` (last edited 2026-06-08)
+  - live: {"value":0}
+  - upstream: null
+- **upgrade configuration/delta7b** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 548
+  - upstream: none
+- **upgrade configuration/calibratedlasertargeting** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 549
+  - upstream: none
+- **upgrade configuration/landingstruts** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 594
+  - upstream: none
+- **upgrade configuration/landingstruts** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 595
+  - upstream: none
+- **upgrade configuration/corsairrefit** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["croccruiser"]}]
+  - upstream: null
+- **upgrade configuration/corsairrefit** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 780
+  - upstream: none
+- **upgrade configuration/stabilizedsfoils** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["asf01bwing"]}]
+  - upstream: null
+- **upgrade configuration/stabilizedsfoils** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 646
+  - upstream: none
+- **upgrade configuration/stabilizedsfoils** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 645
+  - upstream: none
+- **upgrade configuration/repulsorliftstabilizers** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["hmpdroidgunship"]}]
+  - upstream: null
+- **upgrade configuration/repulsorliftstabilizers** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 692
+  - upstream: none
+- **upgrade configuration/repulsorliftstabilizers** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 691
+  - upstream: none
+- **upgrade configuration/alpha3bbesh** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["nimbusclassvwing"]}]
+  - upstream: null
+- **upgrade configuration/alpha3bbesh** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 870
+  - upstream: none
+- **upgrade configuration/alpha3bbesh** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Device","value":1}]
+  - upstream: none
+- **upgrade configuration/alpha3eesk** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["nimbusclassvwing"]}]
+  - upstream: null
+- **upgrade configuration/alpha3eesk** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 871
+  - upstream: none
+- **upgrade configuration/interceptbooster** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["droidtrifighter"]}]
+  - upstream: null
+- **upgrade configuration/interceptbooster** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 873
+  - upstream: none
+- **upgrade configuration/interceptbooster** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 872
+  - upstream: none
+- **upgrade configuration/maneuverassistmgk300** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["tierbheavy"]}]
+  - upstream: null
+- **upgrade configuration/maneuverassistmgk300** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 722
+  - upstream: none
+- **upgrade configuration/targetassistmgk300** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["tierbheavy"]}]
+  - upstream: null
+- **upgrade configuration/targetassistmgk300** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 723
+  - upstream: none
+- **upgrade configuration/sensitivecontrols** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 924
+  - upstream: none
+- **upgrade configuration/tiedefenderelite** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 925
+  - upstream: none
+- **upgrade configuration/vectoredcannonsrz1** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 926
+  - upstream: none
+- **upgrade configuration/wartimeloadout** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 929
+  - upstream: none
+- **upgrade configuration/enhancedjammingsuite** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 933
+  - upstream: none
+- **upgrade crew/chopper-crew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 307
+  - upstream: none
+- **upgrade crew/zeborrelios** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 318
+  - upstream: none
+- **upgrade crew/000** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 352
+  - upstream: none
+- **upgrade crew/4lom** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 353
+  - upstream: none
+- **upgrade crew/admiralsloane** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 335
+  - upstream: none
+- **upgrade crew/agentkallus** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 336
+  - upstream: none
+- **upgrade crew/bazemalbus** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 303
+  - upstream: none
+- **upgrade crew/bobafett** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 354
+  - upstream: none
+- **upgrade crew/c3po** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 304
+  - upstream: none
+- **upgrade crew/cadbane** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 355
+  - upstream: none
+- **upgrade crew/captainphasma** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 465
+  - upstream: none
+- **upgrade crew/cassianandor** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 305
+  - upstream: none
+- **upgrade crew/chewbacca** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 306
+  - upstream: none
+- **upgrade crew/chewbacca-crew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 382
+  - upstream: none
+- **upgrade crew/cienaree** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 337
+  - upstream: none
+- **upgrade crew/cikatrovizago** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 356
+  - upstream: none
+- **upgrade crew/darthvader** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 338
+  - upstream: none
+- **upgrade crew/deathtroopers** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 339
+  - upstream: none
+- **upgrade crew/directorkrennic** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 340
+  - upstream: none
+- **upgrade crew/emperorpalpatine** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 341
+  - upstream: none
+- **upgrade crew/freelanceslicer** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 271
+  - upstream: none
+- **upgrade crew/generalhux** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 466
+  - upstream: none
+- **upgrade crew/gnkgonkdroid** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 272
+  - upstream: none
+- **upgrade crew/grandinquisitor** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 342
+  - upstream: none
+- **upgrade crew/grandmofftarkin** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 343
+  - upstream: none
+- **upgrade crew/herasyndulla** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 308
+  - upstream: none
+- **upgrade crew/ig88d** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 357
+  - upstream: none
+- **upgrade crew/isbslicer** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 344
+  - upstream: none
+- **upgrade crew/informant** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 273
+  - upstream: none
+- **upgrade crew/jabbathehutt** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 358
+  - upstream: none
+- **upgrade crew/jynerso** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 309
+  - upstream: none
+- **upgrade crew/kananjarrus** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 310
+  - upstream: none
+- **upgrade crew/ketsuonyo** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 359
+  - upstream: none
+- **upgrade crew/kyloren** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 467
+  - upstream: none
+- **upgrade crew/l337** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 384
+  - upstream: none
+- **upgrade crew/l337** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 383
+  - upstream: none
+- **upgrade crew/landocalrissian-crew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 385
+  - upstream: none
+- **upgrade crew/landocalrissian** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 311
+  - upstream: none
+- **upgrade crew/lattsrazzi** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 360
+  - upstream: none
+- **upgrade crew/leiaorgana** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 312
+  - upstream: none
+- **upgrade crew/magvayarro** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 313
+  - upstream: none
+- **upgrade crew/maul** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 361
+  - upstream: none
+- **upgrade crew/ministertua** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 345
+  - upstream: none
+- **upgrade crew/moffjerjerrod** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 346
+  - upstream: none
+- **upgrade crew/niennunb** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 314
+  - upstream: none
+- **upgrade crew/novicetechnician** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 274
+  - upstream: none
+- **upgrade crew/perceptivecopilot** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 275
+  - upstream: none
+- **upgrade crew/pettyofficerthanisson** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 468
+  - upstream: none
+- **upgrade crew/qira** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 387
+  - upstream: none
+- **upgrade crew/r2d2-crew** `Sides[0].ffg` (last edited 2026-09-29)
+  - live: 315
+  - upstream: none
+- **upgrade crew/sabinewren** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 316
+  - upstream: none
+- **upgrade crew/sawgerrera** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 317
+  - upstream: none
+- **upgrade crew/seasonednavigator** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 276
+  - upstream: none
+- **upgrade crew/seventhsister** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 347
+  - upstream: none
+- **upgrade crew/supremeleadersnoke** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 469
+  - upstream: none
+- **upgrade crew/tacticalofficer** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 277
+  - upstream: none
+- **upgrade crew/tobiasbeckett** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 386
+  - upstream: none
+- **upgrade crew/unkarplutt** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 362
+  - upstream: none
+- **upgrade crew/zuckuss** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 363
+  - upstream: none
+- **upgrade crew/c3po-crew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 472
+  - upstream: none
+- **upgrade crew/hansolo-crew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 474
+  - upstream: none
+- **upgrade crew/chewbacca-crew-swz19** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 473
+  - upstream: none
+- **upgrade crew/rosetico** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 475
+  - upstream: none
+- **upgrade crew/chancellorpalpatine** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 556
+  - upstream: none
+- **upgrade crew/chancellorpalpatine** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 538
+  - upstream: none
+- **upgrade crew/countdooku** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 539
+  - upstream: none
+- **upgrade crew/generalgrievous** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 540
+  - upstream: none
+- **upgrade crew/amilynholdo** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 581
+  - upstream: none
+- **upgrade crew/ga97** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 582
+  - upstream: none
+- **upgrade crew/kaydelconnix** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 583
+  - upstream: none
+- **upgrade crew/korrsella** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 584
+  - upstream: none
+- **upgrade crew/larmadacy** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 585
+  - upstream: none
+- **upgrade crew/leiaorgana-resistance** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 586
+  - upstream: none
+- **upgrade crew/pz4co** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 587
+  - upstream: none
+- **upgrade crew/c3po-republic** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 616
+  - upstream: none
+- **upgrade crew/aaylasecura** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade crew/aaylasecura** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 675
+  - upstream: none
+- **upgrade crew/agentterex** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["firstorder"]}]
+  - upstream: null
+- **upgrade crew/agentterex** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 686
+  - upstream: none
+- **upgrade crew/agentterex** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 685
+  - upstream: none
+- **upgrade crew/k2so** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["rebelalliance"]}]
+  - upstream: null
+- **upgrade crew/k2so** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 647
+  - upstream: none
+- **upgrade crew/plokoon** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade crew/plokoon** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 677
+  - upstream: none
+- **upgrade crew/torynfarr** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["rebelalliance"]},{"baseSizes":["Huge"]}]
+  - upstream: null
+- **upgrade crew/torynfarr** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 760
+  - upstream: none
+- **upgrade crew/kitfisto** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade crew/kitfisto** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 676
+  - upstream: none
+- **upgrade crew/yoda** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade crew/yoda** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 678
+  - upstream: none
+- **upgrade crew/fives** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade crew/fives** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 679
+  - upstream: none
+- **upgrade crew/wolfpack** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade crew/wolfpack** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 680
+  - upstream: none
+- **upgrade crew/commandermalarus** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["firstorder"]}]
+  - upstream: null
+- **upgrade crew/commandermalarus** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 684
+  - upstream: none
+- **upgrade crew/commandermalarus** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 683
+  - upstream: none
+- **upgrade crew/ghostcompany** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]},{"action":{"type":"Rotate Arc"}}]
+  - upstream: null
+- **upgrade crew/ghostcompany** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 681
+  - upstream: none
+- **upgrade crew/commanderpyre** `Restrictions` (last edited 2026-06-08)
+  - live: [{"factions":["firstorder"]}]
+  - upstream: null
+- **upgrade crew/commanderpyre** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 687
+  - upstream: none
+- **upgrade crew/hondoohnaka** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 853
+  - upstream: none
+- **upgrade crew/jangofett** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 854
+  - upstream: none
+- **upgrade crew/zamwesell** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 856
+  - upstream: none
+- **upgrade crew/gamutkey** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 919
+  - upstream: none
+- **upgrade crew/protectorategleb** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 920
+  - upstream: none
+- **upgrade crew/themandalorian** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/thechild** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/ig11** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/ig11** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/ig11** `Sides[1].grants` (last edited 2026-05-31)
+  - live: [{"value":1,"action":{"type":"Calculate","difficulty":"White"}}]
+  - upstream: none
+- **upgrade crew/greefkarga** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/kuiil** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/pelimotto** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/primeministeralmec** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/primeministeralmec** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/rookkast** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/obiwankenobi** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/bokatankryze** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/bokatankryze-rebel-scum** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/korkiekryze** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/satinekryze** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/talmerrik** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: -1
+  - upstream: none
+- **upgrade crew/savageopress** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/garsaxon** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/previzsla** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/tristanwren** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/ursawren** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/captainhark** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/ahsokatano-crew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/maul-crew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/clanwrencommandos** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/imperialsupercommandos** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/mandaloriansupercommandos** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/niteowlcommandos** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade crew/deathwatchcommandos** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade device/bombletgenerator** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 392
+  - upstream: none
+- **upgrade device/blazerbomb** `Sides[0].ffg` (last edited 2026-12-16)
+  - live: 864
+  - upstream: none
+- **upgrade device/connernets** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 393
+  - upstream: none
+- **upgrade device/protonbombs** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 394
+  - upstream: none
+- **upgrade device/proximitymines** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **upgrade device/proximitymines** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 395
+  - upstream: none
+- **upgrade device/seismiccharges** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 396
+  - upstream: none
+- **upgrade device/drk1probedroids** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 541
+  - upstream: none
+- **upgrade device/electroprotonbomb** `Sides[0].ffg` (last edited 2026-06-18)
+  - live: 591
+  - upstream: none
+- **upgrade device/clustermines** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 648
+  - upstream: none
+- **upgrade device/ionbombs** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 649
+  - upstream: none
+- **upgrade device/concussionbombs** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 690
+  - upstream: none
+- **upgrade device/thermaldetonators** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 864
+  - upstream: none
+- **upgrade forcepower/heightenedperception** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 248
+  - upstream: none
+- **upgrade forcepower/instinctiveaim** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 249
+  - upstream: none
+- **upgrade forcepower/sense** `Restricted` (last edited 2026-06-08)
+  - live: 1
+  - upstream: null
+- **upgrade forcepower/sense** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 250
+  - upstream: none
+- **upgrade forcepower/supernaturalreflexes** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 251
+  - upstream: none
+- **upgrade forcepower/brilliantevasion** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 536
+  - upstream: none
+- **upgrade forcepower/hate** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 489
+  - upstream: none
+- **upgrade forcepower/predictiveshot** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 490
+  - upstream: none
+- **upgrade forcepower/battlemeditation** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **upgrade forcepower/battlemeditation** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 545
+  - upstream: none
+- **upgrade forcepower/foresight** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 613
+  - upstream: none
+- **upgrade forcepower/precognitivereflexes** `Restrictions` (last edited 2026-06-08)
+  - live: [{"baseSizes":["Small"]}]
+  - upstream: null
+- **upgrade forcepower/precognitivereflexes** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 614
+  - upstream: none
+- **upgrade forcepower/extrememaneuvers** `Restrictions` (last edited 2026-05-31)
+  - live: [{"baseSizes":["Small"]},{"action":{"type":"Boost"}}]
+  - upstream: null
+- **upgrade forcepower/extrememaneuvers** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 848
+  - upstream: none
+- **upgrade forcepower/compassion** `Restrictions` (last edited 2026-05-31)
+  - live: [{"sides":["light"]}]
+  - upstream: null
+- **upgrade forcepower/compassion** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 934
+  - upstream: none
+- **upgrade forcepower/malice** `Restrictions` (last edited 2026-05-31)
+  - live: [{"sides":["dark"]}]
+  - upstream: null
+- **upgrade forcepower/malice** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 935
+  - upstream: none
+- **upgrade forcepower/shatteringshot** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 936
+  - upstream: none
+- **upgrade forcepower/patience** `Restrictions` (last edited 2026-05-31)
+  - live: [{"sides":["light"]}]
+  - upstream: null
+- **upgrade forcepower/patience** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 849
+  - upstream: none
+- **upgrade gunner/agilegunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 388
+  - upstream: none
+- **upgrade gunner/bt1** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 365
+  - upstream: none
+- **upgrade gunner/bistan** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 319
+  - upstream: none
+- **upgrade gunner/bossk** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 364
+  - upstream: none
+- **upgrade gunner/dengar** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 366
+  - upstream: none
+- **upgrade gunner/ezrabridger** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 320
+  - upstream: none
+- **upgrade gunner/fifthbrother** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 348
+  - upstream: none
+- **upgrade gunner/greedo** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 367
+  - upstream: none
+- **upgrade gunner/hansolo** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 321
+  - upstream: none
+- **upgrade gunner/hansolo-gunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 389
+  - upstream: none
+- **upgrade gunner/hotshotgunner** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **upgrade gunner/hotshotgunner** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 278
+  - upstream: none
+- **upgrade gunner/lukeskywalker** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 322
+  - upstream: none
+- **upgrade gunner/skilledbombardier** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 279
+  - upstream: none
+- **upgrade gunner/specialforcesgunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 470
+  - upstream: none
+- **upgrade gunner/veterantailgunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 280
+  - upstream: none
+- **upgrade gunner/veteranturretgunner** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **upgrade gunner/veteranturretgunner** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 281
+  - upstream: none
+- **upgrade gunner/finn** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 476
+  - upstream: none
+- **upgrade gunner/paigetico** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 477
+  - upstream: none
+- **upgrade gunner/rey-gunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 478
+  - upstream: none
+- **upgrade gunner/seventhfleetgunner** `Sides[0].ffg` (last edited 2026-08-17)
+  - live: 553
+  - upstream: none
+- **upgrade gunner/clonecommandercody** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 552
+  - upstream: none
+- **upgrade gunner/ahsokatano** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade gunner/ahsokatano** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 615
+  - upstream: none
+- **upgrade gunner/clonecaptainrex** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic"]}]
+  - upstream: null
+- **upgrade gunner/clonecaptainrex** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 688
+  - upstream: none
+- **upgrade gunner/suppressivegunner** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **upgrade gunner/suppressivegunner** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 689
+  - upstream: none
+- **upgrade gunner/bobafett-gunner** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["separatistalliance","scumandvillainy"]}]
+  - upstream: null
+- **upgrade gunner/bobafett-gunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 857
+  - upstream: none
+- **upgrade gunner/weaponssystemsofficer** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 859
+  - upstream: none
+- **upgrade gunner/sabinewren-gunner** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["rebelalliance"]}]
+  - upstream: null
+- **upgrade gunner/sabinewren-gunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 921
+  - upstream: none
+- **upgrade gunner/dt798** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 940
+  - upstream: none
+- **upgrade gunner/firstorderordnancetech** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 937
+  - upstream: none
+- **upgrade gunner/garsaxon-gunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade gunner/tibersaxon** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade gunner/ursawren-gunner** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade gunner/migsmayfeld** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade hardpoint/ioncannonbattery** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 737
+  - upstream: none
+- **upgrade hardpoint/ioncannonbattery** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"value":1,"action":{"type":"Rotate Arc","difficulty":"White"}}]
+  - upstream: none
+- **upgrade hardpoint/ioncannonbattery** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 736
+  - upstream: none
+- **upgrade hardpoint/ordnancetubes** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 740
+  - upstream: none
+- **upgrade hardpoint/ordnancetubes** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 741
+  - upstream: none
+- **upgrade hardpoint/pointdefensebattery** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 742
+  - upstream: none
+- **upgrade hardpoint/pointdefensebattery** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 743
+  - upstream: none
+- **upgrade hardpoint/pointdefensebattery** `Sides[1].grants` (last edited 2026-05-31)
+  - live: [{"value":1,"action":{"type":"Rotate Arc","difficulty":"White"}}]
+  - upstream: none
+- **upgrade hardpoint/targetingbattery** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 738
+  - upstream: none
+- **upgrade hardpoint/targetingbattery** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 739
+  - upstream: none
+- **upgrade hardpoint/targetingbattery** `Sides[1].grants` (last edited 2026-05-31)
+  - live: [{"value":1,"action":{"type":"Rotate Arc","difficulty":"White"}}]
+  - upstream: none
+- **upgrade hardpoint/turbolaserbattery** `Restrictions` (last edited 2026-05-31)
+  - live: [{"stat":{"type":"energy","value":5}}]
+  - upstream: null
+- **upgrade hardpoint/turbolaserbattery** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 744
+  - upstream: none
+- **upgrade hardpoint/turbolaserbattery** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 745
+  - upstream: none
+- **upgrade hardpoint/turbolaserbattery** `Sides[1].grants` (last edited 2026-05-31)
+  - live: [{"value":1,"action":{"type":"Rotate Arc","difficulty":"White"}}]
+  - upstream: none
+- **upgrade hardpoint/tractortentacles** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 933
+  - upstream: none
+- **upgrade hardpoint/tractortentacles** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 934
+  - upstream: none
+- **upgrade hardpoint/protoncannonbattery** `Restrictions` (last edited 2026-05-31)
+  - live: [{"baseSizes":["Huge"]}]
+  - upstream: null
+- **upgrade hardpoint/protoncannonbattery** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 939
+  - upstream: none
+- **upgrade hardpoint/protoncannonbattery** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 940
+  - upstream: none
+- **upgrade hardpoint/enhancedpropulsion** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 937
+  - upstream: none
+- **upgrade hardpoint/enhancedpropulsion** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 938
+  - upstream: none
+- **upgrade hardpoint/drillbeak** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 935
+  - upstream: none
+- **upgrade hardpoint/drillbeak** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 936
+  - upstream: none
+- **upgrade hyperdrive/syliure31hyperdrive** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 850
+  - upstream: none
+- **upgrade illicit/cloakingdevice** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 286
+  - upstream: none
+- **upgrade illicit/contrabandcybernetics** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 287
+  - upstream: none
+- **upgrade illicit/deadmansswitch** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 288
+  - upstream: none
+- **upgrade illicit/feedbackarray** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 289
+  - upstream: none
+- **upgrade illicit/inertialdampeners** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 290
+  - upstream: none
+- **upgrade illicit/riggedcargochute** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 291
+  - upstream: none
+- **upgrade illicit/coaxiumhyperfuel** `Restrictions` (last edited 2026-05-31)
+  - live: [{"action":{"type":"SLAM"}}]
+  - upstream: null
+- **upgrade illicit/coaxiumhyperfuel** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 650
+  - upstream: none
+- **upgrade illicit/quickreleaselocks** `Restrictions` (last edited 2026-05-31)
+  - live: [{"baseSizes":["Huge"]}]
+  - upstream: null
+- **upgrade illicit/quickreleaselocks** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 753
+  - upstream: none
+- **upgrade illicit/saboteursmap** `Restrictions` (last edited 2026-05-31)
+  - live: [{"baseSizes":["Huge"]}]
+  - upstream: null
+- **upgrade illicit/saboteursmap** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 754
+  - upstream: none
+- **upgrade illicit/scannerbaffler** `Restrictions` (last edited 2026-05-31)
+  - live: [{"baseSizes":["Huge"]}]
+  - upstream: null
+- **upgrade illicit/scannerbaffler** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 755
+  - upstream: none
+- **upgrade illicit/falsetranspondercodes** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **upgrade illicit/falsetranspondercodes** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 877
+  - upstream: none
+- **upgrade illicit/babufrik** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 930
+  - upstream: none
+- **upgrade illicit/overtunedmodulators** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 931
+  - upstream: none
+- **upgrade illicit/trackingfob** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 931
+  - upstream: none
+- **upgrade illicit/hotshottailblaster** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade missile/barragerockets** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **upgrade missile/barragerockets** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 265
+  - upstream: none
+- **upgrade missile/clustermissiles** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 266
+  - upstream: none
+- **upgrade missile/concussionmissiles** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 267
+  - upstream: none
+- **upgrade missile/homingmissiles** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **upgrade missile/homingmissiles** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 268
+  - upstream: none
+- **upgrade missile/ionmissiles** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 269
+  - upstream: none
+- **upgrade missile/protonrockets** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **upgrade missile/protonrockets** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 270
+  - upstream: none
+- **upgrade missile/energyshellcharges** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 532
+  - upstream: none
+- **upgrade missile/discordmissiles** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 543
+  - upstream: none
+- **upgrade missile/diamondboronmissiles** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 580
+  - upstream: none
+- **upgrade missile/magpulsewarheads** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 651
+  - upstream: none
+- **upgrade missile/electrochaffmissiles** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 932
+  - upstream: none
+- **upgrade missile/electrochaffmissiles** `Sides[0].device` (last edited 2026-05-31)
+  - live: {"name":"Electro-Chaff Missile","type":"Remote","effect":"\n- While a ship is at range 0 of an electro-chaff cloud, it cannot be locked, jammed, or coordinated by other ships.\n- After a ship moves through or overlaps an electro-chaff cloud, it skips its perform action step, then it gains one jam token and breaks all locks on it.\n- While a ship defends, if the attack is obstructed by an electro-chaff cloud, it rolls one additional defence dice.\n\nDuring the End Phase remove each electro-chaff cloud with no fuse markers on it. Then remove one fuse marker from each electro-chaff cloud.\n          "}
+  - upstream: none
+- **upgrade missile/multimissilepods** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 673
+  - upstream: none
+- **upgrade missile/xx23sthreadtracers** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 851
+  - upstream: none
+- **upgrade modification/ablativeplating** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 292
+  - upstream: none
+- **upgrade modification/advancedslam** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 293
+  - upstream: none
+- **upgrade modification/afterburners** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 294
+  - upstream: none
+- **upgrade modification/electronicbaffle** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 295
+  - upstream: none
+- **upgrade modification/engineupgrade** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 296
+  - upstream: none
+- **upgrade modification/hullupgrade** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 297
+  - upstream: none
+- **upgrade modification/munitionsfailsafe** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 298
+  - upstream: none
+- **upgrade modification/shieldupgrade** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 299
+  - upstream: none
+- **upgrade modification/staticdischargevanes** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 300
+  - upstream: none
+- **upgrade modification/stealthdevice** `Restrictions` (last edited 2026-06-08)
+  - live: [{"baseSizes":["Medium","Large"]}]
+  - upstream: null
+- **upgrade modification/stealthdevice** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 301
+  - upstream: none
+- **upgrade modification/tacticalscrambler** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 302
+  - upstream: none
+- **upgrade modification/imperviumplating** `Sides[0].ffg` (last edited 2026-08-17)
+  - live: 534
+  - upstream: none
+- **upgrade modification/synchronizedconsole** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 554
+  - upstream: none
+- **upgrade modification/sparepartscanisters** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 550
+  - upstream: none
+- **upgrade modification/delayedfuses** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 592
+  - upstream: none
+- **upgrade modification/angleddeflectors** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 593
+  - upstream: none
+- **upgrade modification/targetingcomputer** `Sides[0].ffg` (last edited 2026-08-17)
+  - live: 619
+  - upstream: none
+- **upgrade modification/independentcalculations** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 866
+  - upstream: none
+- **upgrade modification/overdrivethruster** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["t70xwing"]}]
+  - upstream: null
+- **upgrade modification/overdrivethruster** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 721
+  - upstream: none
+- **upgrade modification/precisionionengines** `Restrictions` (last edited 2026-08-11)
+  - live: [{"stat":{"type":"agility","value":3}},{"keywords":["TIE"]}]
+  - upstream: null
+- **upgrade modification/precisionionengines** `Sides[0].ffg` (last edited 2026-08-11)
+  - live: 867
+  - upstream: none
+- **upgrade modification/mandalorianoptics** `Restrictions` (last edited 2026-05-31)
+  - live: [{"keywords":["Mandalorian"]}]
+  - upstream: null
+- **upgrade modification/mandalorianoptics** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade modification/dropseatbay** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade modification/beskarreinforcedplating** `Restrictions` (last edited 2026-05-31)
+  - live: [{"keywords":["Mandalorian"]}]
+  - upstream: null
+- **upgrade modification/beskarreinforcedplating** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade modification/burnoutthrusters** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade sensor/advancedsensors** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 252
+  - upstream: none
+- **upgrade sensor/collisiondetector** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 253
+  - upstream: none
+- **upgrade sensor/firecontrolsystem** `Sides[0].ffg` (last edited 2026-08-17)
+  - live: 254
+  - upstream: none
+- **upgrade sensor/trajectorysimulator** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **upgrade sensor/trajectorysimulator** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 255
+  - upstream: none
+- **upgrade sensor/passivesensors** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 577
+  - upstream: none
+- **upgrade tacticalrelay/kraken** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 531
+  - upstream: none
+- **upgrade tacticalrelay/tv94** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 530
+  - upstream: none
+- **upgrade tacticalrelay/k2b4** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 537
+  - upstream: none
+- **upgrade tacticalrelay/ta175** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 590
+  - upstream: none
+- **upgrade tacticalrelay/kalani** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["separatistalliance"]},{"solitary":true}]
+  - upstream: null
+- **upgrade tacticalrelay/kalani** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 682
+  - upstream: none
+- **upgrade talent/composure** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 381
+  - upstream: none
+- **upgrade talent/crackshot** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 230
+  - upstream: none
+- **upgrade talent/daredevil** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 231
+  - upstream: none
+- **upgrade talent/debrisgambit** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 232
+  - upstream: none
+- **upgrade talent/elusive** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 233
+  - upstream: none
+- **upgrade talent/experthandling** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 234
+  - upstream: none
+- **upgrade talent/fanatical** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 459
+  - upstream: none
+- **upgrade talent/fearless** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 235
+  - upstream: none
+- **upgrade talent/heroic** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 471
+  - upstream: none
+- **upgrade talent/intimidation** `Restrictions` (last edited 2026-06-08)
+  - live: [{"baseSizes":["Small","Medium"]}]
+  - upstream: null
+- **upgrade talent/intimidation** `Restricted` (last edited 2026-06-08)
+  - live: 1
+  - upstream: null
+- **upgrade talent/intimidation** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 236
+  - upstream: none
+- **upgrade talent/juke** `Restricted` (last edited 2026-09-30)
+  - live: 2
+  - upstream: null
+- **upgrade talent/juke** `Sides[0].ffg` (last edited 2026-09-30)
+  - live: 237
+  - upstream: none
+- **upgrade talent/lonewolf** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 238
+  - upstream: none
+- **upgrade talent/marksmanship** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 239
+  - upstream: none
+- **upgrade talent/outmaneuver** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 240
+  - upstream: none
+- **upgrade talent/predator** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 241
+  - upstream: none
+- **upgrade talent/ruthless** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 242
+  - upstream: none
+- **upgrade talent/saturationsalvo** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 243
+  - upstream: none
+- **upgrade talent/selfless** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 244
+  - upstream: none
+- **upgrade talent/squadleader** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 245
+  - upstream: none
+- **upgrade talent/swarmtactics** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **upgrade talent/swarmtactics** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 246
+  - upstream: none
+- **upgrade talent/trickshot** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 247
+  - upstream: none
+- **upgrade talent/treacherous** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 529
+  - upstream: none
+- **upgrade talent/dedicated** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 544
+  - upstream: none
+- **upgrade talent/ensnare** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **upgrade talent/ensnare** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 610
+  - upstream: none
+- **upgrade talent/snapshot** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **upgrade talent/snapshot** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 612
+  - upstream: none
+- **upgrade talent/graviticdeflection** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["nantexclassstarfighter"]}]
+  - upstream: null
+- **upgrade talent/graviticdeflection** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 611
+  - upstream: none
+- **upgrade talent/proudtradition** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["firstorder"]}]
+  - upstream: null
+- **upgrade talent/proudtradition** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 653
+  - upstream: none
+- **upgrade talent/proudtradition** `Sides[1].ffg` (last edited 2026-05-31)
+  - live: 652
+  - upstream: none
+- **upgrade talent/deadeyeshot** `Restrictions` (last edited 2026-05-31)
+  - live: [{"baseSizes":["Small","Medium"]}]
+  - upstream: null
+- **upgrade talent/deadeyeshot** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 670
+  - upstream: none
+- **upgrade talent/backwardstailslide** `Restrictions` (last edited 2026-05-31)
+  - live: [{"keywords":["X-wing"]},{"equipped":["Configuration"]}]
+  - upstream: null
+- **upgrade talent/backwardstailslide** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 715
+  - upstream: none
+- **upgrade talent/ionlimiteroverride** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 717
+  - upstream: none
+- **upgrade talent/margsablclosure** `Restrictions` (last edited 2026-05-31)
+  - live: [{"baseSizes":["Small","Medium"]}]
+  - upstream: null
+- **upgrade talent/margsablclosure** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 846
+  - upstream: none
+- **upgrade talent/starbirdslash** `Restrictions` (last edited 2026-05-31)
+  - live: [{"keywords":["A-wing"]}]
+  - upstream: null
+- **upgrade talent/starbirdslash** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 716
+  - upstream: none
+- **upgrade talent/cutthroat** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["scumandvillainy"]}]
+  - upstream: null
+- **upgrade talent/cutthroat** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 914
+  - upstream: none
+- **upgrade talent/disciplined** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticempire"]}]
+  - upstream: null
+- **upgrade talent/disciplined** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 915
+  - upstream: none
+- **upgrade talent/hopeful** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["rebelalliance"]}]
+  - upstream: null
+- **upgrade talent/hopeful** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 916
+  - upstream: none
+- **upgrade talent/interloperturn** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 917
+  - upstream: none
+- **upgrade talent/tierfonbellyrun** `Restrictions` (last edited 2026-05-31)
+  - live: [{"keywords":["Y-wing"]}]
+  - upstream: null
+- **upgrade talent/tierfonbellyrun** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 918
+  - upstream: none
+- **upgrade talent/feedbackping** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 938
+  - upstream: none
+- **upgrade talent/clantraining** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade talent/notorious** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade talent/enduring** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade talent/reckless-battleoverendor** `Sides[0].charges` (last edited 2026-05-31)
+  - live: {"value":2,"recovers":0}
+  - upstream: none
+- **upgrade talent/apexpredator-battleoverendor** `Sides[0].charges` (last edited 2026-05-31)
+  - live: {"value":2,"recovers":0}
+  - upstream: none
+- **upgrade team/bombardmentspecialists** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 746
+  - upstream: none
+- **upgrade team/commsteam** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 747
+  - upstream: none
+- **upgrade team/damagecontrolteam** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 750
+  - upstream: none
+- **upgrade team/gunneryspecialists** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 749
+  - upstream: none
+- **upgrade team/igrmdroids** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["scumandvillainy"]}]
+  - upstream: null
+- **upgrade team/igrmdroids** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 748
+  - upstream: none
+- **upgrade team/ordnanceteam** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 751
+  - upstream: none
+- **upgrade team/sensorexperts** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 752
+  - upstream: none
+- **upgrade team/tractortechnicians** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 944
+  - upstream: none
+- **upgrade team/corsaircrew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 943
+  - upstream: none
+- **upgrade team/corsaircrew** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform an attack against a standard ship, you may spend 1 [Hit] result. If you do, the defender gains 1 deplete token.
+  - upstream: null
+- **upgrade team/droidcrew** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 942
+  - upstream: none
+- **upgrade tech/advancedoptics** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 460
+  - upstream: none
+- **upgrade tech/ferrospherepaint** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 488
+  - upstream: none
+- **upgrade tech/hyperspacetrackingdata** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 461
+  - upstream: none
+- **upgrade tech/primedthrusters** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 463
+  - upstream: none
+- **upgrade tech/targetingsynchronizer** `Restrictions` (last edited 2026-05-31)
+  - live: [{"action":{"type":"Lock"}}]
+  - upstream: null
+- **upgrade tech/targetingsynchronizer** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 464
+  - upstream: none
+- **upgrade tech/patternanalyzer** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 462
+  - upstream: none
+- **upgrade tech/biohexacryptcodes** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 491
+  - upstream: none
+- **upgrade tech/deuteriumpowercells** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["firstorder"]}]
+  - upstream: null
+- **upgrade tech/deuteriumpowercells** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 654
+  - upstream: none
+- **upgrade tech/automatedtargetpriority** `Restrictions` (last edited 2026-05-31)
+  - live: [{"initiative":{"max":3}}]
+  - upstream: null
+- **upgrade tech/automatedtargetpriority** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 671
+  - upstream: none
+- **upgrade tech/sensorbuoysuite** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["firstorder"]},{"baseSizes":["Medium","Large"]}]
+  - upstream: null
+- **upgrade tech/sensorbuoysuite** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 672
+  - upstream: none
+- **upgrade tech/sensorscramblers** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 939
+  - upstream: none
+- **upgrade title/andrasta** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 371
+  - upstream: none
+- **upgrade title/blackone** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 484
+  - upstream: none
+- **upgrade title/dauntless** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 349
+  - upstream: none
+- **upgrade title/ghost** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 326
+  - upstream: none
+- **upgrade title/havoc** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 372
+  - upstream: none
+- **upgrade title/houndstooth** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 373
+  - upstream: none
+- **upgrade title/ig2000** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 374
+  - upstream: none
+- **upgrade title/landosmillenniumfalcon** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 390
+  - upstream: none
+- **upgrade title/marauder** `Sides[0].ffg` (last edited 2026-10-11)
+  - live: 375
+  - upstream: none
+- **upgrade title/millenniumfalcon** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 327
+  - upstream: none
+- **upgrade title/misthunter** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 376
+  - upstream: none
+- **upgrade title/moldycrow** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 328
+  - upstream: none
+- **upgrade title/outrider** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 329
+  - upstream: none
+- **upgrade title/phantom** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 330
+  - upstream: none
+- **upgrade title/punishingone** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 377
+  - upstream: none
+- **upgrade title/st321** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 391
+  - upstream: none
+- **upgrade title/shadowcaster** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 378
+  - upstream: none
+- **upgrade title/slavei** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 379
+  - upstream: none
+- **upgrade title/virago** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 380
+  - upstream: none
+- **upgrade title/reysmillenniumfalcon** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 485
+  - upstream: none
+- **upgrade title/soullessone** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 533
+  - upstream: none
+- **upgrade title/scimitar** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 542
+  - upstream: none
+- **upgrade title/assailer** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 769
+  - upstream: none
+- **upgrade title/bloodcrow** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 773
+  - upstream: none
+- **upgrade title/brighthope** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 766
+  - upstream: none
+- **upgrade title/brokenhorn** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 777
+  - upstream: none
+- **upgrade title/corvus** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 770
+  - upstream: none
+- **upgrade title/dodonnaspride** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 761
+  - upstream: none
+- **upgrade title/impetuous** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 771
+  - upstream: none
+- **upgrade title/insatiableworrt** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 779
+  - upstream: none
+- **upgrade title/instigator** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 772
+  - upstream: none
+- **upgrade title/jainaslight** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 762
+  - upstream: none
+- **upgrade title/kazsfireball** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 655
+  - upstream: none
+- **upgrade title/liberator** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 763
+  - upstream: none
+- **upgrade title/luminous** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 767
+  - upstream: none
+- **upgrade title/merchantone** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 778
+  - upstream: none
+- **upgrade title/quantumstorm** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 768
+  - upstream: none
+- **upgrade title/requiem** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 774
+  - upstream: none
+- **upgrade title/suppressor** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 775
+  - upstream: none
+- **upgrade title/tantiveiv** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 764
+  - upstream: none
+- **upgrade title/thunderstrike** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 765
+  - upstream: none
+- **upgrade title/vector** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 776
+  - upstream: none
+- **upgrade title/slavei-swz82** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 869
+  - upstream: none
+- **upgrade title/b6bladewingprototype** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 923
+  - upstream: none
+- **upgrade title/nautolansrevenge** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 945
+  - upstream: none
+- **upgrade title/grappler** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 946
+  - upstream: none
+- **upgrade title/neimoidiangrasp** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 947
+  - upstream: none
+- **upgrade title/trident** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 948
+  - upstream: none
+- **upgrade title/nightbrother** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade title/gauntlet** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade title/razorcrest** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade title/xanadublood** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade title/millenniumfalcon-battleoverendor** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: -1
+  - upstream: none
+- **upgrade torpedo/homingtorpedoes** `Restricted` (last edited 2026-06-08)
+  - live: 2
+  - upstream: null
+- **upgrade torpedo/homingtorpedoes** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: -1
+  - upstream: none
+- **upgrade torpedo/advprotontorpedoes** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 262
+  - upstream: none
+- **upgrade torpedo/iontorpedoes** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 263
+  - upstream: none
+- **upgrade torpedo/protontorpedoes** `Restricted` (last edited 2026-06-08)
+  - live: 3
+  - upstream: null
+- **upgrade torpedo/protontorpedoes** `Sides[0].ffg` (last edited 2026-06-08)
+  - live: 264
+  - upstream: none
+- **upgrade torpedo/plasmatorpedoes** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 579
+  - upstream: none
+- **upgrade torpedo/trackingtorpedoes** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 941
+  - upstream: none
+- **upgrade turret/dorsalturret** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 260
+  - upstream: none
+- **upgrade turret/ioncannonturret** `Sides[0].ffg` (last edited 2026-05-31)
+  - live: 261
+  - upstream: none
+
+## Changes to apply
+
+- **ship rebelalliance/asf01bwing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["BW"]
+- **pilot rebelalliance/bladesquadronveteran** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/bladesquadronveteran** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 17
+- **pilot rebelalliance/bladesquadronveteran** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Missile","Modification","Sensor","Torpedo","Configuration","Talent"]
+  - upstream: ["Sensor","Cannon","Cannon","Torpedo","Configuration"]
+- **pilot rebelalliance/bluesquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/bluesquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 8
+- **pilot rebelalliance/bluesquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Missile","Modification","Sensor","Torpedo","Configuration"]
+  - upstream: ["Sensor","Cannon","Cannon","Device","Configuration"]
+- **pilot rebelalliance/braylenstramm** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/braylenstramm** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 13
+- **pilot rebelalliance/braylenstramm** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Missile","Modification","Sensor","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Torpedo","Modification","Device","Configuration"]
+- **pilot rebelalliance/tennumb** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/tennumb** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 5
+- **pilot rebelalliance/tennumb** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Missile","Modification","Sensor","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Torpedo","Modification","Device","Configuration"]
+- **pilot rebelalliance/ginamoonsong** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/ginamoonsong** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 7
+- **pilot rebelalliance/ginamoonsong** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Missile","Modification","Sensor","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Torpedo","Modification","Device","Configuration"]
+- **pilot rebelalliance/herasyndulla-asf01bwing** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 5
+- **pilot rebelalliance/herasyndulla-asf01bwing** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 14
+- **pilot rebelalliance/herasyndulla-asf01bwing** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Missile","Modification","Sensor","Torpedo","Configuration","Talent","Talent","Title"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Torpedo","Missile","Device","Modification","Title","Configuration"]
+- **pilot rebelalliance/netrempollard** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/netrempollard** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 12
+- **pilot rebelalliance/netrempollard** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Missile","Modification","Sensor","Torpedo","Configuration"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Missile","Modification","Device","Configuration"]
+- **pilot rebelalliance/adonfox-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/adonfox-battleoverendor** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Gyro-Cockpit","text":"After you gain a stress token, you may spend 2 [Charge] to gain an evade token.\n\nWhen you drop a device, you may spend a [Charge] to set the template with its middle line aligned with the hashmark on your ship's left or right side instead of your rear guides"}
+  - upstream: {"name":"Gyro-Cockpit","text":"After you gain a stress token, you may spend 2 [Charge] to gain an evade token. When you drop a device, you may spend 1 [Charge] to set the template with its middle line aligned with the hashmark on your ship's left or right side instead of your rear guides."}
+- **pilot rebelalliance/adonfox-battleoverendor** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["itsatrap-battleoverendor","partinggift-battleoverendor","protonbombs","protonrockets"]
+  - upstream: ["itsatrap-battleoverendor","partinggift-battleoverendor","protonrockets","protonbombs"]
+- **pilot rebelalliance/ginamoonsong-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot rebelalliance/ginamoonsong-battleoverendor** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Gyro-Cockpit","text":"After you gain a stress token, you may spend 2 [Charge] to gain an evade token.\n\nWhen you drop a device, you may spend a [Charge] to set the template with its middle line aligned with the hashmark on your ship's left or right side instead of your rear guides"}
+  - upstream: {"name":"Gyro-Cockpit","text":"After you gain a stress token, you may spend 2 [Charge] to gain an evade token. When you drop a device, you may spend 1 [Charge] to set the template with its middle line aligned with the hashmark on your ship's left or right side instead of your rear guides."}
+- **pilot rebelalliance/ginamoonsong-battleoverendor** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["itsatrap-battleoverendor","juke","ionbombs","protontorpedoes"]
+  - upstream: ["itsatrap-battleoverendor","juke","protontorpedoes","ionbombs"]
+- **pilot rebelalliance/braylenstramm-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/braylenstramm-battleoverendor** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Gyro-Cockpit","text":"After you gain a stress token, you may spend 2 [Charge] to gain an evade token.\n\nWhen you drop a device, you may spend a [Charge] to set the template with its middle line aligned with the hashmark on your ship's left or right side instead of your rear guides"}
+  - upstream: {"name":"Gyro-Cockpit","text":"After you gain a stress token, you may spend 2 [Charge] to gain an evade token. When you drop a device, you may spend 1 [Charge] to set the template with its middle line aligned with the hashmark on your ship's left or right side instead of your rear guides."}
+- **pilot rebelalliance/braylenstramm-battleoverendor** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["itsatrap-battleoverendor","protonbombs","homingmissiles","delayedfuses"]
+  - upstream: ["itsatrap-battleoverendor","homingmissiles","protonbombs","delayedfuses"]
+- **ship rebelalliance/arc170starfighter** `DialCodes` (last edited 2026-06-01)
+  - live: null
+  - upstream: ["AR"]
+- **pilot rebelalliance/garvendreis** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot rebelalliance/garvendreis** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 3
+- **pilot rebelalliance/garvendreis** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Crew","Gunner","Modification","Torpedo"]
+  - upstream: ["Talent","Missile","Cannon","Gunner","Astromech","Modification"]
+- **pilot rebelalliance/ibtisam** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/ibtisam** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 7
+- **pilot rebelalliance/ibtisam** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Crew","Gunner","Modification","Torpedo"]
+  - upstream: ["Talent","Torpedo","Gunner","Astromech","Modification"]
+- **pilot rebelalliance/norrawexley** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/norrawexley** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 12
+- **pilot rebelalliance/norrawexley** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Crew","Gunner","Modification","Torpedo"]
+  - upstream: ["Talent","Talent","Torpedo","Gunner","Astromech","Modification"]
+- **pilot rebelalliance/sharabey** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/sharabey** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 15
+- **pilot rebelalliance/sharabey** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Crew","Gunner","Modification","Torpedo"]
+  - upstream: ["Talent","Torpedo","Missile","Gunner","Astromech","Modification"]
+- **ship rebelalliance/attackshuttle** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["AS"]
+- **pilot rebelalliance/zeborrelios** `Cost` (last edited 2026-06-09)
+  - live: 8
+  - upstream: 3
+- **pilot rebelalliance/zeborrelios** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Modification","Turret","Title"]
+  - upstream: ["Talent","Turret","Crew","Modification","Title"]
+- **pilot rebelalliance/zeborrelios** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Locked and Loaded","text":"While you are docked, after your carrier ship performs a primary [Front Arc] or [Turret] attack, it may perform a bonus primary [Rear Arc] attack."}
+- **pilot rebelalliance/zeborrelios** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/ezrabridger** `Cost` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/ezrabridger** `Loadout` (last edited 2026-06-09)
+  - live: 8
+  - upstream: 12
+- **pilot rebelalliance/ezrabridger** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Modification","Turret","Title","Force Power"]
+  - upstream: ["Turret","Crew","Modification","Title","Force Power"]
+- **pilot rebelalliance/ezrabridger** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Locked and Loaded","text":"While you are docked, after your carrier ship performs a primary [Front Arc] or [Turret] attack, it may perform a bonus primary [Rear Arc] attack."}
+- **pilot rebelalliance/ezrabridger** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/herasyndulla** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/herasyndulla** `Loadout` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 14
+- **pilot rebelalliance/herasyndulla** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Modification","Turret","Title","Talent","Talent"]
+  - upstream: ["Talent","Turret","Crew","Modification","Title"]
+- **pilot rebelalliance/herasyndulla** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Locked and Loaded","text":"While you are docked, after your carrier ship performs a primary [Front Arc] or [Turret] attack, it may perform a bonus primary [Rear Arc] attack."}
+- **pilot rebelalliance/herasyndulla** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/sabinewren** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/sabinewren** `Loadout` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 11
+- **pilot rebelalliance/sabinewren** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Modification","Turret","Title","Talent"]
+  - upstream: ["Talent","Turret","Crew","Modification","Title"]
+- **pilot rebelalliance/sabinewren** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Locked and Loaded","text":"While you are docked, after your carrier ship performs a primary [Front Arc] or [Turret] attack, it may perform a bonus primary [Rear Arc] attack."}
+- **pilot rebelalliance/sabinewren** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship rebelalliance/auzituckgunship** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Auz"]
+- **pilot rebelalliance/kashyyykdefender** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 5
+- **pilot rebelalliance/kashyyykdefender** `Loadout` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 16
+- **pilot rebelalliance/kashyyykdefender** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Modification","Modification"]
+  - upstream: ["Crew","Crew","Modification"]
+- **pilot rebelalliance/kashyyykdefender** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/lowhhrick** `Cost` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 5
+- **pilot rebelalliance/lowhhrick** `Loadout` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 15
+- **pilot rebelalliance/lowhhrick** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Crew","Modification","Modification"]
+  - upstream: ["Talent","Crew","Crew","Modification"]
+- **pilot rebelalliance/lowhhrick** `Standard` (last edited 2026-08-17)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/wullffwarro** `Cost` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 4
+- **pilot rebelalliance/wullffwarro** `Loadout` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 4
+- **pilot rebelalliance/wullffwarro** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Modification","Modification","Talent"]
+  - upstream: ["Talent","Crew","Crew"]
+- **pilot rebelalliance/wullffwarro** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship rebelalliance/btla4ywing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["YW"]
+- **pilot rebelalliance/dutchvander** `Cost` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/dutchvander** `Loadout` (last edited 2026-08-17)
+  - live: 20
+  - upstream: 10
+- **pilot rebelalliance/dutchvander** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Talent","Turret","Torpedo","Astromech","Device","Device","Modification","Missile"]
+- **pilot rebelalliance/evaanverlaine** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot rebelalliance/evaanverlaine** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 5
+- **pilot rebelalliance/evaanverlaine** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret"]
+  - upstream: ["Turret","Torpedo","Missile","Astromech","Device","Modification","Modification"]
+- **pilot rebelalliance/goldsquadronveteran** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot rebelalliance/goldsquadronveteran** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 8
+- **pilot rebelalliance/goldsquadronveteran** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Turret","Modification","Missile"]
+- **pilot rebelalliance/graysquadronbomber** `Cost` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 4
+- **pilot rebelalliance/graysquadronbomber** `Loadout` (last edited 2026-08-17)
+  - live: 4
+  - upstream: 18
+- **pilot rebelalliance/graysquadronbomber** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret"]
+  - upstream: ["Turret","Astromech","Device","Modification","Missile"]
+- **pilot rebelalliance/hortonsalm** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/hortonsalm** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 16
+- **pilot rebelalliance/hortonsalm** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Turret","Torpedo","Astromech","Device","Modification","Missile"]
+- **pilot rebelalliance/norrawexley-btla4ywing** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/norrawexley-btla4ywing** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 25
+- **pilot rebelalliance/norrawexley-btla4ywing** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Talent","Turret","Gunner","Torpedo","Astromech","Device","Modification"]
+- **pilot rebelalliance/dextiree-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/dutchvander-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/dutchvander-battleofyavin** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["ioncannonturret","advprotontorpedoes","targetingastromech"]
+  - upstream: ["ioncannonturret","advprotontorpedoes","targetingastromech-battleofyavin"]
+- **pilot rebelalliance/holokand-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/popskrail-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/popskrail** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot rebelalliance/popskrail** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/popskrail** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret"]
+  - upstream: ["Talent","Turret","Torpedo","Astromech","Device","Missile","Modification"]
+- **pilot rebelalliance/dutchvander-swz106** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/hortonsalm-swz106** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **ship rebelalliance/btls8kwing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["KW"]
+- **pilot rebelalliance/esegetuketu** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 4
+- **pilot rebelalliance/esegetuketu** `Loadout` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 11
+- **pilot rebelalliance/esegetuketu** `Slots` (last edited 2026-06-09)
+  - live: ["Torpedo","Missile","Missile","Device","Device","Modification","Gunner","Crew"]
+  - upstream: ["Torpedo","Missile","Missile","Crew","Device","Modification","Gunner"]
+- **pilot rebelalliance/esegetuketu** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/mirandadoni** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/mirandadoni** `Loadout` (last edited 2026-06-09)
+  - live: 16
+  - upstream: 20
+- **pilot rebelalliance/mirandadoni** `Slots` (last edited 2026-06-09)
+  - live: ["Torpedo","Missile","Missile","Device","Device","Modification","Gunner","Crew","Talent"]
+  - upstream: ["Torpedo","Missile","Crew","Device","Device","Modification","Gunner"]
+- **pilot rebelalliance/mirandadoni** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/wardensquadronpilot** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 5
+- **pilot rebelalliance/wardensquadronpilot** `Loadout` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 25
+- **pilot rebelalliance/wardensquadronpilot** `Slots` (last edited 2026-06-09)
+  - live: ["Torpedo","Missile","Missile","Device","Device","Modification","Gunner","Crew"]
+  - upstream: ["Torpedo","Missile","Device","Device","Gunner"]
+- **pilot rebelalliance/wardensquadronpilot** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship rebelalliance/cr90corelliancorvette** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["CR90-REB"]
+- **ship rebelalliance/cr90corelliancorvette** `Stats` (last edited 2026-05-31)
+  - live: [{"arc":"Left Arc","type":"attack","value":4},{"arc":"Right Arc","type":"attack","value":4},{"type":"hull","value":18},{"type":"shields","value":7,"recovers":2},{"type":"energy","value":7,"recovers":2}]
+  - upstream: [{"arc":"Left Arc","type":"attack","value":4},{"arc":"Right Arc","type":"attack","value":4},{"type":"agility","value":0},{"type":"hull","value":18},{"type":"shields","value":7,"recovers":2},{"type":"energy","value":7,"recovers":2}]
+- **ship rebelalliance/cr90corelliancorvette** `Actions` (last edited 2026-05-31)
+  - live: [{"type":"Focus","difficulty":"White"},{"type":"Reinforce","difficulty":"White"},{"type":"Lock","difficulty":"White"},{"type":"Coordinate","difficulty":"Red"},{"type":"Jam","difficulty":"Red"}]
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Reinforce"},{"difficulty":"White","type":"Lock"},{"difficulty":"Red","type":"Coordinate"},{"difficulty":"White","type":"Jam"}]
+- **pilot rebelalliance/alderaanianguard** `Cost` (last edited 2026-05-31)
+  - live: 36
+  - upstream: 134
+- **pilot rebelalliance/alderaanianguard** `Loadout` (last edited 2026-05-31)
+  - live: 40
+  - upstream: 0
+- **pilot rebelalliance/alderaanianguard** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Broadside Batteries","text":"You can acquire locks and perform primary attacks at range 1-4."}
+- **ship rebelalliance/ewing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["EW"]
+- **pilot rebelalliance/corranhorn** `Cost` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 5
+- **pilot rebelalliance/corranhorn** `Loadout` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 9
+- **pilot rebelalliance/corranhorn** `Slots` (last edited 2026-06-09)
+  - live: ["Torpedo","Modification","Sensor","Astromech","Talent","Talent","Tech"]
+  - upstream: ["Talent","Sensor","Sensor","Tech","Torpedo","Astromech","Modification"]
+- **pilot rebelalliance/corranhorn** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Experimental Scanners","text":"You can acquire locks beyond range 3. You cannot acquire locks at range 1."}
+- **pilot rebelalliance/corranhorn** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/gavindarklighter** `Cost` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 5
+- **pilot rebelalliance/gavindarklighter** `Loadout` (last edited 2026-06-09)
+  - live: 20
+  - upstream: 10
+- **pilot rebelalliance/gavindarklighter** `Slots` (last edited 2026-06-09)
+  - live: ["Torpedo","Modification","Sensor","Astromech","Talent","Tech"]
+  - upstream: ["Talent","Sensor","Tech","Torpedo","Astromech","Modification"]
+- **pilot rebelalliance/gavindarklighter** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Experimental Scanners","text":"You can acquire locks beyond range 3. You cannot acquire locks at range 1."}
+- **pilot rebelalliance/gavindarklighter** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/knavesquadronescort** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 6
+- **pilot rebelalliance/knavesquadronescort** `Loadout` (last edited 2026-06-09)
+  - live: 8
+  - upstream: 22
+- **pilot rebelalliance/knavesquadronescort** `Slots` (last edited 2026-06-09)
+  - live: ["Torpedo","Modification","Sensor","Astromech","Tech"]
+  - upstream: ["Sensor","Tech","Astromech","Torpedo","Modification"]
+- **pilot rebelalliance/knavesquadronescort** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Experimental Scanners","text":"You can acquire locks beyond range 3. You cannot acquire locks at range 1."}
+- **pilot rebelalliance/knavesquadronescort** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/roguesquadronescort** `Cost` (last edited 2026-08-17)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/roguesquadronescort** `Loadout` (last edited 2026-08-17)
+  - live: 13
+  - upstream: 14
+- **pilot rebelalliance/roguesquadronescort** `Slots` (last edited 2026-08-17)
+  - live: ["Torpedo","Modification","Sensor","Astromech","Talent","Tech"]
+  - upstream: ["Talent","Sensor","Torpedo","Astromech","Modification","Tech"]
+- **pilot rebelalliance/roguesquadronescort** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Experimental Scanners","text":"You can acquire locks beyond range 3. You cannot acquire locks at range 1."}
+- **pilot rebelalliance/roguesquadronescort** `Standard` (last edited 2026-08-17)
+  - live: true
+  - upstream: false
+- **ship rebelalliance/fangfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Fng"]
+- **pilot rebelalliance/fennrau-fangfighter** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/fennrau-fangfighter** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 8
+- **pilot rebelalliance/fennrau-fangfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo","Talent"]
+  - upstream: ["Talent","Talent","Torpedo","Modification","Modification"]
+- **pilot rebelalliance/fennrau-fangfighter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot rebelalliance/bodicavenj** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/bodicavenj** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 16
+- **pilot rebelalliance/bodicavenj** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo","Talent"]
+  - upstream: ["Talent","Talent","Torpedo","Modification","Modification"]
+- **pilot rebelalliance/bodicavenj** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot rebelalliance/dirkullodin** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/dirkullodin** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 9
+- **pilot rebelalliance/dirkullodin** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo"]
+  - upstream: ["Torpedo","Modification","Modification"]
+- **pilot rebelalliance/dirkullodin** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot rebelalliance/clanwrenvolunteer** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/clanwrenvolunteer** `Loadout` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 12
+- **pilot rebelalliance/clanwrenvolunteer** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Modification","Modification","Torpedo"]
+  - upstream: ["Talent","Torpedo","Modification","Modification"]
+- **pilot rebelalliance/clanwrenvolunteer** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **ship rebelalliance/gauntletfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GtF"]
+- **ship rebelalliance/gauntletfighter** `Actions` (last edited 2026-05-31)
+  - live: [{"type":"Calculate","difficulty":"White"},{"type":"Reinforce","difficulty":"Red"},{"type":"Lock","difficulty":"White"},{"type":"Coordinate","difficulty":"Red"}]
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"Red","type":"Reinforce"},{"difficulty":"White","type":"Lock"},{"difficulty":"Red","type":"Coordinate"}]
+- **pilot rebelalliance/chopper-gauntletfighter** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot rebelalliance/chopper-gauntletfighter** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 15
+- **pilot rebelalliance/chopper-gauntletfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Title"]
+  - upstream: ["Crew","Gunner","Device","Illicit","Modification","Modification","Configuration","Title"]
+- **pilot rebelalliance/ezrabridger-gauntletfighter** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot rebelalliance/ezrabridger-gauntletfighter** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 10
+- **pilot rebelalliance/ezrabridger-gauntletfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Title","Force Power","Force Power"]
+  - upstream: ["Force Power","Force Power","Crew","Gunner","Device","Illicit","Modification","Modification","Configuration","Title"]
+- **pilot rebelalliance/mandalorianresistancepilot** `Cost` (last edited 2026-06-23)
+  - live: 15
+  - upstream: 6
+- **pilot rebelalliance/mandalorianresistancepilot** `Loadout` (last edited 2026-06-23)
+  - live: 18
+  - upstream: 20
+- **pilot rebelalliance/mandalorianresistancepilot** `Limited` (last edited 2026-06-23)
+  - live: 1
+  - upstream: 0
+- **pilot rebelalliance/mandalorianresistancepilot** `Slots` (last edited 2026-06-23)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Title","Talent"]
+  - upstream: ["Talent","Crew","Gunner","Device","Illicit","Modification","Configuration"]
+- **ship rebelalliance/gr75mediumtransport** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GR75-REB"]
+- **ship rebelalliance/gr75mediumtransport** `Stats` (last edited 2026-05-31)
+  - live: []
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":0},{"type":"hull","value":12},{"type":"shields","value":3,"recovers":1},{"type":"energy","value":4,"recovers":1}]
+- **ship rebelalliance/gr75mediumtransport** `Actions` (last edited 2026-05-31)
+  - live: []
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"Red","type":"Lock"},{"difficulty":"White","type":"Coordinate"},{"difficulty":"Red","type":"Reinforce"},{"difficulty":"White","type":"Jam"}]
+- **pilot rebelalliance/echobaseevacuees** `Cost` (last edited 2026-05-31)
+  - live: 23
+  - upstream: 10
+- **pilot rebelalliance/echobaseevacuees** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Resupply Craft","text":"After another friendly ship at range 0-1 performs an action, you may spend 1 [Energy]. If you do, it removes 1 orange or red token, or recovers 1 shield."}
+- **pilot rebelalliance/treborzednem-epicsl** `Cost` (last edited 2026-08-31)
+  - live: 19
+  - upstream: 8
+- **pilot rebelalliance/treborzednem-epicsl** `Initiative` (last edited 2026-08-31)
+  - live: 7
+  - upstream: 0
+- **pilot rebelalliance/treborzednem-epicsl** `Text` (last edited 2026-08-31)
+  - live: null
+  - upstream: 
+- **ship rebelalliance/hwk290lightfreighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["HK"]
+- **pilot rebelalliance/janors** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 5
+- **pilot rebelalliance/janors** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 0
+- **pilot rebelalliance/janors** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Crew","Modification","Device","Title"]
+  - upstream: ["Talent","Crew","Device","Device","Modification","Modification","Title"]
+- **pilot rebelalliance/kylekatarn** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/kylekatarn** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot rebelalliance/kylekatarn** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Crew","Modification","Device","Title"]
+  - upstream: ["Talent","Talent","Crew","Device","Modification","Title"]
+- **pilot rebelalliance/rebelscout** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot rebelalliance/rebelscout** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 7
+- **pilot rebelalliance/rebelscout** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Modification","Device","Device"]
+  - upstream: ["Device","Modification"]
+- **pilot rebelalliance/roarkgarnet** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/roarkgarnet** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 11
+- **pilot rebelalliance/roarkgarnet** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Crew","Modification","Device","Title"]
+  - upstream: ["Talent","Crew","Device","Modification","Modification","Title"]
+- **ship rebelalliance/modifiedyt1300lightfreighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["YT13"]
+- **pilot rebelalliance/chewbacca** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot rebelalliance/chewbacca** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 20
+- **pilot rebelalliance/chewbacca** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Modification","Modification","Missile","Title","Talent"]
+  - upstream: ["Talent","Missile","Crew","Crew","Modification","Modification","Title","Illicit","Gunner"]
+- **pilot rebelalliance/hansolo-modifiedyt1300lightfreighter** `Cost` (last edited 2026-08-17)
+  - live: 21
+  - upstream: 9
+- **pilot rebelalliance/hansolo-modifiedyt1300lightfreighter** `Loadout` (last edited 2026-08-17)
+  - live: 26
+  - upstream: 25
+- **pilot rebelalliance/hansolo-modifiedyt1300lightfreighter** `Slots` (last edited 2026-08-17)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Modification","Modification","Missile","Title","Talent","Talent"]
+  - upstream: ["Talent","Missile","Crew","Crew","Modification","Modification","Title","Illicit","Gunner"]
+- **pilot rebelalliance/landocalrissian-modifiedyt1300lightfreighter** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 7
+- **pilot rebelalliance/landocalrissian-modifiedyt1300lightfreighter** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 15
+- **pilot rebelalliance/landocalrissian-modifiedyt1300lightfreighter** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Modification","Modification","Missile","Title","Talent"]
+  - upstream: ["Talent","Missile","Crew","Crew","Modification","Modification","Title","Illicit","Gunner"]
+- **pilot rebelalliance/outerrimsmuggler** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot rebelalliance/outerrimsmuggler** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 11
+- **pilot rebelalliance/outerrimsmuggler** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Modification","Modification","Missile"]
+  - upstream: ["Crew","Missile","Gunner","Modification"]
+- **pilot rebelalliance/leiaorgana** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 7
+- **pilot rebelalliance/leiaorgana** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 15
+- **pilot rebelalliance/leiaorgana** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Modification","Modification","Missile","Title","Force Power"]
+  - upstream: ["Force Power","Missile","Crew","Crew","Gunner","Modification","Modification","Title"]
+- **pilot rebelalliance/hansolo-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 7
+- **pilot rebelalliance/hansolo-battleofyavin** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Solo","text":"While you defend or perform an attack, if there are no other friendly ships at range 0-1, you may spend 1 [Charge] to reroll one of your dice"}
+  - upstream: {"name":"Solo","text":"While you defend or perform an attack, if there are no other friendly ships at range 0-1, you may spend 1 [Charge] to reroll one of your dice."}
+- **pilot rebelalliance/landocalrissian-battleoverendor** `Cost` (last edited 2026-09-30)
+  - live: 18
+  - upstream: 7
+- **pilot rebelalliance/landocalrissian-battleoverendor** `ShipAbility` (last edited 2026-09-30)
+  - live: {"name":"High Stakes","text":"After you perform a red action, you may roll an attack die. On a / result, remove 1 stress."}
+  - upstream: {"name":"High Stakes","text":"After you perform a red action, you may roll an attack die. On a [Hit]/[Critical Hit] result, remove 1 stress."}
+- **pilot rebelalliance/landocalrissian-battleoverendor** `StandardLoadout` (last edited 2026-09-30)
+  - live: ["itsatrap-battleoverendor","aceinthehole-battleoverendor","millenniumfalcon-battleoverendor","niennunb","airencracken-battleoverendor"]
+  - upstream: ["aceinthehole-battleoverendor","itsatrap-battleoverendor","niennunb","airencracken-battleoverendor","millenniumfalcon-battleoverendor"]
+- **ship rebelalliance/rz1awing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["AW"]
+- **pilot rebelalliance/arvelcrynyd** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot rebelalliance/arvelcrynyd** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 7
+- **pilot rebelalliance/arvelcrynyd** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration"]
+  - upstream: ["Talent","Talent","Configuration"]
+- **pilot rebelalliance/arvelcrynyd** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/greensquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot rebelalliance/greensquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 13
+- **pilot rebelalliance/greensquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration"]
+  - upstream: ["Talent","Talent","Missile","Configuration"]
+- **pilot rebelalliance/greensquadronpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/jakefarrell** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/jakefarrell** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 8
+- **pilot rebelalliance/jakefarrell** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Missile","Modification","Configuration"]
+- **pilot rebelalliance/jakefarrell** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/phoenixsquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot rebelalliance/phoenixsquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 1
+  - upstream: 6
+- **pilot rebelalliance/phoenixsquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration"]
+  - upstream: ["Talent","Configuration"]
+- **pilot rebelalliance/phoenixsquadronpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/wedgeantilles-rz1awing** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 3
+- **pilot rebelalliance/wedgeantilles-rz1awing** `Loadout` (last edited 2026-08-17)
+  - live: 6
+  - upstream: 4
+- **pilot rebelalliance/wedgeantilles-rz1awing** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Modification","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Modification","Configuration"]
+- **pilot rebelalliance/wedgeantilles-rz1awing** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/sabinewren-rz1awing** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot rebelalliance/sabinewren-rz1awing** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration"]
+  - upstream: ["Talent","Modification","Modification","Configuration"]
+- **pilot rebelalliance/sabinewren-rz1awing** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/herasyndulla-rz1awing** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/herasyndulla-rz1awing** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/herasyndulla-rz1awing** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Missile","Sensor","Modification","Configuration"]
+- **pilot rebelalliance/herasyndulla-rz1awing** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/ahsokatano-rz1awing** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/ahsokatano-rz1awing** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 16
+- **pilot rebelalliance/ahsokatano-rz1awing** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Missile","Configuration","Force Power","Force Power"]
+  - upstream: ["Force Power","Force Power","Missile","Modification","Modification","Configuration"]
+- **pilot rebelalliance/ahsokatano-rz1awing** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/sharabey-rz1awing** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/sharabey-rz1awing** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Missile","Modification","Configuration"]
+- **pilot rebelalliance/sharabey-rz1awing** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/derekklivian** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot rebelalliance/derekklivian** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 9
+- **pilot rebelalliance/derekklivian** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration"]
+  - upstream: ["Talent","Missile","Configuration"]
+- **pilot rebelalliance/derekklivian** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/keovenzee** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/keovenzee** `Loadout` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 12
+- **pilot rebelalliance/keovenzee** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Missile","Configuration","Force Power"]
+  - upstream: ["Talent","Missile","Configuration"]
+- **pilot rebelalliance/tychocelchu** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/tychocelchu** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 10
+- **pilot rebelalliance/tychocelchu** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Cannon","Missile","Configuration"]
+- **pilot rebelalliance/arvelcrynyd-swz106** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot rebelalliance/arvelcrynyd-swz106** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/jakefarrell-swz106** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/jakefarrell-swz106** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/sharabey-swz106** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot rebelalliance/sharabey-swz106** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Vectored Thrusters","text":"After you perform an action, you may perform a red [Boost] action."}
+- **pilot rebelalliance/arvelcrynyd-battleoverendor** `Cost` (last edited 2026-09-13)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/arvelcrynyd-battleoverendor** `ShipActions` (last edited 2026-09-13)
+  - live: null
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Evade"},{"difficulty":"White","type":"Lock"},{"difficulty":"White","type":"Barrel Roll","linked":{"difficulty":"Red","type":"Focus"}},{"difficulty":"White","type":"Boost"},{"difficulty":"White","type":"SLAM"}]
+- **pilot rebelalliance/arvelcrynyd-battleoverendor** `ShipAbility` (last edited 2026-09-13)
+  - live: {"name":"Vectored Cannons","text":"During the System Phase, you may perform a red [Boost] or red [Rotate Arc] action. You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]."}
+  - upstream: {"name":"Vectored Cannons","text":"During the System Phase, you may perform a red [Boost] or [Rotate Arc] action. You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]."}
+- **pilot rebelalliance/arvelcrynyd-battleoverendor** `StandardLoadout` (last edited 2026-09-13)
+  - live: ["itsatrap-battleoverendor","heroicsacrifice-battleoverendor","protonrockets"]
+  - upstream: ["heroicsacrifice-battleoverendor","itsatrap-battleoverendor","protonrockets"]
+- **pilot rebelalliance/arvelcrynyd-battleoverendor** `PilotStats` (last edited 2026-09-13)
+  - live: [{"arc":"Single Turret Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":2},{"type":"shields","value":2}]
+  - upstream: [{"arc":"Single Turret Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":2},{"type":"shields","value":3}]
+- **pilot rebelalliance/tychocelchu-battleoverendor** `Cost` (last edited 2026-09-13)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/tychocelchu-battleoverendor** `ShipAbility` (last edited 2026-09-13)
+  - live: {"name":"Vectored Cannons","text":"During the System Phase, you may perform a red [Boost] or red [Rotate Arc] action. You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]."}
+  - upstream: {"name":"Vectored Cannons","text":"During the System Phase, you may perform a red [Boost] or [Rotate Arc] action. You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]."}
+- **pilot rebelalliance/gemmersojan-battleoverendor** `Cost` (last edited 2026-09-13)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/gemmersojan-battleoverendor** `ShipAbility` (last edited 2026-09-13)
+  - live: {"name":"Vectored Cannons","text":"During the System Phase, you may perform a red [Boost] or red [Rotate Arc] action. You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]."}
+  - upstream: {"name":"Vectored Cannons","text":"During the System Phase, you may perform a red [Boost] or [Rotate Arc] action. You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]."}
+- **pilot rebelalliance/gemmersojan-battleoverendor** `PilotStats` (last edited 2026-09-13)
+  - live: [{"arc":"Single Turret Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":2},{"type":"shields","value":3}]
+  - upstream: [{"arc":"Single Turret Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":2},{"type":"shields","value":2}]
+- **ship rebelalliance/sheathipedeclassshuttle** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["ShS"]
+- **pilot rebelalliance/zeborrelios-sheathipedeclassshuttle** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot rebelalliance/zeborrelios-sheathipedeclassshuttle** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Modification","Title"]
+  - upstream: ["Talent","Crew","Astromech","Modification","Title"]
+- **pilot rebelalliance/zeborrelios-sheathipedeclassshuttle** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Comms Shuttle","text":"While you are docked, your carrier ship gains [Coordinate]. Before your carrier ship activates, it may perform a [Coordinate] action."}
+- **pilot rebelalliance/ap5** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot rebelalliance/ap5** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 7
+- **pilot rebelalliance/ap5** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Modification","Title"]
+  - upstream: ["Crew","Astromech","Modification","Title"]
+- **pilot rebelalliance/ap5** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Comms Shuttle","text":"While you are docked, your carrier ship gains [Coordinate]. Before your carrier ship activates, it may perform a [Coordinate] action."}
+- **pilot rebelalliance/ezrabridger-sheathipedeclassshuttle** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot rebelalliance/ezrabridger-sheathipedeclassshuttle** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 12
+- **pilot rebelalliance/ezrabridger-sheathipedeclassshuttle** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Modification","Title","Force Power"]
+  - upstream: ["Crew","Astromech","Modification","Title","Force Power"]
+- **pilot rebelalliance/ezrabridger-sheathipedeclassshuttle** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Comms Shuttle","text":"While you are docked, your carrier ship gains [Coordinate]. Before your carrier ship activates, it may perform a [Coordinate] action."}
+- **pilot rebelalliance/fennrau-sheathipedeclassshuttle** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/fennrau-sheathipedeclassshuttle** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 6
+- **pilot rebelalliance/fennrau-sheathipedeclassshuttle** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Modification","Title","Talent"]
+  - upstream: ["Talent","Crew","Astromech","Modification","Title"]
+- **pilot rebelalliance/fennrau-sheathipedeclassshuttle** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Comms Shuttle","text":"While you are docked, your carrier ship gains [Coordinate]. Before your carrier ship activates, it may perform a [Coordinate] action."}
+- **ship rebelalliance/t65xwing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["XW","T65"]
+- **pilot rebelalliance/biggsdarklighter** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/biggsdarklighter** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 5
+- **pilot rebelalliance/biggsdarklighter** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration"]
+  - upstream: ["Torpedo","Astromech","Modification","Configuration"]
+- **pilot rebelalliance/bluesquadronescort** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 5
+- **pilot rebelalliance/bluesquadronescort** `Loadout` (last edited 2026-05-31)
+  - live: 3
+  - upstream: 18
+- **pilot rebelalliance/bluesquadronescort** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration"]
+  - upstream: ["Astromech","Torpedo","Configuration","Modification"]
+- **pilot rebelalliance/cavernangelszealot** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/cavernangelszealot** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 12
+- **pilot rebelalliance/cavernangelszealot** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Configuration","Missile","Illicit"]
+  - upstream: ["Astromech","Illicit","Configuration","Modification"]
+- **pilot rebelalliance/edriotwotubes** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/edriotwotubes** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 10
+- **pilot rebelalliance/edriotwotubes** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Configuration","Missile","Illicit"]
+  - upstream: ["Missile","Illicit","Configuration"]
+- **pilot rebelalliance/garvendreis-t65xwing** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/garvendreis-t65xwing** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 6
+- **pilot rebelalliance/garvendreis-t65xwing** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Torpedo","Astromech","Modification","Configuration"]
+- **pilot rebelalliance/jekporkins** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/jekporkins** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration","Talent"]
+  - upstream: ["Torpedo","Astromech","Talent","Configuration"]
+- **pilot rebelalliance/kullbeesperado** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/kullbeesperado** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 9
+- **pilot rebelalliance/kullbeesperado** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Configuration","Missile","Illicit","Talent"]
+  - upstream: ["Talent","Missile","Astromech","Illicit","Configuration"]
+- **pilot rebelalliance/leevantenza** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/leevantenza** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 11
+- **pilot rebelalliance/leevantenza** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Configuration","Missile","Illicit","Talent"]
+  - upstream: ["Talent","Missile","Astromech","Illicit","Configuration"]
+- **pilot rebelalliance/lukeskywalker** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 5
+- **pilot rebelalliance/lukeskywalker** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot rebelalliance/lukeskywalker** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration","Force Power","Force Power"]
+  - upstream: ["Force Power","Force Power","Torpedo","Astromech","Modification","Configuration"]
+- **pilot rebelalliance/redsquadronveteran** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/redsquadronveteran** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 8
+- **pilot rebelalliance/redsquadronveteran** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Astromech","Configuration"]
+- **pilot rebelalliance/thanekyrell** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/thanekyrell** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 6
+- **pilot rebelalliance/thanekyrell** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Missile","Astromech","Configuration"]
+- **pilot rebelalliance/wedgeantilles** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 5
+- **pilot rebelalliance/wedgeantilles** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 11
+- **pilot rebelalliance/wedgeantilles** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Torpedo","Astromech","Modification","Configuration"]
+- **pilot rebelalliance/biggsdarklighter-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/garvendreis-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/jekporkins-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/lukeskywalker-battleofyavin** `Cost` (last edited 2026-11-16)
+  - live: 15
+  - upstream: 6
+- **pilot rebelalliance/lukeskywalker-battleofyavin** `StandardLoadout` (last edited 2026-11-16)
+  - live: ["attackspeed-battleofyavin","protontorpedoes","r2d2-battleofyavin","instinctiveaim"]
+  - upstream: ["attackspeed-battleofyavin","instinctiveaim","protontorpedoes","r2d2-battleofyavin"]
+- **pilot rebelalliance/wedgeantilles-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 6
+- **pilot rebelalliance/corranhorn-t65xwing** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 4
+- **pilot rebelalliance/corranhorn-t65xwing** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 9
+- **pilot rebelalliance/corranhorn-t65xwing** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Missile","Astromech","Configuration"]
+- **pilot rebelalliance/wesjanson** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/wesjanson** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 17
+- **pilot rebelalliance/wesjanson** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Missile","Astromech","Modification","Configuration"]
+- **pilot rebelalliance/lukeskywalker-swz106** `Cost` (last edited 2026-09-13)
+  - live: 15
+  - upstream: 6
+- **pilot rebelalliance/jekporkins-swz106** `Cost` (last edited 2026-09-13)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/wedgeantilles-battleoverendor** `Cost` (last edited 2026-09-13)
+  - live: 15
+  - upstream: 6
+- **pilot rebelalliance/yendor-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/kendyidele-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot rebelalliance/kendyidele-battleoverendor** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["itsatrap-battleoverendor","modifiedr4punit-battleoverendor","ionmissiles","chaffparticles-battleoverendor"]
+  - upstream: ["itsatrap-battleoverendor","ionmissiles","modifiedr4punit-battleoverendor","chaffparticles-battleoverendor"]
+- **ship rebelalliance/tielnfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TF"]
+- **pilot rebelalliance/zeborrelios-tielnfighter** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot rebelalliance/zeborrelios-tielnfighter** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 11
+- **pilot rebelalliance/zeborrelios-tielnfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification"]
+  - upstream: ["Crew","Modification"]
+- **pilot rebelalliance/captainrex** `Cost` (last edited 2026-08-17)
+  - live: 6
+  - upstream: 3
+- **pilot rebelalliance/captainrex** `Loadout` (last edited 2026-08-17)
+  - live: 4
+  - upstream: 11
+- **pilot rebelalliance/captainrex** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Modification","Modification"]
+  - upstream: ["Talent","Talent","Modification"]
+- **pilot rebelalliance/ezrabridger-tielnfighter** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot rebelalliance/ezrabridger-tielnfighter** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 11
+- **pilot rebelalliance/ezrabridger-tielnfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification","Force Power"]
+  - upstream: ["Modification","Crew","Force Power"]
+- **pilot rebelalliance/sabinewren-tielnfighter** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot rebelalliance/sabinewren-tielnfighter** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 11
+- **pilot rebelalliance/sabinewren-tielnfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification"]
+  - upstream: ["Talent","Modification"]
+- **ship rebelalliance/ut60duwing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["UW"]
+- **pilot rebelalliance/benthictwotubes** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/benthictwotubes** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 17
+- **pilot rebelalliance/benthictwotubes** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration","Talent","Illicit"]
+  - upstream: ["Talent","Sensor","Crew","Crew","Illicit","Modification","Configuration"]
+- **pilot rebelalliance/bluesquadronscout** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/bluesquadronscout** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 22
+- **pilot rebelalliance/bluesquadronscout** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration","Talent"]
+  - upstream: ["Sensor","Crew","Crew","Modification","Configuration"]
+- **pilot rebelalliance/bodhirook** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/bodhirook** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 6
+- **pilot rebelalliance/bodhirook** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration"]
+  - upstream: ["Sensor","Crew","Crew","Modification","Configuration"]
+- **pilot rebelalliance/cassianandor** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/cassianandor** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration","Talent"]
+  - upstream: ["Talent","Sensor","Crew","Modification","Configuration"]
+- **pilot rebelalliance/hefftobber** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot rebelalliance/hefftobber** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 21
+- **pilot rebelalliance/hefftobber** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration","Talent"]
+  - upstream: ["Talent","Sensor","Crew","Crew","Modification","Configuration"]
+- **pilot rebelalliance/magvayarro** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/magvayarro** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 15
+- **pilot rebelalliance/magvayarro** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration","Talent","Illicit"]
+  - upstream: ["Talent","Sensor","Crew","Crew","Illicit","Modification","Configuration"]
+- **pilot rebelalliance/partisanrenegade** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot rebelalliance/partisanrenegade** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 22
+- **pilot rebelalliance/partisanrenegade** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration","Illicit"]
+  - upstream: ["Crew","Crew","Illicit","Configuration","Modification"]
+- **pilot rebelalliance/sawgerrera** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot rebelalliance/sawgerrera** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 13
+- **pilot rebelalliance/sawgerrera** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration","Talent","Illicit"]
+  - upstream: ["Talent","Sensor","Crew","Crew","Illicit","Modification","Configuration"]
+- **pilot rebelalliance/k2so** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/k2so** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot rebelalliance/k2so** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Configuration"]
+  - upstream: ["Sensor","Crew","Crew","Modification","Configuration"]
+- **ship rebelalliance/vcx100lightfreighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["VCX"]
+- **pilot rebelalliance/chopper** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot rebelalliance/chopper** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Gunner","Turret","Modification","Torpedo","Title"]
+  - upstream: ["Sensor","Turret","Torpedo","Crew","Crew","Modification","Title","Crew"]
+- **pilot rebelalliance/chopper** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Tail Gun","text":"While you have a docked ship, you have a primary [Rear Arc] weapon with an attack value equal to your docked ship's primary [Front Arc] attack value."}
+- **pilot rebelalliance/herasyndulla-vcx100lightfreighter** `Cost` (last edited 2026-06-09)
+  - live: 17
+  - upstream: 7
+- **pilot rebelalliance/herasyndulla-vcx100lightfreighter** `Loadout` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 22
+- **pilot rebelalliance/herasyndulla-vcx100lightfreighter** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Crew","Sensor","Gunner","Turret","Modification","Torpedo","Title","Talent","Talent"]
+  - upstream: ["Talent","Sensor","Turret","Torpedo","Crew","Crew","Modification","Title","Gunner"]
+- **pilot rebelalliance/herasyndulla-vcx100lightfreighter** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Tail Gun","text":"While you have a docked ship, you have a primary [Rear Arc] weapon with an attack value equal to your docked ship's primary [Front Arc] attack value."}
+- **pilot rebelalliance/herasyndulla-vcx100lightfreighter** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/kananjarrus** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 7
+- **pilot rebelalliance/kananjarrus** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 18
+- **pilot rebelalliance/kananjarrus** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Gunner","Turret","Modification","Torpedo","Title","Force Power"]
+  - upstream: ["Sensor","Turret","Torpedo","Crew","Crew","Modification","Title","Gunner","Force Power"]
+- **pilot rebelalliance/kananjarrus** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Tail Gun","text":"While you have a docked ship, you have a primary [Rear Arc] weapon with an attack value equal to your docked ship's primary [Front Arc] attack value."}
+- **pilot rebelalliance/lothalrebel** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot rebelalliance/lothalrebel** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 10
+- **pilot rebelalliance/lothalrebel** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Gunner","Turret","Modification","Torpedo"]
+  - upstream: ["Turret","Torpedo","Crew"]
+- **pilot rebelalliance/lothalrebel** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Tail Gun","text":"While you have a docked ship, you have a primary [Rear Arc] weapon with an attack value equal to your docked ship's primary [Front Arc] attack value."}
+- **pilot rebelalliance/alexsandrkallus** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 6
+- **pilot rebelalliance/alexsandrkallus** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 10
+- **pilot rebelalliance/alexsandrkallus** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Gunner","Turret","Modification","Torpedo","Title","Talent"]
+  - upstream: ["Talent","Sensor","Turret","Torpedo","Crew","Crew","Crew","Modification","Title"]
+- **pilot rebelalliance/alexsandrkallus** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Tail Gun","text":"While you have a docked ship, you have a primary [Rear Arc] weapon with an attack value equal to your docked ship's primary [Front Arc] attack value."}
+- **ship rebelalliance/yt2400lightfreighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["YT24"]
+- **ship rebelalliance/yt2400lightfreighter** `Stats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":4},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+  - upstream: [{"arc":"Double Turret Arc","type":"attack","value":3},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+- **pilot rebelalliance/leebo** `Cost` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 7
+- **pilot rebelalliance/leebo** `Loadout` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 22
+- **pilot rebelalliance/leebo** `Slots` (last edited 2026-06-09)
+  - live: ["Talent","Crew","Gunner","Illicit","Illicit","Modification","Missile"]
+  - upstream: ["Talent","Missile","Illicit","Illicit","Modification"]
+- **pilot rebelalliance/leebo** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, do not apply the range 0-1 bonus and roll 1 fewer attack die."}
+- **pilot rebelalliance/leebo** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/leebo** `PilotStats` (last edited 2026-06-09)
+  - live: null
+  - upstream: [{"arc":"Double Turret Arc","type":"attack","value":4},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+- **pilot rebelalliance/dashrendar** `Cost` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 8
+- **pilot rebelalliance/dashrendar** `Slots` (last edited 2026-06-09)
+  - live: ["Talent","Crew","Gunner","Illicit","Illicit","Modification","Missile"]
+  - upstream: ["Talent","Missile","Crew","Illicit","Illicit","Modification"]
+- **pilot rebelalliance/dashrendar** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, do not apply the range 0-1 bonus and roll 1 fewer attack die."}
+- **pilot rebelalliance/dashrendar** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/dashrendar** `PilotStats` (last edited 2026-06-09)
+  - live: null
+  - upstream: [{"arc":"Double Turret Arc","type":"attack","value":4},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+- **pilot rebelalliance/wildspacefringer** `Cost` (last edited 2026-06-09)
+  - live: 17
+  - upstream: 7
+- **pilot rebelalliance/wildspacefringer** `Loadout` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 19
+- **pilot rebelalliance/wildspacefringer** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Illicit","Modification","Missile"]
+  - upstream: ["Missile","Gunner","Illicit","Modification"]
+- **pilot rebelalliance/wildspacefringer** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, do not apply the range 0-1 bonus and roll 1 fewer attack die."}
+- **pilot rebelalliance/wildspacefringer** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot rebelalliance/leebo-swz103-rebelalliance** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot rebelalliance/leebo-swz103-rebelalliance** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 7
+- **pilot rebelalliance/leebo-swz103-rebelalliance** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Crew","Gunner","Illicit","Illicit","Modification","Missile","Title"]
+  - upstream: ["Talent","Missile","Illicit","Illicit","Crew","Title"]
+- **pilot rebelalliance/leebo-swz103-rebelalliance** `ShipActions` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"difficulty":"White","type":"Calculate"},{"difficulty":"White","linked":{"difficulty":"Red","type":"Rotate Arc"},"type":"Lock"},{"difficulty":"Red","type":"Barrel Roll"},{"difficulty":"White","type":"Rotate Arc"}]
+- **pilot rebelalliance/leebo-swz103-rebelalliance** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Sensor Blackout","text":"While you perform a primary attack at range 0-1, you roll 1 fewer attack die.\n\nWhile you defend at range 1, you roll 1 fewer defense die."}
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, you roll 1 less attack die. While you defend at range 1, you roll 1 less defense die."}
+- **pilot rebelalliance/dashrendar-swz103-rebelalliance** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 7
+- **pilot rebelalliance/dashrendar-swz103-rebelalliance** `Loadout` (last edited 2026-05-31)
+  - live: 24
+  - upstream: 12
+- **pilot rebelalliance/dashrendar-swz103-rebelalliance** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Crew","Illicit","Illicit","Gunner","Modification","Missile","Title"]
+  - upstream: ["Talent","Missile","Crew","Illicit","Illicit","Modification","Title"]
+- **pilot rebelalliance/dashrendar-swz103-rebelalliance** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Sensor Blackout","text":"While you perform a primary attack at range 0-1, you roll 1 fewer attack die.\n\nWhile you defend at range 1, you roll 1 fewer defense die."}
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, you roll 1 fewer attack die. While you defend at range 1, you roll 1 fewer defense die."}
+- **pilot rebelalliance/leebo-swz103-sl-rebelalliance** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 7
+- **pilot rebelalliance/leebo-swz103-sl-rebelalliance** `ShipActions` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"difficulty":"White","type":"Calculate"},{"difficulty":"White","linked":{"difficulty":"Red","type":"Rotate Arc"},"type":"Lock"},{"difficulty":"Red","type":"Barrel Roll"},{"difficulty":"White","type":"Rotate Arc"}]
+- **pilot rebelalliance/leebo-swz103-sl-rebelalliance** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Sensor Blackout","text":"While you perform a primary attack at range 0-1, you roll 1 fewer attack die.\n\nWhile you defend at range 1, you roll 1 fewer defense die."}
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, you roll 1 fewer die. While you defend at range 1, you roll 1 fewer defense die."}
+- **pilot rebelalliance/leebo-swz103-sl-rebelalliance** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["efficientprocessing","seekermissiles","outrider"]
+  - upstream: ["efficientprocessing-swz103","seekermissiles-swz103","outrider"]
+- **pilot rebelalliance/dashrendar-swz103-sl-rebelalliance** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot rebelalliance/dashrendar-swz103-sl-rebelalliance** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Sensor Blackout","text":"While you perform a primary attack at range 0-1, you roll 1 fewer attack die.\n\nWhile you defend at range 1, you roll 1 fewer defense die."}
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, you roll 1 fewer die. While you defend at range 1, you roll 1 fewer defense die."}
+- **pilot rebelalliance/dashrendar-swz103-sl-rebelalliance** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["mercenary","seekermissiles","leebo","outrider"]
+  - upstream: ["mercenary-swz103","seekermissiles-swz103","leebo-swz103","outrider"]
+- **ship rebelalliance/z95af4headhunter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Z95"]
+- **pilot rebelalliance/airencracken** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot rebelalliance/airencracken** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 6
+- **pilot rebelalliance/airencracken** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile"]
+  - upstream: ["Talent","Torpedo","Sensor","Modification"]
+- **pilot rebelalliance/banditsquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot rebelalliance/banditsquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 12
+- **pilot rebelalliance/banditsquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Missile"]
+  - upstream: ["Missile","Modification"]
+- **pilot rebelalliance/lieutenantblount** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot rebelalliance/lieutenantblount** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 11
+- **pilot rebelalliance/lieutenantblount** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile"]
+  - upstream: ["Talent","Talent","Modification"]
+- **pilot rebelalliance/talasquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot rebelalliance/talasquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 10
+- **pilot rebelalliance/talasquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Missile"]
+  - upstream: ["Talent","Modification"]
+- **ship scumandvillainy/aggressorassaultfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["AgF"]
+- **pilot scumandvillainy/ig88a** `Cost` (last edited 2026-10-11)
+  - live: 17
+  - upstream: 6
+- **pilot scumandvillainy/ig88a** `Loadout` (last edited 2026-10-11)
+  - live: 22
+  - upstream: 12
+- **pilot scumandvillainy/ig88a** `Slots` (last edited 2026-10-11)
+  - live: ["Talent","Cannon","Cannon","Sensor","Device","Illicit","Modification","Title"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Device","Illicit","Modification","Title"]
+- **pilot scumandvillainy/ig88a** `ShipAbility` (last edited 2026-10-11)
+  - live: null
+  - upstream: {"name":"Advanced Droid Brain","text":"After you perform a [Calculate] action, gain 1 calculate token."}
+- **pilot scumandvillainy/ig88a** `Standard` (last edited 2026-10-11)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/ig88b** `Cost` (last edited 2026-10-11)
+  - live: 16
+  - upstream: 6
+- **pilot scumandvillainy/ig88b** `Loadout` (last edited 2026-10-11)
+  - live: 20
+  - upstream: 16
+- **pilot scumandvillainy/ig88b** `Slots` (last edited 2026-10-11)
+  - live: ["Talent","Cannon","Cannon","Sensor","Device","Illicit","Modification","Title"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Device","Illicit","Modification","Title"]
+- **pilot scumandvillainy/ig88b** `ShipAbility` (last edited 2026-10-11)
+  - live: null
+  - upstream: {"name":"Advanced Droid Brain","text":"After you perform a [Calculate] action, gain 1 calculate token."}
+- **pilot scumandvillainy/ig88b** `Standard` (last edited 2026-10-11)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/ig88c** `Cost` (last edited 2026-10-11)
+  - live: 16
+  - upstream: 6
+- **pilot scumandvillainy/ig88c** `Loadout` (last edited 2026-10-11)
+  - live: 20
+  - upstream: 15
+- **pilot scumandvillainy/ig88c** `Slots` (last edited 2026-10-11)
+  - live: ["Talent","Cannon","Cannon","Sensor","Device","Illicit","Modification","Title"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Device","Illicit","Modification","Title"]
+- **pilot scumandvillainy/ig88c** `ShipAbility` (last edited 2026-10-11)
+  - live: null
+  - upstream: {"name":"Advanced Droid Brain","text":"After you perform a [Calculate] action, gain 1 calculate token."}
+- **pilot scumandvillainy/ig88c** `Standard` (last edited 2026-10-11)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/ig88d** `Cost` (last edited 2026-10-11)
+  - live: 15
+  - upstream: 6
+- **pilot scumandvillainy/ig88d** `Loadout` (last edited 2026-10-11)
+  - live: 18
+  - upstream: 16
+- **pilot scumandvillainy/ig88d** `Slots` (last edited 2026-10-11)
+  - live: ["Talent","Cannon","Cannon","Sensor","Device","Illicit","Modification","Title"]
+  - upstream: ["Talent","Sensor","Cannon","Cannon","Device","Illicit","Modification","Title"]
+- **pilot scumandvillainy/ig88d** `ShipAbility` (last edited 2026-10-11)
+  - live: null
+  - upstream: {"name":"Advanced Droid Brain","text":"After you perform a [Calculate] action, gain 1 calculate token."}
+- **pilot scumandvillainy/ig88d** `Standard` (last edited 2026-10-11)
+  - live: true
+  - upstream: false
+- **ship scumandvillainy/btla4ywing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["YW"]
+- **pilot scumandvillainy/crymorahgoon** `Cost` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/crymorahgoon** `Loadout` (last edited 2026-08-17)
+  - live: 4
+  - upstream: 7
+- **pilot scumandvillainy/crymorahgoon** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Modification","Device","Turret","Illicit","Missile"]
+  - upstream: ["Turret","Device","Illicit","Missile"]
+- **pilot scumandvillainy/drearenthal** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/drearenthal** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 8
+- **pilot scumandvillainy/drearenthal** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Turret","Talent","Illicit","Missile"]
+  - upstream: ["Talent","Turret","Torpedo","Astromech","Device","Illicit","Modification","Missile"]
+- **pilot scumandvillainy/hiredgun** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot scumandvillainy/hiredgun** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 6
+- **pilot scumandvillainy/hiredgun** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Turret","Illicit","Missile"]
+  - upstream: ["Turret","Torpedo","Device","Illicit","Missile"]
+- **pilot scumandvillainy/kavil** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/kavil** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 11
+- **pilot scumandvillainy/kavil** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Turret","Talent","Illicit","Missile"]
+  - upstream: ["Talent","Turret","Torpedo","Astromech","Device","Illicit","Modification","Missile"]
+- **pilot scumandvillainy/leemakai** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/leemakai** `Loadout` (last edited 2026-05-31)
+  - live: 21
+  - upstream: 17
+- **pilot scumandvillainy/leemakai** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Tech","Turret","Torpedo","Missile","Astromech","Device"]
+- **pilot scumandvillainy/arlizhadrassian** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/arlizhadrassian** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 12
+- **pilot scumandvillainy/arlizhadrassian** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Talent","Tech","Turret","Torpedo","Missile","Astromech","Device"]
+- **pilot scumandvillainy/amaxinewarrior** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/amaxinewarrior** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 14
+- **pilot scumandvillainy/amaxinewarrior** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Turret","Torpedo","Astromech","Device"]
+- **pilot scumandvillainy/padric** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/padric** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 6
+- **pilot scumandvillainy/padric** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Talent","Tech","Turret","Torpedo","Missile","Astromech","Device","Modification"]
+- **pilot scumandvillainy/jinatasecurityofficer** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot scumandvillainy/jinatasecurityofficer** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 14
+- **pilot scumandvillainy/jinatasecurityofficer** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Device","Torpedo","Turret"]
+  - upstream: ["Astromech","Turret","Torpedo","Missile","Device"]
+- **ship scumandvillainy/croccruiser** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["CRC-SC"]
+- **ship scumandvillainy/croccruiser** `Actions` (last edited 2026-05-31)
+  - live: [{"type":"Focus","difficulty":"White"},{"type":"Lock","difficulty":"White"},{"type":"Reinforce","difficulty":"White"},{"type":"Coordinate","difficulty":"Red"},{"type":"Jam","difficulty":"White"}]
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Lock"},{"difficulty":"Red","type":"Coordinate"},{"difficulty":"White","type":"Reinforce"},{"difficulty":"White","type":"Jam"}]
+- **pilot scumandvillainy/syndicatesmugglers** `Cost` (last edited 2026-05-31)
+  - live: 24
+  - upstream: 10
+- **pilot scumandvillainy/syndicatesmugglers** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Overdrive Burners","text":"While you defend, if your revealed maneuver is speed 3-5, roll 1 additional defense die."}
+- **pilot scumandvillainy/cikatrovizago-epicsl** `Cost` (last edited 2026-08-31)
+  - live: 20
+  - upstream: 8
+- **pilot scumandvillainy/cikatrovizago-epicsl** `Initiative` (last edited 2026-08-31)
+  - live: 7
+  - upstream: 0
+- **pilot scumandvillainy/cikatrovizago-epicsl** `Text` (last edited 2026-08-31)
+  - live: null
+  - upstream: 
+- **ship scumandvillainy/customizedyt1300lightfreighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["CY"]
+- **pilot scumandvillainy/freightercaptain** `Cost` (last edited 2026-06-08)
+  - live: 11
+  - upstream: 6
+- **pilot scumandvillainy/freightercaptain** `Loadout` (last edited 2026-06-08)
+  - live: 9
+  - upstream: 24
+- **pilot scumandvillainy/freightercaptain** `Limited` (last edited 2026-06-08)
+  - live: 1
+  - upstream: 0
+- **pilot scumandvillainy/freightercaptain** `Slots` (last edited 2026-06-08)
+  - live: ["Crew","Crew","Gunner","Illicit","Modification","Modification"]
+  - upstream: ["Missile","Illicit","Gunner","Crew","Crew"]
+- **pilot scumandvillainy/hansolo** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot scumandvillainy/hansolo** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 20
+- **pilot scumandvillainy/hansolo** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Illicit","Modification","Modification","Title","Talent","Talent"]
+  - upstream: ["Talent","Missile","Crew","Crew","Illicit","Modification","Title","Gunner"]
+- **pilot scumandvillainy/l337** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/l337** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 21
+- **pilot scumandvillainy/l337** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Illicit","Modification","Modification","Title"]
+  - upstream: ["Missile","Crew","Crew","Gunner","Illicit","Modification","Title"]
+- **pilot scumandvillainy/landocalrissian** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot scumandvillainy/landocalrissian** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 18
+- **pilot scumandvillainy/landocalrissian** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Illicit","Modification","Modification","Title","Talent"]
+  - upstream: ["Talent","Missile","Crew","Illicit","Illicit","Modification","Title","Gunner"]
+- **pilot scumandvillainy/hansolo-armedanddangerous** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot scumandvillainy/hansolo-armedanddangerous** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Coaxium Injectors","text":"After you fully execute a speed 3 or 4 maneuver, you may spend 1 [charge] to perform a red [slam]  action, even while stressed. After you perform a [slam] action, you suffer 1 [crit] unless you expose 1 of your damage cards."}
+  - upstream: {"name":"Coaxium Injectors","text":"After you fully execute a speed 3 or 4 maneuver, you may spend 1 [Charge] to perform a red [SLAM]  action, even while stressed. After you perform a [SLAM] action, you suffer 1 [Critical Hit] unless you expose 1 of your damage cards."}
+- **pilot scumandvillainy/hansolo-armedanddangerous** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":1,"recovers":0}
+- **pilot scumandvillainy/hansolo-armedanddangerous** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Double Turret Arc","type":"attack","value":2},{"type":"agility","value":1},{"type":"hull","value":8},{"type":"shields","value":5}]
+- **ship scumandvillainy/escapecraft** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["ES"]
+- **pilot scumandvillainy/autopilotdrone** `Cost` (last edited 2026-05-31)
+  - live: 3
+  - upstream: 1
+- **pilot scumandvillainy/l337-escapecraft** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/l337-escapecraft** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 13
+- **pilot scumandvillainy/l337-escapecraft** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification"]
+  - upstream: ["Talent","Crew","Modification"]
+- **pilot scumandvillainy/l337-escapecraft** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Co-Pilot","text":"While you are docked, your carrier ship has your pilot ability in addition to its own."}
+- **pilot scumandvillainy/landocalrissian-escapecraft** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/landocalrissian-escapecraft** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 10
+- **pilot scumandvillainy/landocalrissian-escapecraft** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification","Talent"]
+  - upstream: ["Talent","Crew","Modification"]
+- **pilot scumandvillainy/landocalrissian-escapecraft** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Co-Pilot","text":"While you are docked, your carrier ship has your pilot ability in addition to its own."}
+- **pilot scumandvillainy/outerrimpioneer** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/outerrimpioneer** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 11
+- **pilot scumandvillainy/outerrimpioneer** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification"]
+  - upstream: ["Talent","Crew","Modification"]
+- **pilot scumandvillainy/outerrimpioneer** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Co-Pilot","text":"While you are docked, your carrier ship has your pilot ability in addition to its own."}
+- **ship scumandvillainy/fangfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Fng"]
+- **pilot scumandvillainy/fennrau** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 5
+- **pilot scumandvillainy/fennrau** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 3
+- **pilot scumandvillainy/fennrau** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo","Talent"]
+  - upstream: ["Talent","Talent","Modification","Modification","Torpedo"]
+- **pilot scumandvillainy/fennrau** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot scumandvillainy/joyrekkoff** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/joyrekkoff** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot scumandvillainy/joyrekkoff** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo"]
+  - upstream: ["Talent","Missile","Torpedo","Modification","Modification"]
+- **pilot scumandvillainy/joyrekkoff** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot scumandvillainy/kadsolus** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/kadsolus** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 8
+- **pilot scumandvillainy/kadsolus** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo"]
+  - upstream: ["Talent","Missile","Modification","Modification"]
+- **pilot scumandvillainy/kadsolus** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot scumandvillainy/oldteroch** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/oldteroch** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 11
+- **pilot scumandvillainy/oldteroch** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo"]
+  - upstream: ["Talent","Talent","Torpedo","Modification","Modification"]
+- **pilot scumandvillainy/oldteroch** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot scumandvillainy/skullsquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/skullsquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot scumandvillainy/skullsquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo"]
+  - upstream: ["Torpedo","Modification"]
+- **pilot scumandvillainy/skullsquadronpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot scumandvillainy/zealousrecruit** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/zealousrecruit** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 11
+- **pilot scumandvillainy/zealousrecruit** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification","Torpedo"]
+  - upstream: ["Modification","Modification","Missile"]
+- **pilot scumandvillainy/zealousrecruit** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot scumandvillainy/mandalorianroyalguard** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot scumandvillainy/mandalorianroyalguard** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 4
+- **pilot scumandvillainy/mandalorianroyalguard** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo"]
+  - upstream: ["Talent","Missile","Modification","Modification"]
+- **pilot scumandvillainy/mandalorianroyalguard** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concordia Faceoff","text":"While you defend, if the attack range is 1 and you are in the attacker's [Front Arc], change 1 result to an [Evade] result."}
+- **pilot scumandvillainy/torphun** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot scumandvillainy/torphun** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 16
+- **pilot scumandvillainy/torphun** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Torpedo"]
+  - upstream: ["Talent","Missile","Modification","Modification"]
+- **pilot scumandvillainy/fennrau-armedanddangerous** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 6
+- **ship scumandvillainy/firesprayclasspatrolcraft** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["FPC"]
+- **pilot scumandvillainy/bobafett** `Cost` (last edited 2026-10-11)
+  - live: 20
+  - upstream: 8
+- **pilot scumandvillainy/bobafett** `Loadout` (last edited 2026-10-11)
+  - live: 20
+  - upstream: 13
+- **pilot scumandvillainy/bobafett** `Slots` (last edited 2026-10-11)
+  - live: ["Cannon","Illicit","Missile","Modification","Device","Title","Talent","Modification"]
+  - upstream: ["Talent","Cannon","Missile","Device","Illicit","Modification","Modification","Title"]
+- **pilot scumandvillainy/bountyhunter** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot scumandvillainy/bountyhunter** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 16
+- **pilot scumandvillainy/bountyhunter** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device"]
+  - upstream: ["Cannon","Missile","Device","Gunner","Illicit"]
+- **pilot scumandvillainy/emonazzameen** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot scumandvillainy/emonazzameen** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 14
+- **pilot scumandvillainy/emonazzameen** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Title","Talent"]
+  - upstream: ["Talent","Cannon","Missile","Crew","Device","Illicit","Modification","Title"]
+- **pilot scumandvillainy/kathscarlet** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot scumandvillainy/kathscarlet** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 6
+- **pilot scumandvillainy/kathscarlet** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Title","Talent"]
+  - upstream: ["Talent","Cannon","Missile","Crew","Device","Illicit","Modification","Title"]
+- **pilot scumandvillainy/koshkafrost** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot scumandvillainy/koshkafrost** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 15
+- **pilot scumandvillainy/koshkafrost** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Talent","Title"]
+  - upstream: ["Talent","Cannon","Missile","Crew","Device","Illicit","Modification","Title"]
+- **pilot scumandvillainy/krassistrelix** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot scumandvillainy/krassistrelix** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 20
+- **pilot scumandvillainy/krassistrelix** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Talent"]
+  - upstream: ["Talent","Cannon","Cannon","Missile","Crew","Device","Illicit","Modification","Title"]
+- **pilot scumandvillainy/hondoohnaka** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot scumandvillainy/hondoohnaka** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 10
+- **pilot scumandvillainy/hondoohnaka** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Title"]
+  - upstream: ["Cannon","Cannon","Missile","Crew","Device","Illicit","Illicit","Modification","Title"]
+- **pilot scumandvillainy/bobafett-armedanddangerous** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 7
+- **pilot scumandvillainy/bobafett-armedanddangerous** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["homeingbeacon-armedanddangerous","fennecshand-armedanddangerous","seismiccharges","slavei-swz82"]
+  - upstream: ["homingbeacon-armedanddangerous","fennecshand-armedanddangerous","seismiccharges","slavei-swz82"]
+- **ship scumandvillainy/g1astarfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["G1A"]
+- **pilot scumandvillainy/4lom** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/4lom** `Loadout` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 15
+- **pilot scumandvillainy/4lom** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Missile","Sensor","Modification","Title","Talent"]
+  - upstream: ["Talent","Sensor","Crew","Illicit","Modification","Title"]
+- **pilot scumandvillainy/4lom** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/gandfindsman** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/gandfindsman** `Loadout` (last edited 2026-06-09)
+  - live: 8
+  - upstream: 6
+- **pilot scumandvillainy/gandfindsman** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Missile","Sensor","Modification"]
+  - upstream: ["Sensor","Crew","Illicit","Modification"]
+- **pilot scumandvillainy/gandfindsman** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/zuckuss** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/zuckuss** `Loadout` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 6
+- **pilot scumandvillainy/zuckuss** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Missile","Sensor","Modification","Title","Talent"]
+  - upstream: ["Talent","Sensor","Crew","Illicit","Modification","Title"]
+- **pilot scumandvillainy/zuckuss** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/zuckuss-armedanddangerous** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/zuckuss-armedanddangerous** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Enduring Limitations","text":"At the end of the Activation Phase, if you have 3 or more stress tokens, you must remove 1 stress token and suffer 1 [hit] damage."}
+  - upstream: {"name":"Enduring Limitations","text":"At the end of the Activation Phase, if you have 3 or more stress tokens, you must remove 1 stress token and suffer 1 [Hit] damage."}
+- **pilot scumandvillainy/zuckuss-armedanddangerous** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["persistanttracker-armedanddangerous","tractorbeam","4lom-armedanddangerous","misthunter-armedanddangerous"]
+  - upstream: ["persistenttracker-armedanddangerous","tractorbeam","4lom-armedanddangerous","misthunter-armedanddangerous"]
+- **ship scumandvillainy/gauntletfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GtF"]
+- **ship scumandvillainy/gauntletfighter** `Actions` (last edited 2026-05-31)
+  - live: [{"type":"Focus","difficulty":"White"},{"type":"Reinforce","difficulty":"Red"},{"type":"Lock","difficulty":"White"},{"type":"Coordinate","difficulty":"Red"}]
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Lock"},{"difficulty":"Red","type":"Reinforce"},{"difficulty":"Red","type":"Coordinate"}]
+- **pilot scumandvillainy/maul** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 7
+- **pilot scumandvillainy/maul** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 12
+- **pilot scumandvillainy/maul** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Force Power","Force Power","Title"]
+  - upstream: ["Force Power","Force Power","Crew","Gunner","Device","Illicit","Modification","Modification","Configuration","Title"]
+- **pilot scumandvillainy/rookkast** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 6
+- **pilot scumandvillainy/rookkast** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 8
+- **pilot scumandvillainy/rookkast** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Talent"]
+  - upstream: ["Talent","Crew","Gunner","Device","Illicit","Modification","Configuration"]
+- **pilot scumandvillainy/shadowcollectiveoperator** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 7
+- **pilot scumandvillainy/shadowcollectiveoperator** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 20
+- **pilot scumandvillainy/shadowcollectiveoperator** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration"]
+  - upstream: ["Crew","Gunner","Device","Device","Illicit","Modification","Configuration"]
+- **pilot scumandvillainy/bokatankryze-armedanddangerous** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot scumandvillainy/bokatankryze-armedanddangerous** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Winged Reversal","text":"After you reveal a turn [[Turn Left] or [Turn Right]] maneuver, you may spend 1 [Charge], gain 1 strain token and increase its difficulty. If you do, perform that maneuver as a Tallon Roll [[Tallon Roll Left] or [Tallon Roll Right]] maneuver in the same direction instead."}
+- **ship scumandvillainy/hwk290lightfreighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["HK"]
+- **pilot scumandvillainy/dacebonearm** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/dacebonearm** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/dacebonearm** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification","Device","Talent","Title"]
+  - upstream: ["Talent","Crew","Device","Illicit","Illicit","Modification","Title"]
+- **pilot scumandvillainy/palobgodalhi** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot scumandvillainy/palobgodalhi** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 9
+- **pilot scumandvillainy/palobgodalhi** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification","Device","Talent","Title"]
+  - upstream: ["Talent","Crew","Device","Illicit","Modification","Modification","Title"]
+- **pilot scumandvillainy/spicerunner** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/spicerunner** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 7
+- **pilot scumandvillainy/spicerunner** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification","Device"]
+  - upstream: ["Crew","Device","Illicit","Modification"]
+- **pilot scumandvillainy/torkilmux** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 5
+- **pilot scumandvillainy/torkilmux** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 11
+- **pilot scumandvillainy/torkilmux** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification","Device"]
+  - upstream: ["Crew","Device","Illicit","Modification","Modification","Title"]
+- **pilot scumandvillainy/gamutkey** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 5
+- **pilot scumandvillainy/gamutkey** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 15
+- **pilot scumandvillainy/gamutkey** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification","Device","Talent"]
+  - upstream: ["Talent","Crew","Device","Illicit","Modification","Modification","Title"]
+- **pilot scumandvillainy/gamutkey** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":2,"recovers":1}
+- **pilot scumandvillainy/kananjarrus-hwk290lightfreighter** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 5
+- **pilot scumandvillainy/kananjarrus-hwk290lightfreighter** `Loadout` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 6
+- **pilot scumandvillainy/kananjarrus-hwk290lightfreighter** `Slots` (last edited 2026-08-17)
+  - live: ["Crew","Illicit","Modification","Device","Force Power"]
+  - upstream: ["Force Power","Crew","Device","Illicit","Modification","Modification","Title"]
+- **pilot scumandvillainy/tapusk** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot scumandvillainy/tapusk** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Illicit","Modification","Device","Talent"]
+  - upstream: ["Talent","Crew","Device","Illicit","Modification","Modification","Title"]
+- **ship scumandvillainy/jumpmaster5000** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["JM5"]
+- **pilot scumandvillainy/contractedscout** `Cost` (last edited 2026-06-08)
+  - live: 10
+  - upstream: 6
+- **pilot scumandvillainy/contractedscout** `Loadout` (last edited 2026-06-08)
+  - live: 8
+  - upstream: 20
+- **pilot scumandvillainy/contractedscout** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **pilot scumandvillainy/contractedscout** `Slots` (last edited 2026-06-08)
+  - live: ["Cannon","Crew","Gunner","Illicit","Modification"]
+  - upstream: ["Cannon","Torpedo","Illicit","Crew","Gunner"]
+- **pilot scumandvillainy/dengar** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot scumandvillainy/dengar** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 14
+- **pilot scumandvillainy/dengar** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Gunner","Illicit","Modification","Torpedo","Talent","Title"]
+  - upstream: ["Talent","Cannon","Torpedo","Crew","Gunner","Illicit","Modification","Title"]
+- **pilot scumandvillainy/manaroo** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/manaroo** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 15
+- **pilot scumandvillainy/manaroo** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Gunner","Illicit","Modification","Torpedo","Talent","Title"]
+  - upstream: ["Talent","Cannon","Torpedo","Crew","Gunner","Illicit","Modification","Title"]
+- **pilot scumandvillainy/teltrevura** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot scumandvillainy/teltrevura** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Gunner","Illicit","Modification","Torpedo","Talent"]
+  - upstream: ["Talent","Cannon","Cannon","Torpedo","Crew","Gunner","Illicit","Modification"]
+- **pilot scumandvillainy/nomlumb** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot scumandvillainy/nomlumb** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 21
+- **pilot scumandvillainy/nomlumb** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Gunner","Illicit","Modification","Torpedo"]
+  - upstream: ["Cannon","Cannon","Torpedo","Crew","Gunner","Illicit","Modification"]
+- **pilot scumandvillainy/dengar-armedanddangerous** `Cost` (last edited 2026-08-17)
+  - live: 16
+  - upstream: 6
+- **ship scumandvillainy/kihraxzfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["KXZ"]
+- **pilot scumandvillainy/blacksunace** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/blacksunace** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Illicit","Modification","Modification","Missile","Talent"]
+  - upstream: ["Talent","Illicit","Modification"]
+- **pilot scumandvillainy/blacksunace** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/captainjostero** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/captainjostero** `Loadout` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 11
+- **pilot scumandvillainy/captainjostero** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Illicit","Modification","Modification","Missile"]
+  - upstream: ["Missile","Illicit","Illicit","Modification","Modification"]
+- **pilot scumandvillainy/captainjostero** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/cartelmarauder** `Cost` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 5
+- **pilot scumandvillainy/cartelmarauder** `Loadout` (last edited 2026-06-09)
+  - live: 4
+  - upstream: 15
+- **pilot scumandvillainy/cartelmarauder** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Illicit","Modification","Modification","Missile"]
+  - upstream: ["Illicit","Modification","Missile"]
+- **pilot scumandvillainy/cartelmarauder** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/graz** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/graz** `Loadout` (last edited 2026-06-09)
+  - live: 16
+  - upstream: 7
+- **pilot scumandvillainy/graz** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Illicit","Modification","Modification","Missile","Talent"]
+  - upstream: ["Talent","Missile","Illicit","Illicit","Modification","Modification"]
+- **pilot scumandvillainy/graz** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/talonbanecobra** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 4
+- **pilot scumandvillainy/talonbanecobra** `Loadout` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 4
+- **pilot scumandvillainy/talonbanecobra** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Illicit","Modification","Modification","Missile","Talent"]
+  - upstream: ["Talent","Missile","Illicit","Illicit","Modification","Modification"]
+- **pilot scumandvillainy/talonbanecobra** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/viktorhel** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 5
+- **pilot scumandvillainy/viktorhel** `Loadout` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 22
+- **pilot scumandvillainy/viktorhel** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Illicit","Modification","Modification","Missile","Talent"]
+  - upstream: ["Talent","Missile","Illicit","Illicit","Modification","Modification"]
+- **pilot scumandvillainy/viktorhel** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship scumandvillainy/lancerclasspursuitcraft** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["LPC"]
+- **pilot scumandvillainy/asajjventress** `Cost` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 7
+- **pilot scumandvillainy/asajjventress** `Loadout` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 23
+- **pilot scumandvillainy/asajjventress** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Illicit","Modification","Force Power"]
+  - upstream: ["Crew","Force Power","Illicit","Illicit","Modification","Force Power"]
+- **pilot scumandvillainy/asajjventress** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/ketsuonyo** `Cost` (last edited 2026-08-17)
+  - live: 16
+  - upstream: 6
+- **pilot scumandvillainy/ketsuonyo** `Loadout` (last edited 2026-08-17)
+  - live: 12
+  - upstream: 11
+- **pilot scumandvillainy/ketsuonyo** `Slots` (last edited 2026-08-17)
+  - live: ["Crew","Illicit","Illicit","Modification","Talent","Title"]
+  - upstream: ["Talent","Crew","Illicit","Illicit","Modification","Title"]
+- **pilot scumandvillainy/ketsuonyo** `Standard` (last edited 2026-08-17)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/sabinewren-lancerclasspursuitcraft** `Cost` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 6
+- **pilot scumandvillainy/sabinewren-lancerclasspursuitcraft** `Loadout` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 19
+- **pilot scumandvillainy/sabinewren-lancerclasspursuitcraft** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Illicit","Modification","Talent","Title"]
+  - upstream: ["Talent","Crew","Illicit","Illicit","Modification","Title"]
+- **pilot scumandvillainy/sabinewren-lancerclasspursuitcraft** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/shadowporthunter** `Cost` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 6
+- **pilot scumandvillainy/shadowporthunter** `Loadout` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 15
+- **pilot scumandvillainy/shadowporthunter** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Illicit","Modification"]
+  - upstream: ["Illicit","Illicit","Modification","Crew"]
+- **pilot scumandvillainy/shadowporthunter** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship scumandvillainy/m12lkimogilafighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["M12"]
+- **pilot scumandvillainy/cartelexecutioner** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/cartelexecutioner** `Loadout` (last edited 2026-06-09)
+  - live: 8
+  - upstream: 5
+- **pilot scumandvillainy/cartelexecutioner** `Slots` (last edited 2026-06-09)
+  - live: ["Astromech","Illicit","Missile","Torpedo","Modification"]
+  - upstream: ["Illicit","Torpedo","Missile","Astromech","Modification"]
+- **pilot scumandvillainy/cartelexecutioner** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [Bullseye Arc], defense dice cannot be modified using green tokens."}
+- **pilot scumandvillainy/cartelexecutioner** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/dalanoberos** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/dalanoberos** `Loadout` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 7
+- **pilot scumandvillainy/dalanoberos** `Slots` (last edited 2026-06-09)
+  - live: ["Astromech","Illicit","Missile","Torpedo","Modification","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Astromech","Illicit","Modification"]
+- **pilot scumandvillainy/dalanoberos** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [Bullseye Arc], defense dice cannot be modified using green tokens."}
+- **pilot scumandvillainy/dalanoberos** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/toranikulda** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/toranikulda** `Loadout` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 17
+- **pilot scumandvillainy/toranikulda** `Slots` (last edited 2026-06-09)
+  - live: ["Astromech","Illicit","Missile","Torpedo","Modification","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Astromech","Illicit","Modification"]
+- **pilot scumandvillainy/toranikulda** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [Bullseye Arc], defense dice cannot be modified using green tokens."}
+- **pilot scumandvillainy/toranikulda** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship scumandvillainy/m3ainterceptor** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["M3A"]
+- **pilot scumandvillainy/cartelspacer** `Cost` (last edited 2026-06-08)
+  - live: 6
+  - upstream: 3
+- **pilot scumandvillainy/cartelspacer** `Loadout` (last edited 2026-06-08)
+  - live: 0
+  - upstream: 6
+- **pilot scumandvillainy/cartelspacer** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **pilot scumandvillainy/cartelspacer** `Slots` (last edited 2026-06-08)
+  - live: ["Modification","Illicit"]
+  - upstream: ["Modification"]
+- **pilot scumandvillainy/cartelspacer** `ShipAbility` (last edited 2026-06-08)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot scumandvillainy/genesisred** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot scumandvillainy/genesisred** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent","Illicit"]
+  - upstream: ["Talent","Modification"]
+- **pilot scumandvillainy/genesisred** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot scumandvillainy/inaldra** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/inaldra** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 6
+- **pilot scumandvillainy/inaldra** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Illicit"]
+  - upstream: ["Modification"]
+- **pilot scumandvillainy/inaldra** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot scumandvillainy/laetinashera** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 3
+- **pilot scumandvillainy/laetinashera** `Loadout` (last edited 2026-08-17)
+  - live: 16
+  - upstream: 4
+- **pilot scumandvillainy/laetinashera** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Talent","Illicit"]
+  - upstream: ["Talent","Modification"]
+- **pilot scumandvillainy/laetinashera** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot scumandvillainy/quinnjast** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 4
+- **pilot scumandvillainy/quinnjast** `Loadout` (last edited 2026-08-17)
+  - live: 17
+  - upstream: 16
+- **pilot scumandvillainy/quinnjast** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Talent","Illicit"]
+  - upstream: ["Talent","Cannon","Modification"]
+- **pilot scumandvillainy/quinnjast** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot scumandvillainy/serissu** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/serissu** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 6
+- **pilot scumandvillainy/serissu** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent"]
+  - upstream: ["Talent","Talent","Cannon","Modification","Modification"]
+- **pilot scumandvillainy/serissu** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot scumandvillainy/sunnybounder** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/sunnybounder** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot scumandvillainy/tansariipointveteran** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot scumandvillainy/tansariipointveteran** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 13
+- **pilot scumandvillainy/tansariipointveteran** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent","Illicit"]
+  - upstream: ["Talent","Sensor","Modification","Modification"]
+- **pilot scumandvillainy/tansariipointveteran** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot scumandvillainy/g4rgorvm** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/g4rgorvm** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 11
+- **pilot scumandvillainy/g4rgorvm** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **ship scumandvillainy/modifiedtielnfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Tmg"]
+- **pilot scumandvillainy/ahhav** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/ahhav** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification","Talent"]
+  - upstream: ["Talent","Illicit","Illicit","Modification"]
+- **pilot scumandvillainy/ahhav** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Notched Stabilizers","text":"While you move, you ignore asteroids."}
+- **pilot scumandvillainy/captainseevor** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/captainseevor** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 6
+- **pilot scumandvillainy/captainseevor** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification","Talent"]
+  - upstream: ["Talent","Missile","Modification"]
+- **pilot scumandvillainy/captainseevor** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Notched Stabilizers","text":"While you move, you ignore asteroids."}
+- **pilot scumandvillainy/foremanproach** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/foremanproach** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 10
+- **pilot scumandvillainy/foremanproach** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification","Talent","Illicit"]
+  - upstream: ["Talent","Talent","Modification"]
+- **pilot scumandvillainy/foremanproach** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Notched Stabilizers","text":"While you move, you ignore asteroids."}
+- **pilot scumandvillainy/miningguildsurveyor** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 2
+- **pilot scumandvillainy/miningguildsurveyor** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 0
+- **pilot scumandvillainy/miningguildsurveyor** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification"]
+  - upstream: ["Talent"]
+- **pilot scumandvillainy/miningguildsurveyor** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Notched Stabilizers","text":"While you move, you ignore asteroids."}
+- **pilot scumandvillainy/overseeryushyn** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot scumandvillainy/overseeryushyn** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 12
+- **pilot scumandvillainy/overseeryushyn** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification","Illicit"]
+  - upstream: ["Talent","Illicit","Modification"]
+- **pilot scumandvillainy/overseeryushyn** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Notched Stabilizers","text":"While you move, you ignore asteroids."}
+- **pilot scumandvillainy/miningguildsentry** `Cost` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 3
+- **pilot scumandvillainy/miningguildsentry** `Loadout` (last edited 2026-05-31)
+  - live: 1
+  - upstream: 8
+- **pilot scumandvillainy/miningguildsentry** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification"]
+  - upstream: ["Illicit"]
+- **pilot scumandvillainy/miningguildsentry** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Notched Stabilizers","text":"While you move, you ignore asteroids."}
+- **pilot scumandvillainy/lapin** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/lapin** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 7
+- **pilot scumandvillainy/lapin** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Modification","Talent"]
+  - upstream: ["Talent","Cannon","Modification","Modification"]
+- **pilot scumandvillainy/themandalorian-armedanddangerous** `Cost` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/themandalorian-armedanddangerous** `ShipAbility` (last edited 2026-08-17)
+  - live: {"name":"Restored Speedster","text":"While you have exactly 1 disarm token, you may perform primary attacks against enemy objects in your [Bullseye Arc]"}
+  - upstream: {"name":"Restored Speedster","text":"While you have exactly 1 disarm token, you may perform primary attacks against enemy objects in your [Bullseye Arc]."}
+- **ship scumandvillainy/quadrijettransferspacetug** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["QUA"]
+- **pilot scumandvillainy/constablezuvio** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/constablezuvio** `Loadout` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 23
+- **pilot scumandvillainy/constablezuvio** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Modification","Talent","Device"]
+  - upstream: ["Talent","Device","Device","Illicit","Modification","Tech"]
+- **pilot scumandvillainy/constablezuvio** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Spacetug Tractor Array","text":"Action: Choose a ship in your [Front Arc] at range 1. That ship gains 1 tractor token, or 2 tractor tokens if it is in your [Bullseye Arc] at range 1."}
+- **pilot scumandvillainy/constablezuvio** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/jakkugunrunner** `Cost` (last edited 2026-06-09)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/jakkugunrunner** `Loadout` (last edited 2026-06-09)
+  - live: 4
+  - upstream: 7
+- **pilot scumandvillainy/jakkugunrunner** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Modification"]
+  - upstream: ["Device","Illicit"]
+- **pilot scumandvillainy/jakkugunrunner** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Spacetug Tractor Array","text":"Action: Choose a ship in your [Front Arc] at range 1. That ship gains 1 tractor token, or 2 tractor tokens if it is in your [Bullseye Arc] at range 1."}
+- **pilot scumandvillainy/jakkugunrunner** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/sarcoplank** `Cost` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 3
+- **pilot scumandvillainy/sarcoplank** `Loadout` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 10
+- **pilot scumandvillainy/sarcoplank** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Modification","Illicit","Tech"]
+  - upstream: ["Crew","Device","Illicit","Illicit","Modification","Tech"]
+- **pilot scumandvillainy/sarcoplank** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Spacetug Tractor Array","text":"Action: Choose a ship in your [Front Arc] at range 1. That ship gains 1 tractor token, or 2 tractor tokens if it is in your [Bullseye Arc] at range 1."}
+- **pilot scumandvillainy/sarcoplank** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/unkarplutt** `Cost` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 3
+- **pilot scumandvillainy/unkarplutt** `Loadout` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 6
+- **pilot scumandvillainy/unkarplutt** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Illicit","Modification","Modification"]
+  - upstream: ["Crew","Device","Illicit","Modification","Tech"]
+- **pilot scumandvillainy/unkarplutt** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Spacetug Tractor Array","text":"Action: Choose a ship in your [Front Arc] at range 1. That ship gains 1 tractor token, or 2 tractor tokens if it is in your [Bullseye Arc] at range 1."}
+- **pilot scumandvillainy/unkarplutt** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship scumandvillainy/rogueclassstarfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["RCS"]
+- **pilot scumandvillainy/cadbane** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot scumandvillainy/cadbane** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 13
+- **pilot scumandvillainy/cadbane** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Illicit","Modification","Modification","Missile","Talent","Title"]
+  - upstream: ["Talent","Cannon","Cannon","Missile","Illicit","Illicit","Modification","Title"]
+- **pilot scumandvillainy/cadbane** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [Bullseye Arc], defense dice cannot be modified using green tokens."}
+- **pilot scumandvillainy/viktorhel-rogueclassstarfighter** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/viktorhel-rogueclassstarfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Illicit","Modification","Modification","Talent"]
+  - upstream: ["Talent","Cannon","Cannon","Missile","Illicit","Modification"]
+- **pilot scumandvillainy/viktorhel-rogueclassstarfighter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [Bullseye Arc], defense dice cannot be modified using green tokens."}
+- **pilot scumandvillainy/nomlumb-rogueclassstarfighter** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/nomlumb-rogueclassstarfighter** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 11
+- **pilot scumandvillainy/nomlumb-rogueclassstarfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Illicit","Modification","Modification"]
+  - upstream: ["Talent","Cannon","Cannon","Missile","Illicit","Modification","Modification"]
+- **pilot scumandvillainy/nomlumb-rogueclassstarfighter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [Bullseye Arc], defense dice cannot be modified using green tokens."}
+- **pilot scumandvillainy/outerrimhunter** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot scumandvillainy/outerrimhunter** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 15
+- **pilot scumandvillainy/outerrimhunter** `Slots` (last edited 2026-05-31)
+  - live: ["Illicit","Modification","Modification","Cannon","Cannon"]
+  - upstream: ["Cannon","Cannon","Illicit","Modification"]
+- **pilot scumandvillainy/outerrimhunter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [Bullseye Arc], defense dice cannot be modified using green tokens."}
+- **pilot scumandvillainy/durge** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/durge** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 8
+- **pilot scumandvillainy/durge** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Illicit","Illicit","Modification","Modification","Talent"]
+  - upstream: ["Talent","Talent","Cannon","Cannon","Illicit","Modification"]
+- **pilot scumandvillainy/cadbane-armedanddangerous** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot scumandvillainy/cadbane-armedanddangerous** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [bullseye], defense dice cannot be modified using green tokens."}
+  - upstream: {"name":"Dead to Rights","text":"While you perform an attack, if the defender is in your [Bullseye Arc], defense dice cannot be modified using green tokens."}
+- **ship scumandvillainy/scurrgh6bomber** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["SRG"]
+- **pilot scumandvillainy/captainnym** `Cost` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 5
+- **pilot scumandvillainy/captainnym** `Loadout` (last edited 2026-06-09)
+  - live: 22
+  - upstream: 18
+- **pilot scumandvillainy/captainnym** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Gunner","Modification","Device","Device","Turret","Talent","Title"]
+  - upstream: ["Talent","Turret","Crew","Device","Device","Modification","Title","Gunner"]
+- **pilot scumandvillainy/captainnym** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/lokrevenant** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 6
+- **pilot scumandvillainy/lokrevenant** `Loadout` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 25
+- **pilot scumandvillainy/lokrevenant** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Gunner","Modification","Device","Device","Turret"]
+  - upstream: ["Turret","Device","Device","Gunner","Crew","Modification"]
+- **pilot scumandvillainy/lokrevenant** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/solsixxa** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/solsixxa** `Loadout` (last edited 2026-06-09)
+  - live: 16
+  - upstream: 21
+- **pilot scumandvillainy/solsixxa** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Gunner","Modification","Device","Device","Turret","Talent","Illicit"]
+  - upstream: ["Talent","Turret","Crew","Device","Device","Modification","Gunner"]
+- **pilot scumandvillainy/solsixxa** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship scumandvillainy/st70assaultship** `Dial` (last edited 2026-05-31)
+  - live: ["0OR","1TR","1BW","1FB","1NW","1YR","2TW","2ER","2BW","2FB","2NW","2YW","2RR","3TR","3BW","3FB","3NW","3YR","4FB","5KR"]
+  - upstream: ["0OR","1TR","1BW","1FB","1NW","1YR","2ER","2TW","2BW","2FB","2NW","2YW","2RR","3TR","3BW","3FB","3NW","3YR","4FB","5KR"]
+- **ship scumandvillainy/st70assaultship** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["ST70"]
+- **pilot scumandvillainy/themandalorian** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot scumandvillainy/themandalorian** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 25
+- **pilot scumandvillainy/themandalorian** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Illicit","Modification","Talent","Title"]
+  - upstream: ["Talent","Crew","Gunner","Illicit","Illicit","Modification","Title"]
+- **pilot scumandvillainy/q90** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot scumandvillainy/q90** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 14
+- **pilot scumandvillainy/q90** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Illicit","Modification","Talent","Title"]
+  - upstream: ["Crew","Gunner","Illicit","Illicit","Modification","Title"]
+- **pilot scumandvillainy/guildbountyhunter** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 5
+- **pilot scumandvillainy/guildbountyhunter** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 6
+- **pilot scumandvillainy/guildbountyhunter** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Illicit","Modification","Talent"]
+  - upstream: ["Talent","Crew","Gunner","Illicit","Illicit","Modification"]
+- **pilot scumandvillainy/outerrimenforcer** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot scumandvillainy/outerrimenforcer** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 10
+- **pilot scumandvillainy/outerrimenforcer** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Illicit","Modification"]
+  - upstream: ["Crew","Gunner","Illicit","Modification","Modification"]
+- **ship scumandvillainy/starviperclassattackplatform** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["SV"]
+- **pilot scumandvillainy/blacksunassassin** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 5
+- **pilot scumandvillainy/blacksunassassin** `Loadout` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 12
+- **pilot scumandvillainy/blacksunassassin** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Modification","Sensor","Torpedo","Talent","Tech"]
+  - upstream: ["Tech","Illicit","Talent","Sensor"]
+- **pilot scumandvillainy/blacksunassassin** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Microthrusters","text":"While you perform a barrel roll, you must use the [Bank Left] or [Bank Right] template instead of the [Straight] template."}
+- **pilot scumandvillainy/blacksunassassin** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/blacksunenforcer** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/blacksunenforcer** `Loadout` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 7
+- **pilot scumandvillainy/blacksunenforcer** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Modification","Sensor","Torpedo","Tech"]
+  - upstream: ["Illicit","Tech"]
+- **pilot scumandvillainy/blacksunenforcer** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Microthrusters","text":"While you perform a barrel roll, you must use the [Bank Left] or [Bank Right] template instead of the [Straight] template."}
+- **pilot scumandvillainy/blacksunenforcer** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/dalanoberos-starviperclassattackplatform** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot scumandvillainy/dalanoberos-starviperclassattackplatform** `Loadout` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 3
+- **pilot scumandvillainy/dalanoberos-starviperclassattackplatform** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Modification","Sensor","Torpedo","Talent","Tech"]
+  - upstream: ["Talent","Tech","Torpedo","Modification"]
+- **pilot scumandvillainy/dalanoberos-starviperclassattackplatform** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Microthrusters","text":"While you perform a barrel roll, you must use the [Bank Left] or [Bank Right] template instead of the [Straight] template."}
+- **pilot scumandvillainy/dalanoberos-starviperclassattackplatform** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/guri** `Cost` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 5
+- **pilot scumandvillainy/guri** `Loadout` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 8
+- **pilot scumandvillainy/guri** `Slots` (last edited 2026-06-09)
+  - live: ["Illicit","Modification","Sensor","Torpedo","Talent","Title","Tech"]
+  - upstream: ["Talent","Sensor","Tech","Torpedo","Modification","Title"]
+- **pilot scumandvillainy/guri** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Microthrusters","text":"While you perform a barrel roll, you must use the [Bank Left] or [Bank Right] template instead of the [Straight] template."}
+- **pilot scumandvillainy/guri** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/princexizor** `Cost` (last edited 2026-08-17)
+  - live: 12
+  - upstream: 5
+- **pilot scumandvillainy/princexizor** `Loadout` (last edited 2026-08-17)
+  - live: 18
+  - upstream: 14
+- **pilot scumandvillainy/princexizor** `Slots` (last edited 2026-08-17)
+  - live: ["Illicit","Modification","Sensor","Torpedo","Talent","Title","Tech"]
+  - upstream: ["Talent","Tech","Torpedo","Modification","Title"]
+- **pilot scumandvillainy/princexizor** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Microthrusters","text":"While you perform a barrel roll, you must use the [Bank Left] or [Bank Right] template instead of the [Straight] template."}
+- **pilot scumandvillainy/princexizor** `Standard` (last edited 2026-08-17)
+  - live: true
+  - upstream: false
+- **pilot scumandvillainy/princexizor-armedanddangerous** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot scumandvillainy/princexizor-armedanddangerous** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Adaptive Microthrusters","text":"While you perform a barrel roll, you may spend 1 [charge] to use the [bank left] or [bank right] template instead of the [straight] template."}
+  - upstream: {"name":"Adaptive Microthrusters","text":"While you perform a barrel roll, you may spend 1 [Charge] to use the [Bank Left] or [Bank Right] template instead of the [Straight] template."}
+- **ship scumandvillainy/tridentclassassaultship** `Name` (last edited 2026-09-13)
+  - live: Trident-class Assault Ship
+  - upstream: Trident-Class Assault Ship
+- **ship scumandvillainy/tridentclassassaultship** `Dial` (last edited 2026-09-13)
+  - live: []
+  - upstream: ["0BR","0OR","0NR","1SW","2BB","2NB","2FB","2SR","3NW","3FB","3BW","4FB","4KR","5FW"]
+- **ship scumandvillainy/tridentclassassaultship** `DialCodes` (last edited 2026-09-13)
+  - live: null
+  - upstream: ["TAS"]
+- **ship scumandvillainy/tridentclassassaultship** `Stats` (last edited 2026-09-13)
+  - live: [{"arc":"Front Arc","type":"attack","value":3},{"type":"hull","value":10},{"type":"shields","value":4,"recovers":1},{"type":"energy","value":3,"recovers":2}]
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":0},{"type":"hull","value":10},{"type":"shields","value":4,"recovers":1},{"type":"energy","value":3,"recovers":2}]
+- **pilot scumandvillainy/lawlesspirates** `Cost` (last edited 2026-05-31)
+  - live: 26
+  - upstream: 11
+- **pilot scumandvillainy/lawlesspirates** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Tractor Grasp","text":"After you perform a Tractor Tentacles attack that hits, the defender gains 1 tractor token."}
+- **pilot scumandvillainy/lawlesspirates** `Engagement` (last edited 2026-05-31)
+  - live: null
+  - upstream: 0
+- **pilot scumandvillainy/sorctormo-epicsl** `Cost` (last edited 2026-08-31)
+  - live: 19
+  - upstream: 8
+- **pilot scumandvillainy/sorctormo-epicsl** `Initiative` (last edited 2026-08-31)
+  - live: 8
+  - upstream: 0
+- **pilot scumandvillainy/sorctormo-epicsl** `Text` (last edited 2026-08-31)
+  - live: null
+  - upstream: 
+- **ship scumandvillainy/yv666lightfreighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["YV6"]
+- **pilot scumandvillainy/bossk** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 6
+- **pilot scumandvillainy/bossk** `Loadout` (last edited 2026-05-31)
+  - live: 21
+  - upstream: 16
+- **pilot scumandvillainy/bossk** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Modification","Cannon","Missile","Talent","Title","Gunner"]
+  - upstream: ["Talent","Cannon","Missile","Crew","Crew","Illicit","Modification","Title","Gunner"]
+- **pilot scumandvillainy/lattsrazzi** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot scumandvillainy/lattsrazzi** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 18
+- **pilot scumandvillainy/lattsrazzi** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Modification","Cannon","Missile","Talent","Title","Gunner"]
+  - upstream: ["Talent","Cannon","Missile","Crew","Crew","Illicit","Modification","Title","Gunner"]
+- **pilot scumandvillainy/moraloeval** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot scumandvillainy/moraloeval** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 14
+- **pilot scumandvillainy/moraloeval** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Modification","Talent","Gunner"]
+  - upstream: ["Talent","Cannon","Missile","Crew","Crew","Illicit","Modification","Gunner"]
+- **pilot scumandvillainy/trandoshanslaver** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 7
+- **pilot scumandvillainy/trandoshanslaver** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 27
+- **pilot scumandvillainy/trandoshanslaver** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Modification","Gunner"]
+  - upstream: ["Cannon","Missile","Crew","Crew","Gunner","Modification"]
+- **pilot scumandvillainy/doctoraphra** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot scumandvillainy/doctoraphra** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Illicit","Modification","Talent","Gunner"]
+  - upstream: ["Cannon","Missile","Crew","Crew","Gunner","Illicit","Illicit","Modification","Modification"]
+- **pilot scumandvillainy/bossk-armedanddangerous** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot scumandvillainy/bossk-armedanddangerous** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Imposing Behemoth","text":"While an enemy ship at range 0 defends, if you are reinforced and the defender is in the [full front arc] or [full rear arc] matching your reinforce token, that enemy ship rolls 1 fewer defense die."}
+  - upstream: {"name":"Imposing Behemoth","text":"While an enemy ship at range 0 defends, if you are reinforced and the defender is in the [Full Front Arc] or [Full Rear Arc] matching your reinforce token, that enemy ship rolls 1 fewer defense die."}
+- **ship scumandvillainy/yt2400lightfreighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["YT24"]
+- **ship scumandvillainy/yt2400lightfreighter** `Stats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":4},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+  - upstream: [{"arc":"Double Turret Arc","type":"attack","value":3},{"type":"agility","value":2},{"type":"hull","value":6},{"type":"shields","value":4}]
+- **pilot scumandvillainy/leebo-swz103-sl-scumandvillainy** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot scumandvillainy/leebo-swz103-sl-scumandvillainy** `ShipActions` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"difficulty":"White","type":"Calculate"},{"difficulty":"White","linked":{"difficulty":"Red","type":"Rotate Arc"},"type":"Lock"},{"difficulty":"Red","type":"Barrel Roll"},{"difficulty":"White","type":"Rotate Arc"}]
+- **pilot scumandvillainy/leebo-swz103-sl-scumandvillainy** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Sensor Blackout","text":"While you perform a primary attack at range 0-1, you roll 1 fewer attack die.\n\nWhile you defend at range 1, you roll 1 fewer defense die."}
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, you roll 1 fewer die. While you defend at range 1, you roll 1 fewer defense die."}
+- **pilot scumandvillainy/leebo-swz103-sl-scumandvillainy** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["efficientprocessing","seekermissiles","outrider"]
+  - upstream: ["efficientprocessing-swz103","seekermissiles-swz103","outrider"]
+- **pilot scumandvillainy/dashrendar-swz103-sl-scumandvillainy** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot scumandvillainy/dashrendar-swz103-sl-scumandvillainy** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Sensor Blackout","text":"While you perform a primary attack at range 0-1, you roll 1 fewer attack die.\n\nWhile you defend at range 1, you roll 1 fewer defense die."}
+  - upstream: {"name":"Sensor Blindspot","text":"While you perform a primary attack at attack range 0-1, you roll 1 fewer die. While you defend at range 1, you roll 1 fewer defense die."}
+- **pilot scumandvillainy/dashrendar-swz103-sl-scumandvillainy** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["mercenary","seekermissiles","leebo","outrider"]
+  - upstream: ["mercenary-swz103","seekermissiles-swz103","leebo-swz103","outrider"]
+- **ship scumandvillainy/z95af4headhunter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Z95"]
+- **pilot scumandvillainy/binayrepirate** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot scumandvillainy/binayrepirate** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 11
+- **pilot scumandvillainy/binayrepirate** `Slots` (last edited 2026-05-31)
+  - live: ["Illicit","Modification","Missile"]
+  - upstream: ["Illicit","Modification"]
+- **pilot scumandvillainy/blacksunsoldier** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/blacksunsoldier** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 9
+- **pilot scumandvillainy/blacksunsoldier** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Illicit","Modification","Missile"]
+  - upstream: ["Talent","Illicit","Modification"]
+- **pilot scumandvillainy/kaatoleeachos** `Cost` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 3
+- **pilot scumandvillainy/kaatoleeachos** `Loadout` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 15
+- **pilot scumandvillainy/kaatoleeachos** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Illicit","Modification","Missile"]
+  - upstream: ["Talent","Missile","Illicit","Modification"]
+- **pilot scumandvillainy/ndrusuhlak** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/ndrusuhlak** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 11
+- **pilot scumandvillainy/ndrusuhlak** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Illicit","Modification","Missile"]
+  - upstream: ["Talent","Missile","Missile","Illicit"]
+- **pilot scumandvillainy/nashtahpup** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Escape Craft","text":"Setup: Requires the Hound's Tooth. You must begin the game docked with the Hound's Tooth."}
+- **pilot scumandvillainy/bossk-z95af4headhunter** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot scumandvillainy/bossk-z95af4headhunter** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 8
+- **pilot scumandvillainy/bossk-z95af4headhunter** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Illicit","Modification","Missile"]
+  - upstream: ["Talent","Talent","Missile","Illicit","Modification"]
+- **pilot scumandvillainy/bossk-z95af4headhunter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pursuit Craft","text":"After you deploy, you may acquire a lock on a ship the friendly Hound's Tooth has locked."}
+- **ship galacticempire/alphaclassstarwing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["SW"]
+- **pilot galacticempire/lieutenantkarsabi** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 3
+- **pilot galacticempire/lieutenantkarsabi** `Loadout` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 9
+- **pilot galacticempire/lieutenantkarsabi** `Slots` (last edited 2026-06-09)
+  - live: ["Modification","Modification","Sensor","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Sensor","Modification","Configuration"]
+- **pilot galacticempire/majorvynder** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/majorvynder** `Loadout` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 12
+- **pilot galacticempire/majorvynder** `Slots` (last edited 2026-06-09)
+  - live: ["Modification","Modification","Sensor","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Sensor","Torpedo","Modification","Configuration"]
+- **pilot galacticempire/nusquadronpilot** `Cost` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/nusquadronpilot** `Loadout` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 20
+- **pilot galacticempire/nusquadronpilot** `Slots` (last edited 2026-06-09)
+  - live: ["Modification","Modification","Sensor","Missile","Configuration"]
+  - upstream: ["Sensor","Cannon","Modification","Configuration"]
+- **pilot galacticempire/rhosquadronpilot** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/rhosquadronpilot** `Loadout` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 15
+- **pilot galacticempire/rhosquadronpilot** `Slots` (last edited 2026-06-09)
+  - live: ["Modification","Modification","Sensor","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Sensor","Modification","Configuration"]
+- **pilot galacticempire/lieutenantkarsabi-ssl** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot galacticempire/majorvynder-ssl** `Cost` (last edited 2026-08-17)
+  - live: 13
+  - upstream: 6
+- **ship galacticempire/gauntletfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GtF"]
+- **pilot galacticempire/captainhark** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot galacticempire/captainhark** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 14
+- **pilot galacticempire/captainhark** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Talent"]
+  - upstream: ["Talent","Crew","Gunner","Device","Illicit","Modification","Configuration"]
+- **pilot galacticempire/garsaxon** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot galacticempire/garsaxon** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 19
+- **pilot galacticempire/garsaxon** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Talent"]
+  - upstream: ["Talent","Crew","Gunner","Device","Illicit","Modification","Configuration"]
+- **pilot galacticempire/imperialsupercommando** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot galacticempire/imperialsupercommando** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 10
+- **pilot galacticempire/imperialsupercommando** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration"]
+  - upstream: ["Talent","Crew","Gunner","Device","Device","Illicit","Modification","Configuration"]
+- **ship galacticempire/gozanticlasscruiser** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GOZ-I"]
+- **ship galacticempire/gozanticlasscruiser** `Stats` (last edited 2026-05-31)
+  - live: [{"arc":"Front Arc","type":"attack","value":3},{"type":"hull","value":11},{"type":"shields","value":5,"recovers":1},{"type":"energy","value":3,"recovers":2}]
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":0},{"type":"hull","value":11},{"type":"shields","value":5,"recovers":1},{"type":"energy","value":3,"recovers":1}]
+- **ship galacticempire/gozanticlasscruiser** `Actions` (last edited 2026-05-31)
+  - live: [{"type":"Focus","difficulty":"White"},{"type":"Reinforce","difficulty":"White"},{"type":"Lock","difficulty":"White"},{"type":"Coordinate","difficulty":"White"},{"type":"Jam","difficulty":"White"}]
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Lock"},{"difficulty":"White","type":"Coordinate"},{"difficulty":"White","type":"Reinforce"},{"difficulty":"White","type":"Jam"}]
+- **pilot galacticempire/outerrimgarrison** `Cost` (last edited 2026-05-31)
+  - live: 26
+  - upstream: 11
+- **pilot galacticempire/outerrimgarrison** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Docking Clamps","text":"You can dock up to 4 small ships."}
+- **pilot galacticempire/rikvirgilio-epicsl** `Cost` (last edited 2026-08-31)
+  - live: 20
+  - upstream: 8
+- **pilot galacticempire/rikvirgilio-epicsl** `Initiative` (last edited 2026-08-31)
+  - live: 7
+  - upstream: 0
+- **pilot galacticempire/rikvirgilio-epicsl** `Text` (last edited 2026-08-31)
+  - live: null
+  - upstream: 
+- **ship galacticempire/lambdaclasst4ashuttle** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["LS"]
+- **pilot galacticempire/captainkagi** `Cost` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 5
+- **pilot galacticempire/captainkagi** `Loadout` (last edited 2026-06-09)
+  - live: 17
+  - upstream: 15
+- **pilot galacticempire/captainkagi** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Crew","Cannon","Sensor","Modification","Talent"]
+  - upstream: ["Sensor","Cannon","Crew","Crew","Modification","Title"]
+- **pilot galacticempire/captainkagi** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/coloneljendon** `Cost` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 5
+- **pilot galacticempire/coloneljendon** `Loadout` (last edited 2026-06-09)
+  - live: 18
+  - upstream: 13
+- **pilot galacticempire/coloneljendon** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Crew","Cannon","Sensor","Modification","Talent","Title"]
+  - upstream: ["Sensor","Cannon","Cannon","Crew","Crew","Modification","Title"]
+- **pilot galacticempire/coloneljendon** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/lieutenantsai** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/lieutenantsai** `Loadout` (last edited 2026-06-09)
+  - live: 5
+  - upstream: 3
+- **pilot galacticempire/lieutenantsai** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Crew","Cannon","Sensor","Modification"]
+  - upstream: ["Sensor","Cannon","Crew","Crew","Modification"]
+- **pilot galacticempire/lieutenantsai** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/omicrongrouppilot** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 5
+- **pilot galacticempire/omicrongrouppilot** `Loadout` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 24
+- **pilot galacticempire/omicrongrouppilot** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Crew","Cannon","Sensor","Modification"]
+  - upstream: ["Sensor","Cannon","Crew","Crew","Modification"]
+- **pilot galacticempire/omicrongrouppilot** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship galacticempire/raiderclasscorvette** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["RDR-I"]
+- **ship galacticempire/raiderclasscorvette** `Stats` (last edited 2026-05-31)
+  - live: []
+  - upstream: [{"arc":"Full Front Arc","type":"attack","value":4},{"type":"agility","value":0},{"type":"hull","value":20},{"type":"shields","value":8,"recovers":2},{"type":"energy","value":6,"recovers":2}]
+- **ship galacticempire/raiderclasscorvette** `Actions` (last edited 2026-05-31)
+  - live: []
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Lock"},{"difficulty":"White","type":"Coordinate"},{"difficulty":"White","type":"Reinforce"},{"difficulty":"White","type":"Jam"}]
+- **pilot galacticempire/outerrimpatrol** `Cost` (last edited 2026-05-31)
+  - live: 39
+  - upstream: 15
+- **pilot galacticempire/outerrimpatrol** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concentrated Batteries","text":"While you perform a primary, [Torpedo], or [Missile] attack, if the defender is in your [Bullseye Arc], roll 1 additional die."}
+- **pilot galacticempire/idenversio-epicsl** `Cost` (last edited 2026-08-31)
+  - live: 32
+  - upstream: 13
+- **pilot galacticempire/idenversio-epicsl** `Initiative` (last edited 2026-08-31)
+  - live: 8
+  - upstream: 0
+- **pilot galacticempire/idenversio-epicsl** `Text` (last edited 2026-08-31)
+  - live: null
+  - upstream: 
+- **ship galacticempire/tieadvancedv1** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TAv"]
+- **pilot galacticempire/baronoftheempire** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot galacticempire/baronoftheempire** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot galacticempire/baronoftheempire** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification","Talent"]
+  - upstream: ["Talent","Sensor","Modification","Missile"]
+- **pilot galacticempire/grandinquisitor** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot galacticempire/grandinquisitor** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 13
+- **pilot galacticempire/grandinquisitor** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification","Force Power","Force Power"]
+  - upstream: ["Sensor","Missile","Force Power","Force Power","Modification"]
+- **pilot galacticempire/inquisitor** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/inquisitor** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification","Force Power"]
+  - upstream: ["Sensor","Modification","Force Power"]
+- **pilot galacticempire/seventhsister** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/seventhsister** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 9
+- **pilot galacticempire/seventhsister** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification","Force Power"]
+  - upstream: ["Sensor","Missile","Force Power","Modification","Force Power"]
+- **pilot galacticempire/fifthbrother** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/fifthbrother** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 8
+- **pilot galacticempire/fifthbrother** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification","Force Power"]
+  - upstream: ["Force Power","Sensor","Force Power","Modification","Missile"]
+- **ship galacticempire/tieadvancedx1** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TAx"]
+- **pilot galacticempire/darthvader** `Cost` (last edited 2026-08-17)
+  - live: 16
+  - upstream: 6
+- **pilot galacticempire/darthvader** `Loadout` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 12
+- **pilot galacticempire/darthvader** `Slots` (last edited 2026-08-17)
+  - live: ["Missile","Sensor","Modification","Force Power","Force Power"]
+  - upstream: ["Sensor","Missile","Modification","Modification","Force Power","Force Power","Tech"]
+- **pilot galacticempire/darthvader** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **pilot galacticempire/maarekstele** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/maarekstele** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 8
+- **pilot galacticempire/maarekstele** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification","Talent","Talent"]
+  - upstream: ["Talent","Talent","Sensor","Missile","Modification"]
+- **pilot galacticempire/maarekstele** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **pilot galacticempire/stormsquadronace** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/stormsquadronace** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 10
+- **pilot galacticempire/stormsquadronace** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification","Talent"]
+  - upstream: ["Sensor","Talent","Modification"]
+- **pilot galacticempire/stormsquadronace** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **pilot galacticempire/tempestsquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/tempestsquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 12
+- **pilot galacticempire/tempestsquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification"]
+  - upstream: ["Sensor","Modification"]
+- **pilot galacticempire/tempestsquadronpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **pilot galacticempire/vedfoslo** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/vedfoslo** `Slots` (last edited 2026-06-09)
+  - live: ["Missile","Sensor","Modification","Talent"]
+  - upstream: ["Talent","Sensor","Missile","Modification"]
+- **pilot galacticempire/vedfoslo** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **pilot galacticempire/vedfoslo** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/zertikstrom** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/zertikstrom** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 12
+- **pilot galacticempire/zertikstrom** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification"]
+  - upstream: ["Sensor","Missile","Modification"]
+- **pilot galacticempire/zertikstrom** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **pilot galacticempire/darthvader-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot galacticempire/darthvader-battleofyavin** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **pilot galacticempire/junoeclipse** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/junoeclipse** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 9
+- **pilot galacticempire/junoeclipse** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Sensor","Modification","Talent","Talent"]
+  - upstream: ["Talent","Sensor","Missile","Modification"]
+- **pilot galacticempire/darthvader-swz105** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot galacticempire/darthvader-swz105** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **pilot galacticempire/maarekstele-swz105** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot galacticempire/maarekstele-swz105** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Advanced Targeting Computer","text":"While you perform a primary attack against a defender you have locked, roll 1 additional attack die and change 1 [Hit] result to a [Critical Hit] result."}
+- **ship galacticempire/tieininterceptor** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TI"]
+- **pilot galacticempire/alphasquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticempire/alphasquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 1
+  - upstream: 0
+- **pilot galacticempire/alphasquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Configuration"]
+  - upstream: ["Talent","Configuration"]
+- **pilot galacticempire/alphasquadronpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/sabersquadronace** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/sabersquadronace** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 12
+- **pilot galacticempire/sabersquadronace** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Configuration"]
+  - upstream: ["Talent","Configuration","Modification"]
+- **pilot galacticempire/sabersquadronace** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/soontirfel** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 4
+- **pilot galacticempire/soontirfel** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 0
+- **pilot galacticempire/soontirfel** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Configuration","Talent"]
+  - upstream: ["Talent","Modification","Configuration"]
+- **pilot galacticempire/soontirfel** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/turrphennir** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/turrphennir** `Loadout` (last edited 2026-08-17)
+  - live: 12
+  - upstream: 10
+- **pilot galacticempire/turrphennir** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Modification","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Modification","Configuration"]
+- **pilot galacticempire/turrphennir** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/cienaree** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/cienaree** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/cienaree** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Configuration"]
+  - upstream: ["Talent","Talent","Modification","Configuration"]
+- **pilot galacticempire/cienaree** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/gideonhask-tieininterceptor** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/gideonhask-tieininterceptor** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/gideonhask-tieininterceptor** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Configuration","Modification"]
+  - upstream: ["Talent","Talent","Missile","Modification","Configuration"]
+- **pilot galacticempire/gideonhask-tieininterceptor** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/vultskerris-tieininterceptor** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/vultskerris-tieininterceptor** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 9
+- **pilot galacticempire/vultskerris-tieininterceptor** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Configuration","Talent"]
+  - upstream: ["Talent","Modification","Configuration"]
+- **pilot galacticempire/vultskerris-tieininterceptor** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/vultskerris-tieininterceptor** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":1,"recovers":-1}
+- **pilot galacticempire/commandantgoran** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/commandantgoran** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 9
+- **pilot galacticempire/commandantgoran** `Ability` (last edited 2026-05-31)
+  - live: At the start of the Engagement Phase, choose a friendly ship at range 0-3 with a lower initiative than yours. The chosen ship gains 1 evade token and removes 1 non-stress red token.
+  - upstream: After a friendly ship at range 0-3 with a lower initiative than yours partially executes a maneuver, it may perform a red [Focus] action.
+- **pilot galacticempire/commandantgoran** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+  - upstream: {"name":"Autothrusters","text":"At the start of the Engagement Phase, choose a friendly ship at range 0-3 with a lower initiative than yours. The chosen ship gains 1 evade token and removes 1 non-stress red token."}
+- **pilot galacticempire/lieutenantlorrir** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/lieutenantlorrir** `Loadout` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 13
+- **pilot galacticempire/lieutenantlorrir** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/nashwindrider** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/nashwindrider** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 11
+- **pilot galacticempire/nashwindrider** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Configuration"]
+  - upstream: ["Missile","Modification","Configuration"]
+- **pilot galacticempire/nashwindrider** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot galacticempire/idenversio-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticempire/idenversio-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":3},{"type":"hull","value":3},{"type":"shields","value":1}]
+- **pilot galacticempire/sigma4-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/sigma4-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/sigma5-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/sigma5-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/sigma6-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/sigma6-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/sigma7-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/sigma7-battleofyavin** `ShipActions` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Evade"},{"difficulty":"White","type":"Barrel Roll"},{"difficulty":"White","type":"Boost"},{"difficulty":"White","type":"Lock"}]
+- **pilot galacticempire/sigma7-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/secondsister** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticempire/secondsister** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 15
+- **pilot galacticempire/secondsister** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Configuration","Force Power","Sensor"]
+  - upstream: ["Force Power","Force Power","Missile","Modification","Configuration"]
+- **pilot galacticempire/sapphire2-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/sapphire2-battleoverendor** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["noescape-battleoverendor","reckless-battleoverendor","targetingmatrix-battleoverendor","primedthrusters"]
+  - upstream: ["noescape-battleoverendor","reckless-battleoverendor","primedthrusters","targetingmatrix-battleoverendor"]
+- **pilot galacticempire/soontirfel-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 5
+- **pilot galacticempire/mausmonare-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **ship galacticempire/tiereaper** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TR"]
+- **pilot galacticempire/vizier** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/vizier** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 10
+- **pilot galacticempire/vizier** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Controlled Ailerons","text":"Before you reveal your dial, if you are not stressed, you may boost."}
+- **pilot galacticempire/captainferoph** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/captainferoph** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot galacticempire/captainferoph** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Modification"]
+  - upstream: ["Talent","Crew","Modification","Modification"]
+- **pilot galacticempire/captainferoph** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Controlled Ailerons","text":"Before you reveal your dial, if you are not stressed, you may boost."}
+- **pilot galacticempire/majorvermeil** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticempire/majorvermeil** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 16
+- **pilot galacticempire/majorvermeil** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Modification","Talent"]
+  - upstream: ["Talent","Crew","Crew","Modification"]
+- **pilot galacticempire/majorvermeil** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Controlled Ailerons","text":"Before you reveal your dial, if you are not stressed, you may boost."}
+- **pilot galacticempire/scarifbasepilot** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticempire/scarifbasepilot** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 19
+- **pilot galacticempire/scarifbasepilot** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Modification"]
+  - upstream: ["Crew","Modification"]
+- **pilot galacticempire/scarifbasepilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Controlled Ailerons","text":"Before you reveal your dial, if you are not stressed, you may boost."}
+- **ship galacticempire/tieddefender** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TD"]
+- **pilot galacticempire/colonelvessery** `Cost` (last edited 2026-08-17)
+  - live: 16
+  - upstream: 8
+- **pilot galacticempire/colonelvessery** `Loadout` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 23
+- **pilot galacticempire/colonelvessery** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Cannon","Missile","Modification","Sensor","Configuration","Cannon","Tech"]
+  - upstream: ["Talent","Sensor","Cannon","Missile","Configuration"]
+- **pilot galacticempire/colonelvessery** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticempire/countessryad** `Cost` (last edited 2026-08-17)
+  - live: 15
+  - upstream: 7
+- **pilot galacticempire/countessryad** `Loadout` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 12
+- **pilot galacticempire/countessryad** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Cannon","Missile","Modification","Sensor","Configuration","Modification","Tech"]
+  - upstream: ["Talent","Sensor","Sensor","Cannon","Missile","Configuration"]
+- **pilot galacticempire/countessryad** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticempire/deltasquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot galacticempire/deltasquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 11
+- **pilot galacticempire/deltasquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Missile","Modification","Sensor","Configuration","Tech"]
+  - upstream: ["Sensor","Cannon","Configuration"]
+- **pilot galacticempire/deltasquadronpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticempire/onyxsquadronace** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot galacticempire/onyxsquadronace** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 18
+- **pilot galacticempire/onyxsquadronace** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Cannon","Missile","Modification","Sensor","Configuration","Tech"]
+  - upstream: ["Talent","Sensor","Cannon","Missile","Configuration"]
+- **pilot galacticempire/onyxsquadronace** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticempire/rexlerbrath** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 7
+- **pilot galacticempire/rexlerbrath** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Cannon","Missile","Modification","Sensor","Configuration","Tech"]
+  - upstream: ["Talent","Sensor","Cannon","Missile","Missile","Configuration"]
+- **pilot galacticempire/rexlerbrath** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticempire/vultskerris** `Cost` (last edited 2026-08-17)
+  - live: 16
+  - upstream: 7
+- **pilot galacticempire/vultskerris** `Loadout` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 14
+- **pilot galacticempire/vultskerris** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Cannon","Missile","Modification","Sensor","Configuration","Talent","Tech"]
+  - upstream: ["Talent","Talent","Sensor","Cannon","Missile","Configuration"]
+- **pilot galacticempire/vultskerris** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticempire/vultskerris** `Charges` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"value":1,"recovers":-1}
+- **pilot galacticempire/darthvader-tieddefender** `Cost` (last edited 2026-08-17)
+  - live: 22
+  - upstream: 9
+- **pilot galacticempire/darthvader-tieddefender** `Loadout` (last edited 2026-08-17)
+  - live: 18
+  - upstream: 5
+- **pilot galacticempire/darthvader-tieddefender** `Slots` (last edited 2026-08-17)
+  - live: ["Cannon","Missile","Modification","Configuration","Force Power","Force Power","Tech"]
+  - upstream: ["Force Power","Tech","Cannon","Missile","Configuration"]
+- **pilot galacticempire/darthvader-tieddefender** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticempire/captaindobbs** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 7
+- **pilot galacticempire/captaindobbs** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 18
+- **pilot galacticempire/captaindobbs** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Cannon","Missile","Modification","Sensor","Configuration","Tech"]
+  - upstream: ["Talent","Sensor","Cannon","Missile","Configuration"]
+- **pilot galacticempire/captaindobbs** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticempire/captainyorr-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot galacticempire/coloneljendon-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 8
+- **ship galacticempire/tieagaggressor** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TAg"]
+- **pilot galacticempire/doubleedge** `Cost` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 3
+- **pilot galacticempire/doubleedge** `Loadout` (last edited 2026-06-09)
+  - live: 17
+  - upstream: 11
+- **pilot galacticempire/doubleedge** `Slots` (last edited 2026-06-09)
+  - live: ["Gunner","Turret","Missile","Missile","Sensor","Modification"]
+  - upstream: ["Talent","Turret","Missile","Missile","Modification","Gunner"]
+- **pilot galacticempire/doubleedge** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/lieutenantkestal** `Cost` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/lieutenantkestal** `Loadout` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 19
+- **pilot galacticempire/lieutenantkestal** `Slots` (last edited 2026-06-09)
+  - live: ["Gunner","Turret","Missile","Missile","Modification","Sensor","Talent"]
+  - upstream: ["Talent","Turret","Missile","Missile","Modification","Modification","Gunner"]
+- **pilot galacticempire/lieutenantkestal** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/onyxsquadronscout** `Cost` (last edited 2026-06-09)
+  - live: 8
+  - upstream: 4
+- **pilot galacticempire/onyxsquadronscout** `Loadout` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 14
+- **pilot galacticempire/onyxsquadronscout** `Slots` (last edited 2026-06-09)
+  - live: ["Gunner","Turret","Missile","Missile","Modification","Sensor","Talent"]
+  - upstream: ["Talent","Turret","Missile","Gunner","Modification"]
+- **pilot galacticempire/onyxsquadronscout** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/sienarspecialist** `Cost` (last edited 2026-06-09)
+  - live: 7
+  - upstream: 3
+- **pilot galacticempire/sienarspecialist** `Loadout` (last edited 2026-06-09)
+  - live: 6
+  - upstream: 5
+- **pilot galacticempire/sienarspecialist** `Slots` (last edited 2026-06-09)
+  - live: ["Gunner","Turret","Missile","Missile","Sensor","Modification"]
+  - upstream: ["Turret","Missile","Modification","Gunner"]
+- **pilot galacticempire/sienarspecialist** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship galacticempire/tiecapunisher** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TPu"]
+- **pilot galacticempire/deathrain** `Cost` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 5
+- **pilot galacticempire/deathrain** `Loadout` (last edited 2026-06-09)
+  - live: 24
+  - upstream: 22
+- **pilot galacticempire/deathrain** `Slots` (last edited 2026-06-09)
+  - live: ["Missile","Missile","Torpedo","Device","Device","Sensor","Modification","Talent"]
+  - upstream: ["Talent","Sensor","Missile","Device","Device","Modification","Gunner"]
+- **pilot galacticempire/deathrain** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/redline** `Cost` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 6
+- **pilot galacticempire/redline** `Slots` (last edited 2026-06-09)
+  - live: ["Missile","Missile","Torpedo","Device","Device","Sensor","Modification","Talent"]
+  - upstream: ["Sensor","Torpedo","Missile","Missile","Device","Modification","Modification","Gunner"]
+- **pilot galacticempire/redline** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticempire/cutlasssquadronpilot** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/cutlasssquadronpilot** `Loadout` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 13
+- **pilot galacticempire/cutlasssquadronpilot** `Slots` (last edited 2026-06-09)
+  - live: ["Missile","Missile","Torpedo","Device","Device","Sensor","Modification"]
+  - upstream: ["Sensor","Torpedo","Missile","Device","Modification","Gunner"]
+- **pilot galacticempire/cutlasssquadronpilot** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **ship galacticempire/tielnfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TF"]
+- **pilot galacticempire/howlrunner** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot galacticempire/howlrunner** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 18
+- **pilot galacticempire/howlrunner** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent"]
+  - upstream: ["Talent","Talent","Modification"]
+- **pilot galacticempire/maulermithel** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticempire/maulermithel** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 11
+- **pilot galacticempire/maulermithel** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent"]
+  - upstream: ["Talent","Cannon"]
+- **pilot galacticempire/nightbeast** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticempire/nightbeast** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 6
+- **pilot galacticempire/nightbeast** `Slots` (last edited 2026-05-31)
+  - live: ["Modification"]
+  - upstream: ["Talent","Talent"]
+- **pilot galacticempire/scourgeskutu** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticempire/scourgeskutu** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 11
+- **pilot galacticempire/scourgeskutu** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent"]
+  - upstream: ["Talent","Modification"]
+- **pilot galacticempire/wampa** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot galacticempire/wampa** `Loadout` (last edited 2026-05-31)
+  - live: 2
+  - upstream: 11
+- **pilot galacticempire/wampa** `Slots` (last edited 2026-05-31)
+  - live: ["Modification"]
+  - upstream: ["Talent","Modification"]
+- **pilot galacticempire/academypilot** `Cost` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 2
+- **pilot galacticempire/academypilot** `Loadout` (last edited 2026-05-31)
+  - live: 0
+  - upstream: 4
+- **pilot galacticempire/academypilot** `Slots` (last edited 2026-05-31)
+  - live: []
+  - upstream: ["Modification"]
+- **pilot galacticempire/blacksquadronace** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot galacticempire/blacksquadronace** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 14
+- **pilot galacticempire/blacksquadronace** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent"]
+  - upstream: ["Talent","Modification"]
+- **pilot galacticempire/delmeeko** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot galacticempire/delmeeko** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 12
+- **pilot galacticempire/delmeeko** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent","Missile","Modification","Sensor"]
+  - upstream: ["Cannon","Talent","Modification"]
+- **pilot galacticempire/gideonhask** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot galacticempire/gideonhask** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 12
+- **pilot galacticempire/gideonhask** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent","Missile","Modification","Sensor"]
+  - upstream: ["Talent","Talent","Missile","Modification"]
+- **pilot galacticempire/idenversio** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/idenversio** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent","Missile","Modification","Sensor"]
+  - upstream: ["Talent","Talent","Cannon","Missile","Modification"]
+- **pilot galacticempire/obsidiansquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 2
+- **pilot galacticempire/obsidiansquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Modification"]
+  - upstream: ["Talent"]
+- **pilot galacticempire/seynmarana** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticempire/seynmarana** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 12
+- **pilot galacticempire/seynmarana** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent","Missile","Modification","Sensor"]
+  - upstream: ["Talent","Cannon","Modification"]
+- **pilot galacticempire/valenrudor** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticempire/valenrudor** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticempire/valenrudor** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent"]
+  - upstream: ["Talent","Talent"]
+- **pilot galacticempire/isbjingoist** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot galacticempire/isbjingoist** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 18
+- **pilot galacticempire/isbjingoist** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Illicit"]
+  - upstream: ["Talent","Illicit","Modification"]
+- **pilot galacticempire/moffgideon** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/moffgideon** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 15
+- **pilot galacticempire/moffgideon** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Illicit","Talent"]
+  - upstream: ["Talent","Missile","Modification","Modification"]
+- **pilot galacticempire/backstabber-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/backstabber-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/darkcurse-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/darkcurse-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/maulermithel-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/maulermithel-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/wampa-battleofyavin** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticempire/wampa-battleofyavin** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/magnatolvan** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticempire/magnatolvan** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 10
+- **pilot galacticempire/magnatolvan** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent"]
+  - upstream: ["Talent","Cannon","Modification"]
+- **pilot galacticempire/yricaquell** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticempire/yricaquell** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 9
+- **pilot galacticempire/yricaquell** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Talent"]
+  - upstream: ["Talent","Missile","Modification"]
+- **pilot galacticempire/idenversio-swz105** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/nightbeast-swz105** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticempire/valenrudor-swz105** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticempire/lieutenanthebsly-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticempire/lieutenanthebsly-battleoverendor** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Formed Up","text":"At the end of the End Phase, if there is another friendly <strong>TIE/ln Fighter</strong> ship at range 0-1, you may remove 1 stress token."}
+  - upstream: {"name":"Formed Up","text":"At the end of the End Phase, if there is another friendly TIE/ln Fighter at range 0-1, you may remove 1 stress token."}
+- **pilot galacticempire/lieutenanthebsly-battleoverendor** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/scythe6-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/scythe6-battleoverendor** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Formed Up","text":"At the end of the End Phase, if there is another friendly <strong>TIE/ln Fighter</strong> ship at range 0-1, you may remove 1 stress token."}
+  - upstream: {"name":"Formed Up","text":"At the end of the End Phase, if there is another friendly TIE/ln Fighter at range 0-1, you may remove 1 stress token."}
+- **pilot galacticempire/scythe6-battleoverendor** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":4}]
+- **pilot galacticempire/majormianda-battleoverendor** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/majormianda-battleoverendor** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Formed Up","text":"At the end of the End Phase, if there is another friendly <strong>TIE/ln Fighter</strong> ship at range 0-1, you may remove 1 stress token."}
+  - upstream: {"name":"Formed Up","text":"At the end of the End Phase, if there is another friendly TIE/ln Fighter at range 0-1, you may remove 1 stress token."}
+- **pilot galacticempire/majormianda-battleoverendor** `StandardLoadout` (last edited 2026-05-31)
+  - live: ["ruthless","swarmtactics","noescape-battleoverendor"]
+  - upstream: ["noescape-battleoverendor","ruthless","swarmtactics"]
+- **pilot galacticempire/majormianda-battleoverendor** `PilotStats` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":3},{"type":"hull","value":3},{"type":"shields","value":1}]
+- **ship galacticempire/tiephphantom** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TPh"]
+- **pilot galacticempire/echo** `Cost` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 4
+- **pilot galacticempire/echo** `Loadout` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 10
+- **pilot galacticempire/echo** `Slots` (last edited 2026-06-09)
+  - live: ["Gunner","Modification","Sensor","Talent","Tech"]
+  - upstream: ["Talent","Talent","Sensor","Modification","Gunner"]
+- **pilot galacticempire/echo** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Stygium Array","text":"After you decloak, you may perform an [Evade] action. At the start of the End Phase, you may spend 1 evade token to gain 1 cloak token."}
+- **pilot galacticempire/whisper** `Cost` (last edited 2026-06-09)
+  - live: 14
+  - upstream: 5
+- **pilot galacticempire/whisper** `Loadout` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 13
+- **pilot galacticempire/whisper** `Slots` (last edited 2026-06-09)
+  - live: ["Gunner","Modification","Sensor","Talent","Tech"]
+  - upstream: ["Talent","Sensor","Modification","Modification","Gunner"]
+- **pilot galacticempire/whisper** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Stygium Array","text":"After you decloak, you may perform an [Evade] action. At the start of the End Phase, you may spend 1 evade token to gain 1 cloak token."}
+- **pilot galacticempire/imdaartestpilot** `Cost` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/imdaartestpilot** `Loadout` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 9
+- **pilot galacticempire/imdaartestpilot** `Slots` (last edited 2026-06-09)
+  - live: ["Gunner","Modification","Sensor","Tech"]
+  - upstream: ["Sensor","Modification","Gunner"]
+- **pilot galacticempire/imdaartestpilot** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Stygium Array","text":"After you decloak, you may perform an [Evade] action. At the start of the End Phase, you may spend 1 evade token to gain 1 cloak token."}
+- **pilot galacticempire/sigmasquadronace** `Cost` (last edited 2026-06-09)
+  - live: 12
+  - upstream: 4
+- **pilot galacticempire/sigmasquadronace** `Loadout` (last edited 2026-06-09)
+  - live: 11
+  - upstream: 3
+- **pilot galacticempire/sigmasquadronace** `Slots` (last edited 2026-06-09)
+  - live: ["Talent","Gunner","Modification","Sensor","Tech"]
+  - upstream: ["Talent","Sensor","Modification","Gunner"]
+- **pilot galacticempire/sigmasquadronace** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Stygium Array","text":"After you decloak, you may perform an [Evade] action. At the start of the End Phase, you may spend 1 evade token to gain 1 cloak token."}
+- **pilot galacticempire/whisper-ssl** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot galacticempire/echo-ssl** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **ship galacticempire/tiesabomber** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TB"]
+- **pilot galacticempire/deathfire** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot galacticempire/deathfire** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 7
+- **pilot galacticempire/deathfire** `Slots` (last edited 2026-05-31)
+  - live: ["Torpedo","Missile","Device","Device","Modification"]
+  - upstream: ["Torpedo","Missile","Device","Modification","Gunner"]
+- **pilot galacticempire/deathfire** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Nimble Bomber","text":"If you would drop a device using a [Straight] template, you may use a [Bank Left] or [Bank Right] template of the same speed instead."}
+- **pilot galacticempire/captainjonus** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/captainjonus** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 7
+- **pilot galacticempire/captainjonus** `Slots` (last edited 2026-05-31)
+  - live: ["Torpedo","Missile","Device","Device","Modification","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Missile","Device","Device","Modification","Gunner"]
+- **pilot galacticempire/captainjonus** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Nimble Bomber","text":"If you would drop a device using a [Straight] template, you may use a [Bank Left] or [Bank Right] template of the same speed instead."}
+- **pilot galacticempire/gammasquadronace** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/gammasquadronace** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 10
+- **pilot galacticempire/gammasquadronace** `Slots` (last edited 2026-05-31)
+  - live: ["Torpedo","Missile","Device","Device","Modification","Talent"]
+  - upstream: ["Talent","Torpedo","Device","Device","Modification","Gunner"]
+- **pilot galacticempire/gammasquadronace** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Nimble Bomber","text":"If you would drop a device using a [Straight] template, you may use a [Bank Left] or [Bank Right] template of the same speed instead."}
+- **pilot galacticempire/majorrhymer** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/majorrhymer** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 10
+- **pilot galacticempire/majorrhymer** `Slots` (last edited 2026-05-31)
+  - live: ["Torpedo","Missile","Device","Device","Modification","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Missile","Device","Modification","Gunner"]
+- **pilot galacticempire/majorrhymer** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Nimble Bomber","text":"If you would drop a device using a [Straight] template, you may use a [Bank Left] or [Bank Right] template of the same speed instead."}
+- **pilot galacticempire/scimitarsquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot galacticempire/scimitarsquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 12
+- **pilot galacticempire/scimitarsquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Torpedo","Missile","Device","Device","Modification"]
+  - upstream: ["Missile","Device","Device","Modification","Gunner"]
+- **pilot galacticempire/scimitarsquadronpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Nimble Bomber","text":"If you would drop a device using a [Straight] template, you may use a [Bank Left] or [Bank Right] template of the same speed instead."}
+- **pilot galacticempire/tomaxbren** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 3
+- **pilot galacticempire/tomaxbren** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 4
+- **pilot galacticempire/tomaxbren** `Slots` (last edited 2026-05-31)
+  - live: ["Torpedo","Missile","Device","Device","Modification","Talent"]
+  - upstream: ["Talent","Talent","Missile","Missile","Device","Device","Modification","Gunner"]
+- **pilot galacticempire/tomaxbren** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Nimble Bomber","text":"If you would drop a device using a [Straight] template, you may use a [Bank Left] or [Bank Right] template of the same speed instead."}
+- **pilot galacticempire/captainjonus-swz105** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/tomaxbren-swz105** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/deathfire-swz98** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/captainjonus-swz98** `Cost` (last edited 2026-09-13)
+  - live: 10
+  - upstream: 5
+- **pilot galacticempire/tomaxbren-swz98** `Cost` (last edited 2026-09-13)
+  - live: 12
+  - upstream: 4
+- **pilot galacticempire/majorrhymer-swz98** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticempire/scimitar1-battleoverendor** `Cost` (last edited 2026-09-13)
+  - live: 12
+  - upstream: 4
+- **pilot galacticempire/scimitar1-battleoverendor** `StandardLoadout` (last edited 2026-09-13)
+  - live: ["noescape-battleoverendor","marksmanship","ionbombs","protontorpedoes"]
+  - upstream: ["marksmanship","noescape-battleoverendor","protontorpedoes","ionbombs"]
+- **pilot galacticempire/scimitar3-battleoverendor** `Cost` (last edited 2026-09-13)
+  - live: 10
+  - upstream: 4
+- **ship galacticempire/tieskstriker** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TS"]
+- **pilot galacticempire/countdown** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/countdown** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 11
+- **pilot galacticempire/countdown** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Device"]
+  - upstream: ["Talent","Talent","Device","Gunner"]
+- **pilot galacticempire/countdown** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Adaptive Ailerons","text":"Before you reveal your dial, if you are not stressed, you must boost."}
+- **pilot galacticempire/duchess** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticempire/duchess** `Loadout` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 12
+- **pilot galacticempire/duchess** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Device","Talent","Modification"]
+  - upstream: ["Talent","Talent","Device","Modification","Gunner"]
+- **pilot galacticempire/duchess** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Adaptive Ailerons","text":"Before you reveal your dial, if you are not stressed, you must boost."}
+- **pilot galacticempire/puresabacc** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/puresabacc** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 10
+- **pilot galacticempire/puresabacc** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Device","Talent"]
+  - upstream: ["Talent","Device","Modification","Gunner"]
+- **pilot galacticempire/puresabacc** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Adaptive Ailerons","text":"Before you reveal your dial, if you are not stressed, you must boost."}
+- **pilot galacticempire/blacksquadronscout** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/blacksquadronscout** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Device","Talent"]
+  - upstream: ["Talent","Device","Gunner"]
+- **pilot galacticempire/blacksquadronscout** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Adaptive Ailerons","text":"Before you reveal your dial, if you are not stressed, you must boost."}
+- **pilot galacticempire/planetarysentinel** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot galacticempire/planetarysentinel** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 10
+- **pilot galacticempire/planetarysentinel** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Device"]
+  - upstream: ["Modification","Gunner"]
+- **pilot galacticempire/planetarysentinel** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Adaptive Ailerons","text":"Before you reveal your dial, if you are not stressed, you must boost."}
+- **pilot galacticempire/vagabond** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticempire/vagabond** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 20
+- **pilot galacticempire/vagabond** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Device"]
+  - upstream: ["Talent","Gunner","Device","Device","Modification"]
+- **pilot galacticempire/vagabond** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Adaptive Ailerons","text":"Before you reveal your dial, if you are not stressed, you must boost."}
+- **ship galacticempire/vt49decimator** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Dec"]
+- **pilot galacticempire/captainoicunn** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot galacticempire/captainoicunn** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 16
+- **pilot galacticempire/captainoicunn** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Gunner","Torpedo","Modification","Device","Talent","Title"]
+  - upstream: ["Talent","Talent","Torpedo","Crew","Crew","Device","Modification","Title","Gunner"]
+- **pilot galacticempire/patrolleader** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot galacticempire/patrolleader** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 19
+- **pilot galacticempire/patrolleader** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Gunner","Torpedo","Modification","Device"]
+  - upstream: ["Torpedo","Crew","Crew","Device","Modification","Gunner"]
+- **pilot galacticempire/rearadmiralchiraneau** `Cost` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 8
+- **pilot galacticempire/rearadmiralchiraneau** `Loadout` (last edited 2026-05-31)
+  - live: 27
+  - upstream: 24
+- **pilot galacticempire/rearadmiralchiraneau** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Gunner","Torpedo","Modification","Device","Talent","Title"]
+  - upstream: ["Talent","Torpedo","Crew","Crew","Crew","Device","Modification","Title","Gunner"]
+- **pilot galacticempire/mornakee** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot galacticempire/mornakee** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 14
+- **pilot galacticempire/mornakee** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Gunner","Torpedo","Modification","Device","Talent","Title"]
+  - upstream: ["Talent","Torpedo","Crew","Crew","Gunner","Device","Modification","Modification","Title"]
+- **ship galacticempire/tierbheavy** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Trb"]
+- **pilot galacticempire/caridaacademycadet** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 5
+- **pilot galacticempire/caridaacademycadet** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 18
+- **pilot galacticempire/caridaacademycadet** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Gunner","Modification","Configuration"]
+  - upstream: ["Cannon","Cannon","Configuration"]
+- **pilot galacticempire/caridaacademycadet** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Rotating Cannons","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Cannon] upgrades as [Single Turret Arc]."}
+- **pilot galacticempire/onyxsquadronsentry** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot galacticempire/onyxsquadronsentry** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 17
+- **pilot galacticempire/onyxsquadronsentry** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Gunner","Modification","Configuration","Talent"]
+  - upstream: ["Cannon","Cannon","Modification","Configuration"]
+- **pilot galacticempire/onyxsquadronsentry** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Rotating Cannons","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Cannon] upgrades as [Single Turret Arc]."}
+- **pilot galacticempire/rampage** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/rampage** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 12
+- **pilot galacticempire/rampage** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Gunner","Modification","Configuration","Talent"]
+  - upstream: ["Talent","Cannon","Cannon","Gunner","Modification","Configuration"]
+- **pilot galacticempire/rampage** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Rotating Cannons","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Cannon] upgrades as [Single Turret Arc]."}
+- **pilot galacticempire/lyttandree** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticempire/lyttandree** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 6
+- **pilot galacticempire/lyttandree** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Gunner","Modification","Configuration"]
+  - upstream: ["Sensor","Cannon","Cannon","Gunner","Modification","Configuration"]
+- **pilot galacticempire/lyttandree** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Rotating Cannons","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Cannon] upgrades as [Single Turret Arc]."}
+- **pilot galacticempire/flightleaderubbel** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot galacticempire/flightleaderubbel** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 8
+- **pilot galacticempire/flightleaderubbel** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Gunner","Modification","Configuration","Talent"]
+  - upstream: ["Talent","Cannon","Cannon","Gunner","Modification","Modification","Configuration"]
+- **ship resistance/gr75mediumtransport** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GR75-RES"]
+- **ship resistance/gr75mediumtransport** `Stats` (last edited 2026-05-31)
+  - live: []
+  - upstream: [{"arc":"Front Arc","type":"attack","value":2},{"type":"agility","value":0},{"type":"hull","value":12},{"type":"shields","value":3,"recovers":1},{"type":"energy","value":4,"recovers":1}]
+- **ship resistance/gr75mediumtransport** `Actions` (last edited 2026-05-31)
+  - live: []
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"Red","type":"Lock"},{"difficulty":"White","type":"Coordinate"},{"difficulty":"Red","type":"Reinforce"},{"difficulty":"White","type":"Jam"}]
+- **pilot resistance/newrepublicvolunteers** `Cost` (last edited 2026-05-31)
+  - live: 23
+  - upstream: 10
+- **pilot resistance/newrepublicvolunteers** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Resupply Craft","text":"After another friendly ship at range 0-1 performs an action, you may spend 1 [Energy]. If you do, it removes 1 orange or red token, or recovers 1 shield."}
+- **pilot resistance/orafdesyk-epicsl** `Cost` (last edited 2026-08-31)
+  - live: 18
+  - upstream: 8
+- **pilot resistance/orafdesyk-epicsl** `Initiative` (last edited 2026-08-31)
+  - live: 7
+  - upstream: 0
+- **pilot resistance/orafdesyk-epicsl** `Ability` (last edited 2026-08-31)
+  - live: null
+  - upstream: 
+- **pilot resistance/orafdesyk-epicsl** `Text` (last edited 2026-08-31)
+  - live: null
+  - upstream: 
+- **ship resistance/mg100starfortress** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["MG1"]
+- **pilot resistance/cobaltsquadronbomber** `Cost` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 6
+- **pilot resistance/cobaltsquadronbomber** `Loadout` (last edited 2026-06-09)
+  - live: 20
+  - upstream: 14
+- **pilot resistance/cobaltsquadronbomber** `Slots` (last edited 2026-06-09)
+  - live: ["Device","Device","Crew","Gunner","Gunner","Tech","Modification"]
+  - upstream: ["Sensor","Device","Device","Modification","Gunner","Gunner","Tech"]
+- **pilot resistance/cobaltsquadronbomber** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/cat** `Cost` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 5
+- **pilot resistance/cat** `Loadout` (last edited 2026-06-09)
+  - live: 22
+  - upstream: 14
+- **pilot resistance/cat** `Slots` (last edited 2026-06-09)
+  - live: ["Device","Device","Crew","Gunner","Gunner","Sensor","Tech","Modification"]
+  - upstream: ["Talent","Sensor","Crew","Device","Device","Modification","Gunner","Gunner","Tech"]
+- **pilot resistance/cat** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/vennie** `Cost` (last edited 2026-06-09)
+  - live: 17
+  - upstream: 6
+- **pilot resistance/vennie** `Loadout` (last edited 2026-06-09)
+  - live: 28
+  - upstream: 20
+- **pilot resistance/vennie** `Slots` (last edited 2026-06-09)
+  - live: ["Device","Device","Sensor","Crew","Gunner","Gunner","Tech","Modification"]
+  - upstream: ["Torpedo","Crew","Crew","Device","Device","Modification","Gunner","Gunner"]
+- **pilot resistance/vennie** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/benteene** `Cost` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 5
+- **pilot resistance/benteene** `Loadout` (last edited 2026-06-09)
+  - live: 20
+  - upstream: 11
+- **pilot resistance/benteene** `Slots` (last edited 2026-06-09)
+  - live: ["Device","Device","Sensor","Crew","Gunner","Gunner","Tech","Modification"]
+  - upstream: ["Sensor","Crew","Device","Device","Modification","Gunner","Gunner","Tech","Tech"]
+- **pilot resistance/benteene** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/edonkappehl** `Cost` (last edited 2026-06-09)
+  - live: 16
+  - upstream: 5
+- **pilot resistance/edonkappehl** `Loadout` (last edited 2026-06-09)
+  - live: 24
+  - upstream: 10
+- **pilot resistance/edonkappehl** `Slots` (last edited 2026-06-09)
+  - live: ["Device","Device","Crew","Gunner","Gunner","Tech","Modification","Sensor"]
+  - upstream: ["Sensor","Cannon","Crew","Device","Device","Modification","Gunner","Gunner","Tech"]
+- **pilot resistance/edonkappehl** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/finchdallow** `Cost` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 6
+- **pilot resistance/finchdallow** `Loadout` (last edited 2026-06-09)
+  - live: 18
+  - upstream: 23
+- **pilot resistance/finchdallow** `Slots` (last edited 2026-06-09)
+  - live: ["Device","Device","Crew","Gunner","Gunner","Tech","Modification","Talent","Sensor"]
+  - upstream: ["Missile","Crew","Device","Device","Modification","Gunner","Gunner","Tech"]
+- **pilot resistance/finchdallow** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/paigetico** `Cost` (last edited 2026-06-09)
+  - live: 16
+  - upstream: 6
+- **pilot resistance/paigetico** `Loadout` (last edited 2026-06-09)
+  - live: 24
+  - upstream: 23
+- **pilot resistance/paigetico** `Slots` (last edited 2026-06-09)
+  - live: ["Device","Device","Crew","Gunner","Gunner","Tech","Modification","Talent","Sensor","Modification"]
+  - upstream: ["Talent","Sensor","Tech","Crew","Device","Device","Modification"]
+- **pilot resistance/paigetico** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/finchdallow-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot resistance/finchdallow-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Modular Bombing Magazine","text":"When you drop a device, you may set the template with its middle line aligned with the hashmark on the base in your [left side arc] or [right side arc]"}
+  - upstream: {"name":"Modular Bombing Magazine","text":"When you drop a device, you may set the template with its middle line aligned with the hashmark on the base in your [Left Arc] or [Right Arc]"}
+- **pilot resistance/vennie-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 6
+- **pilot resistance/vennie-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Modular Bombing Magazine","text":"When you drop a device, you may set the template with its middle line aligned with the hashmark on the base in your [left side arc] or [right side arc]"}
+  - upstream: {"name":"Modular Bombing Magazine","text":"When you drop a device, you may set the template with its middle line aligned with the hashmark on the base in your [Left Arc] or [Right Arc]"}
+- **ship resistance/scavengedyt1300** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["sYT"]
+- **pilot resistance/resistancesympathizer** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot resistance/resistancesympathizer** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 18
+- **pilot resistance/resistancesympathizer** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Modification"]
+  - upstream: ["Talent","Missile","Modification","Modification","Gunner"]
+- **pilot resistance/chewbacca-scavengedyt1300** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot resistance/chewbacca-scavengedyt1300** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 16
+- **pilot resistance/chewbacca-scavengedyt1300** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Illicit","Modification","Missile","Talent","Title"]
+  - upstream: ["Talent","Talent","Missile","Crew","Crew","Illicit","Illicit","Modification","Title","Gunner"]
+- **pilot resistance/hansolo-scavengedyt1300** `Cost` (last edited 2026-06-09)
+  - live: 18
+  - upstream: 7
+- **pilot resistance/hansolo-scavengedyt1300** `Loadout` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 24
+- **pilot resistance/hansolo-scavengedyt1300** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Illicit","Modification","Missile","Talent","Title"]
+  - upstream: ["Talent","Missile","Crew","Crew","Illicit","Illicit","Modification","Modification","Gunner","Title"]
+- **pilot resistance/hansolo-scavengedyt1300** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/rey** `Cost` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 8
+- **pilot resistance/rey** `Loadout` (last edited 2026-05-31)
+  - live: 23
+  - upstream: 28
+- **pilot resistance/rey** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Illicit","Modification","Missile","Force Power","Force Power","Title"]
+  - upstream: ["Missile","Force Power","Crew","Crew","Illicit","Modification","Title","Gunner","Force Power"]
+- **pilot resistance/poedameron-scavengedyt1300** `Cost` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 7
+- **pilot resistance/poedameron-scavengedyt1300** `Loadout` (last edited 2026-05-31)
+  - live: 24
+  - upstream: 21
+- **pilot resistance/poedameron-scavengedyt1300** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Illicit","Modification","Missile","Talent","Talent","Title"]
+  - upstream: ["Talent","Talent","Missile","Crew","Illicit","Modification","Title","Gunner"]
+- **pilot resistance/landocalrissian-scavengedyt1300** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot resistance/landocalrissian-scavengedyt1300** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 20
+- **pilot resistance/landocalrissian-scavengedyt1300** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Crew","Gunner","Illicit","Illicit","Modification","Missile","Talent","Title"]
+  - upstream: ["Talent","Missile","Crew","Crew","Illicit","Illicit","Modification","Title","Gunner"]
+- **ship resistance/rz2awing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["RZ2"]
+- **pilot resistance/lulolampar** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot resistance/lulolampar** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 7
+- **pilot resistance/lulolampar** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent","Talent"]
+  - upstream: ["Talent","Talent","Modification","Tech"]
+- **pilot resistance/lulolampar** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/tallissanlintra** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot resistance/tallissanlintra** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 15
+- **pilot resistance/tallissanlintra** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent","Talent","Sensor"]
+  - upstream: ["Talent","Talent","Talent","Torpedo","Modification","Tech"]
+- **pilot resistance/tallissanlintra** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/zaribangel** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot resistance/zaribangel** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 17
+- **pilot resistance/zaribangel** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent","Talent"]
+  - upstream: ["Talent","Talent","Missile","Tech","Tech","Modification","Modification"]
+- **pilot resistance/zaribangel** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/greersonnel** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 3
+- **pilot resistance/greersonnel** `Loadout` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 3
+- **pilot resistance/greersonnel** `Slots` (last edited 2026-08-17)
+  - live: ["Missile","Tech","Modification","Talent","Talent"]
+  - upstream: ["Talent","Modification","Missile","Tech"]
+- **pilot resistance/greersonnel** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/greensquadronexpert** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot resistance/greensquadronexpert** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot resistance/greensquadronexpert** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent","Talent"]
+  - upstream: ["Talent","Talent","Tech"]
+- **pilot resistance/greensquadronexpert** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/bluesquadronrecruit** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot resistance/bluesquadronrecruit** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 12
+- **pilot resistance/bluesquadronrecruit** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent"]
+  - upstream: ["Talent","Tech","Missile"]
+- **pilot resistance/bluesquadronrecruit** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/zizitlo** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot resistance/zizitlo** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 11
+- **pilot resistance/zizitlo** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent","Talent","Tech"]
+  - upstream: ["Talent","Talent","Tech","Missile","Modification"]
+- **pilot resistance/zizitlo** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/ronithblario** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot resistance/ronithblario** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent"]
+  - upstream: ["Talent","Tech","Missile","Modification"]
+- **pilot resistance/ronithblario** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/merlcobben** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot resistance/merlcobben** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 6
+- **pilot resistance/merlcobben** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent"]
+  - upstream: ["Talent","Missile","Tech","Modification"]
+- **pilot resistance/merlcobben** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/suralindajavos** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot resistance/suralindajavos** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot resistance/suralindajavos** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent"]
+  - upstream: ["Talent","Talent","Modification","Cannon","Tech"]
+- **pilot resistance/suralindajavos** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/wrobietyce** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot resistance/wrobietyce** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent"]
+  - upstream: ["Talent","Modification","Missile","Tech"]
+- **pilot resistance/wrobietyce** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/seftinvanik** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot resistance/seftinvanik** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 2
+- **pilot resistance/seftinvanik** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent","Talent"]
+  - upstream: ["Talent","Talent","Missile","Tech","Modification"]
+- **pilot resistance/seftinvanik** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Refined Gyrostabilizers","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. After you perform an action, you may perform a red [Boost] or red [Rotate Arc] action."}
+- **pilot resistance/ronithblario-evacuationofdqar** `Cost` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 3
+- **pilot resistance/tallissanlintra-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/zizitlo-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **ship resistance/t70xwing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["T70"]
+- **pilot resistance/poedameron** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot resistance/poedameron** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 26
+- **pilot resistance/poedameron** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent","Talent","Title"]
+  - upstream: ["Talent","Astromech","Modification","Modification","Torpedo","Title","Configuration","Tech"]
+- **pilot resistance/poedameron** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/poedameron-swz68** `Cost` (last edited 2026-08-17)
+  - live: 15
+  - upstream: 5
+- **pilot resistance/poedameron-swz68** `Loadout` (last edited 2026-08-17)
+  - live: 13
+  - upstream: 7
+- **pilot resistance/poedameron-swz68** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent","Talent","Sensor"]
+  - upstream: ["Talent","Talent","Astromech","Modification","Configuration","Tech","Tech"]
+- **pilot resistance/poedameron-swz68** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/bluesquadronrookie** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot resistance/bluesquadronrookie** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 13
+- **pilot resistance/bluesquadronrookie** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration"]
+  - upstream: ["Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/bluesquadronrookie** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/redsquadronexpert** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/redsquadronexpert** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot resistance/redsquadronexpert** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent"]
+  - upstream: ["Talent","Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/redsquadronexpert** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/blacksquadronace-t70xwing** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot resistance/blacksquadronace-t70xwing** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 2
+- **pilot resistance/blacksquadronace-t70xwing** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent","Torpedo"]
+  - upstream: ["Talent","Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/blacksquadronace-t70xwing** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/elloasty** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot resistance/elloasty** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/elloasty** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/jophseastriker** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/jophseastriker** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 6
+- **pilot resistance/jophseastriker** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration"]
+  - upstream: ["Talent","Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/jophseastriker** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/karekun** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot resistance/karekun** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot resistance/karekun** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent"]
+  - upstream: ["Talent","Astromech","Modification","Configuration","Cannon","Tech"]
+- **pilot resistance/karekun** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/lieutenantbastian** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot resistance/lieutenantbastian** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 5
+- **pilot resistance/lieutenantbastian** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration"]
+  - upstream: ["Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/lieutenantbastian** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/niennunb** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 5
+- **pilot resistance/niennunb** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 11
+- **pilot resistance/niennunb** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent","Tech"]
+  - upstream: ["Talent","Astromech","Missile","Modification","Configuration","Tech"]
+- **pilot resistance/niennunb** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/jaycristubbs** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot resistance/jaycristubbs** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration"]
+  - upstream: ["Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/jaycristubbs** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/jessikapava** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot resistance/jessikapava** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 14
+- **pilot resistance/jessikapava** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration"]
+  - upstream: ["Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/jessikapava** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/temminwexley** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot resistance/temminwexley** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 16
+- **pilot resistance/temminwexley** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent"]
+  - upstream: ["Talent","Astromech","Modification","Modification","Configuration","Tech"]
+- **pilot resistance/temminwexley** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/temminwexley-swz68** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot resistance/temminwexley-swz68** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 12
+- **pilot resistance/temminwexley-swz68** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent"]
+  - upstream: ["Talent","Astromech","Modification","Configuration","Tech","Tech"]
+- **pilot resistance/temminwexley-swz68** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/caithrenalli** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot resistance/caithrenalli** `Loadout` (last edited 2026-08-17)
+  - live: 2
+  - upstream: 6
+- **pilot resistance/caithrenalli** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent"]
+  - upstream: ["Talent","Astromech","Modification","Configuration","Tech"]
+- **pilot resistance/caithrenalli** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/nimichireen** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/nimichireen** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot resistance/nimichireen** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration"]
+  - upstream: ["Tech","Astromech","Modification","Configuration"]
+- **pilot resistance/nimichireen** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Weapon Hardpoint","text":"You can equip 1 [Cannon], [Torpedo], or [Missile] upgrade."}
+- **pilot resistance/venisadoza** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot resistance/venisadoza** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 13
+- **pilot resistance/venisadoza** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent","Missile"]
+  - upstream: ["Talent","Tech","Missile","Missile","Astromech","Modification","Modification","Configuration"]
+- **pilot resistance/zayversio** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/zayversio** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 6
+- **pilot resistance/zayversio** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Modification","Tech","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Tech","Astromech","Modification","Configuration"]
+- **pilot resistance/caithrenalli-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/caithrenalli-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Adaptive S-Foils","text":"After you perform a [roll] action, gain a deplete token. While you perform an attack, before rolling attack dice, if the defender is in your [bullseye], you may remove 1 deplete token."}
+  - upstream: {"name":"Adaptive S-Foils","text":"After you perform a [Barrel Roll] action, gain a deplete token. While you perform an attack, before rolling attack dice, if the defender is in your [Bullseye Arc], you may remove 1 deplete token."}
+- **pilot resistance/jaycristubbs-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot resistance/jaycristubbs-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Adaptive S-Foils","text":"After you perform a [roll] action, gain a deplete token. While you perform an attack, before rolling attack dice, if the defender is in your [bullseye], you may remove 1 deplete token."}
+  - upstream: {"name":"Adaptive S-Foils","text":"After you perform a [Barrel Roll] action, gain a deplete token. While you perform an attack, before rolling attack dice, if the defender is in your [Bullseye Arc], you may remove 1 deplete token."}
+- **pilot resistance/poedameron-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot resistance/poedameron-evacuationofdqar** `Ability` (last edited 2026-05-31)
+  - live: After your perform an action, you may spend 1[Charge] to perform a white action, treating it as red.
+  - upstream: After your perform an action you may spend 1[Charge] to perform a white action, treating it as red.
+- **pilot resistance/poedameron-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Adaptive S-Foils","text":"After you perform a [Barrel Roll] action, gain a deplete token. While you perform an attack, before rolling attack dice, if the defender is in your [bullseye], you may remove 1 deplete token."}
+  - upstream: {"name":"Adaptive S-Foils","text":"After you perform a [Barrel Roll] action, gain a deplete token. While you perform an attack, before rolling attack dice, if the defender is in your [Bullseye Arc], you may remove 1 deplete token."}
+- **pilot resistance/stomeronistarck-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot resistance/stomeronistarck-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Adaptive S-Foils","text":"After you perform a [roll] action, gain a deplete token. While you perform an attack, before rolling attack dice, if the defender is in your [bullseye], you may remove 1 deplete token."}
+  - upstream: {"name":"Adaptive S-Foils","text":"After you perform a [Barrel Roll] action, gain a deplete token. While you perform an attack, before rolling attack dice, if the defender is in your [Bullseye Arc], you may remove 1 deplete token."}
+- **ship resistance/resistancetransport** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["RT"]
+- **pilot resistance/covanell** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot resistance/covanell** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 19
+- **pilot resistance/covanell** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Crew","Modification","Tech","Cannon","Torpedo","Talent","Cannon"]
+  - upstream: ["Talent","Tech","Cannon","Cannon","Torpedo","Crew","Crew","Astromech","Modification"]
+- **pilot resistance/pammichnerrogoode** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/pammichnerrogoode** `Loadout` (last edited 2026-05-31)
+  - live: 22
+  - upstream: 17
+- **pilot resistance/pammichnerrogoode** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Crew","Modification","Tech","Cannon","Torpedo","Cannon"]
+  - upstream: ["Sensor","Tech","Cannon","Cannon","Torpedo","Crew","Crew","Astromech","Modification"]
+- **pilot resistance/nodinchavdri** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot resistance/nodinchavdri** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 15
+- **pilot resistance/nodinchavdri** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Crew","Modification","Tech","Cannon","Torpedo"]
+  - upstream: ["Tech","Cannon","Cannon","Torpedo","Missile","Crew","Astromech","Modification"]
+- **pilot resistance/logisticsdivisionpilot** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot resistance/logisticsdivisionpilot** `Loadout` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 18
+- **pilot resistance/logisticsdivisionpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Crew","Modification","Tech","Cannon","Torpedo","Astromech"]
+  - upstream: ["Cannon","Crew","Astromech","Astromech"]
+- **pilot resistance/takajamoreesa** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot resistance/takajamoreesa** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 15
+- **pilot resistance/takajamoreesa** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Crew","Crew","Modification","Tech","Torpedo"]
+  - upstream: ["Talent","Tech","Cannon","Cannon","Torpedo","Astromech","Illicit","Modification"]
+- **pilot resistance/pammichnerrogoode-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot resistance/pammichnerrogoode-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Leave No One Behind","text":"After you perform an action, if you have fewer than 2 stress tokens, you may gain 1 stress token. If you do, another friendly small ship at range 0-1 may gain 1 deplete token to perform a [boost] action."}
+  - upstream: {"name":"Leave No One Behind","text":"After you perform an action, if you have fewer than 2 stress tokens, you may gain 1 stress token. If you do, another friendly small ship at range 0-1 may gain 1 deplete token to perform a [Boost] action."}
+- **ship resistance/resistancetransportpod** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["RTP"]
+- **pilot resistance/bb8** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot resistance/bb8** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 14
+- **pilot resistance/bb8** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Modification","Tech"]
+  - upstream: ["Tech","Tech","Crew","Modification"]
+- **pilot resistance/rosetico** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot resistance/rosetico** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 11
+- **pilot resistance/rosetico** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Modification","Tech","Talent"]
+  - upstream: ["Talent","Tech","Crew","Modification","Modification"]
+- **pilot resistance/vimoradi** `Cost` (last edited 2026-06-09)
+  - live: 6
+  - upstream: 3
+- **pilot resistance/vimoradi** `Loadout` (last edited 2026-06-09)
+  - live: 5
+  - upstream: 12
+- **pilot resistance/vimoradi** `Slots` (last edited 2026-06-09)
+  - live: ["Crew","Modification","Tech"]
+  - upstream: ["Tech","Crew","Modification"]
+- **pilot resistance/vimoradi** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot resistance/finn** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 3
+- **pilot resistance/finn** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot resistance/finn** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Modification","Tech","Talent"]
+  - upstream: ["Talent","Talent","Tech","Crew","Modification"]
+- **ship resistance/fireball** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["FB"]
+- **pilot resistance/colossusstationmechanic** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot resistance/colossusstationmechanic** `Loadout` (last edited 2026-05-31)
+  - live: 3
+  - upstream: 6
+- **pilot resistance/colossusstationmechanic** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Astromech","Illicit","Missile"]
+  - upstream: ["Missile","Modification"]
+- **pilot resistance/colossusstationmechanic** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Explosion with Wings","text":"Setup: You are dealt 1 facedown damage card. After you perform a [SLAM] action, you may expose 1 damage card to remove 1 disarm token."}
+- **pilot resistance/jarekyeager** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot resistance/jarekyeager** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 20
+- **pilot resistance/jarekyeager** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Astromech","Illicit","Missile","Talent","Modification","Title"]
+  - upstream: ["Talent","Talent","Missile","Astromech","Illicit","Modification","Modification","Title"]
+- **pilot resistance/jarekyeager** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Explosion with Wings","text":"Setup: You are dealt 1 facedown damage card. After you perform a [SLAM] action, you may expose 1 damage card to remove 1 disarm token."}
+- **pilot resistance/kazudaxiono** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/kazudaxiono** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 13
+- **pilot resistance/kazudaxiono** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Astromech","Illicit","Missile","Talent","Modification","Title"]
+  - upstream: ["Talent","Missile","Astromech","Illicit","Modification","Modification","Title"]
+- **pilot resistance/kazudaxiono** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Explosion with Wings","text":"Setup: You are dealt 1 facedown damage card. After you perform a [SLAM] action, you may expose 1 damage card to remove 1 disarm token."}
+- **pilot resistance/r1j5** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot resistance/r1j5** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 12
+- **pilot resistance/r1j5** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Illicit","Missile","Crew","Title"]
+  - upstream: ["Missile","Crew","Modification","Title"]
+- **pilot resistance/r1j5** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Explosion with Wings","text":"Setup: You are dealt 1 facedown damage card. After you perform a [SLAM] action, you may expose 1 damage card to remove 1 disarm token."}
+- **pilot resistance/zoriibliss** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot resistance/zoriibliss** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 12
+- **pilot resistance/zoriibliss** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device","Talent","Illicit"]
+  - upstream: ["Talent","Tech","Turret","Astromech","Device","Modification","Illicit","Configuration"]
+- **pilot resistance/zoriibliss** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/tezanasz** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 4
+- **pilot resistance/tezanasz** `Loadout` (last edited 2026-08-17)
+  - live: 12
+  - upstream: 13
+- **pilot resistance/tezanasz** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device","Talent"]
+  - upstream: ["Talent","Tech","Missile","Turret","Astromech","Device","Modification","Modification","Configuration"]
+- **pilot resistance/tezanasz** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/wilsateshlo** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot resistance/wilsateshlo** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 5
+- **pilot resistance/wilsateshlo** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device","Talent"]
+  - upstream: ["Tech","Missile","Turret","Astromech","Device","Device","Modification","Modification"]
+- **pilot resistance/wilsateshlo** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/shasazaro** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot resistance/shasazaro** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot resistance/shasazaro** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device","Talent"]
+  - upstream: ["Tech","Turret","Astromech","Device","Modification","Modification"]
+- **pilot resistance/shasazaro** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/legafossang** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot resistance/legafossang** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 6
+- **pilot resistance/legafossang** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device"]
+  - upstream: ["Tech","Turret","Missile","Astromech","Device","Modification","Modification"]
+- **pilot resistance/legafossang** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/aftabackbar** `Cost` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 4
+- **pilot resistance/aftabackbar** `Loadout` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 13
+- **pilot resistance/aftabackbar** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device"]
+  - upstream: ["Talent","Talent","Tech","Turret","Astromech","Device","Modification","Configuration"]
+- **pilot resistance/aftabackbar** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/coruskapellim** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot resistance/coruskapellim** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 7
+- **pilot resistance/coruskapellim** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device","Illicit"]
+  - upstream: ["Tech","Turret","Astromech","Device","Modification","Modification","Illicit"]
+- **pilot resistance/coruskapellim** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/caithrenalli-btanr2ywing** `Cost` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 4
+- **pilot resistance/caithrenalli-btanr2ywing** `Loadout` (last edited 2026-08-17)
+  - live: 4
+  - upstream: 12
+- **pilot resistance/caithrenalli-btanr2ywing** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device","Talent"]
+  - upstream: ["Talent","Tech","Turret","Astromech","Device","Modification","Modification","Configuration"]
+- **pilot resistance/caithrenalli-btanr2ywing** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/newrepublicpatrol** `Cost` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 4
+- **pilot resistance/newrepublicpatrol** `Loadout` (last edited 2026-08-17)
+  - live: 4
+  - upstream: 12
+- **pilot resistance/newrepublicpatrol** `Slots` (last edited 2026-08-17)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device"]
+  - upstream: ["Talent","Tech","Turret","Astromech","Device","Modification","Configuration"]
+- **pilot resistance/newrepublicpatrol** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **pilot resistance/kijimispicerunner** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot resistance/kijimispicerunner** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 8
+- **pilot resistance/kijimispicerunner** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Turret","Modification","Modification","Tech","Device","Illicit"]
+  - upstream: ["Tech","Turret","Astromech","Device","Modification","Illicit"]
+- **pilot resistance/kijimispicerunner** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Interface","text":"After you perform an action added to your action bar by a [Talent], [Illicit], or [Modification] upgrade, you may perform a [Calculate] action."}
+- **ship firstorder/gozanticlasscruiser** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GOZ-FO"]
+- **ship firstorder/gozanticlasscruiser** `Stats` (last edited 2026-05-31)
+  - live: [{"arc":"Front Arc","type":"attack","value":3},{"type":"hull","value":11},{"type":"shields","value":5,"recovers":1},{"type":"energy","value":3,"recovers":2}]
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":0},{"type":"hull","value":11},{"type":"shields","value":5,"recovers":1},{"type":"energy","value":3,"recovers":1}]
+- **ship firstorder/gozanticlasscruiser** `Actions` (last edited 2026-05-31)
+  - live: [{"type":"Focus","difficulty":"White"},{"type":"Reinforce","difficulty":"White"},{"type":"Lock","difficulty":"White"},{"type":"Coordinate","difficulty":"White"},{"type":"Jam","difficulty":"White"}]
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Lock"},{"difficulty":"White","type":"Coordinate"},{"difficulty":"White","type":"Reinforce"},{"difficulty":"White","type":"Jam"}]
+- **pilot firstorder/firstordersympathizers** `Cost` (last edited 2026-05-31)
+  - live: 25
+  - upstream: 11
+- **pilot firstorder/firstordersympathizers** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Docking Clamps","text":"You can dock up to 4 small ships."}
+- **ship firstorder/raiderclasscorvette** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["RDR-FO"]
+- **ship firstorder/raiderclasscorvette** `Stats` (last edited 2026-05-31)
+  - live: []
+  - upstream: [{"arc":"Full Front Arc","type":"attack","value":4},{"type":"agility","value":0},{"type":"hull","value":20},{"type":"shields","value":8,"recovers":2},{"type":"energy","value":6,"recovers":2}]
+- **ship firstorder/raiderclasscorvette** `Actions` (last edited 2026-05-31)
+  - live: []
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Lock"},{"difficulty":"White","type":"Coordinate"},{"difficulty":"White","type":"Reinforce"},{"difficulty":"White","type":"Jam"}]
+- **pilot firstorder/firstordercollaborators** `Cost` (last edited 2026-05-31)
+  - live: 38
+  - upstream: 15
+- **pilot firstorder/firstordercollaborators** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Concentrated Batteries","text":"While you perform a primary, [Torpedo], or [Missile] attack, if the defender is in your [Bullseye Arc], roll 1 additional die."}
+- **ship firstorder/tiebainterceptor** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["VT"]
+- **pilot firstorder/majorvonreg** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot firstorder/majorvonreg** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 11
+- **pilot firstorder/majorvonreg** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent","Talent","Modification"]
+  - upstream: ["Talent","Talent","Tech","Missile","Modification","Modification"]
+- **pilot firstorder/majorvonreg** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-Tuned Thrusters","text":"After you fully execute a maneuver, if you are not depleted or strained, you may gain 1 deplete or strain token to perform a [Lock] or [Barrel Roll] action."}
+- **pilot firstorder/holo** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot firstorder/holo** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Tech","Modification","Talent","Talent","Modification"]
+  - upstream: ["Talent","Tech","Missile","Modification","Modification"]
+- **pilot firstorder/holo** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-Tuned Thrusters","text":"After you fully execute a maneuver, if you are not depleted or strained, you may gain 1 deplete or strain token to perform a [Lock] or [Barrel Roll] action."}
+- **pilot firstorder/ember** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/ember** `Slots` (last edited 2026-08-17)
+  - live: ["Missile","Tech","Modification","Talent","Modification"]
+  - upstream: ["Talent","Talent","Tech","Missile","Modification"]
+- **pilot firstorder/ember** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Fine-Tuned Thrusters","text":"After you fully execute a maneuver, if you are not depleted or strained, you may gain 1 deplete or strain token to perform a [Lock] or [Barrel Roll] action."}
+- **pilot firstorder/firstorderprovocateur** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot firstorder/firstorderprovocateur** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 11
+- **pilot firstorder/firstorderprovocateur** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Modification","Talent"]
+  - upstream: ["Talent","Tech","Modification"]
+- **pilot firstorder/firstorderprovocateur** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-Tuned Thrusters","text":"After you fully execute a maneuver, if you are not depleted or strained, you may gain 1 deplete or strain token to perform a [Lock] or [Barrel Roll] action."}
+- **ship firstorder/tiefofighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Tfo"]
+- **pilot firstorder/midnight** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/midnight** `Loadout` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 17
+- **pilot firstorder/midnight** `Slots` (last edited 2026-08-17)
+  - live: ["Sensor","Tech","Modification","Talent","Missile","Modification"]
+  - upstream: ["Talent","Talent","Modification","Modification","Tech"]
+- **pilot firstorder/commandermalarus** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/commandermalarus** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 19
+- **pilot firstorder/commandermalarus** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification","Talent","Missile","Modification"]
+  - upstream: ["Talent","Talent","Missile","Modification","Tech"]
+- **pilot firstorder/scorch** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/scorch** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification","Talent","Modification"]
+  - upstream: ["Talent","Talent","Modification","Tech"]
+- **pilot firstorder/static** `Cost` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 3
+- **pilot firstorder/static** `Loadout` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 8
+- **pilot firstorder/static** `Slots` (last edited 2026-08-17)
+  - live: ["Sensor","Tech","Modification","Talent"]
+  - upstream: ["Talent","Talent","Cannon","Modification","Tech"]
+- **pilot firstorder/longshot** `Cost` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 3
+- **pilot firstorder/longshot** `Loadout` (last edited 2026-08-17)
+  - live: 5
+  - upstream: 9
+- **pilot firstorder/longshot** `Slots` (last edited 2026-08-17)
+  - live: ["Sensor","Tech","Modification"]
+  - upstream: ["Talent","Modification","Tech","Tech"]
+- **pilot firstorder/omegasquadronace** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot firstorder/omegasquadronace** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 10
+- **pilot firstorder/omegasquadronace** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification","Talent"]
+  - upstream: ["Talent","Modification","Modification","Tech"]
+- **pilot firstorder/muse** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot firstorder/muse** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification","Talent"]
+  - upstream: ["Modification","Tech"]
+- **pilot firstorder/tn3465** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot firstorder/tn3465** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 11
+- **pilot firstorder/tn3465** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification"]
+  - upstream: ["Modification","Tech"]
+- **pilot firstorder/zetasquadronpilot** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot firstorder/zetasquadronpilot** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 12
+- **pilot firstorder/zetasquadronpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification"]
+  - upstream: ["Modification","Tech"]
+- **pilot firstorder/epsilonsquadroncadet** `Cost` (last edited 2026-06-08)
+  - live: 6
+  - upstream: 3
+- **pilot firstorder/epsilonsquadroncadet** `Loadout` (last edited 2026-06-08)
+  - live: 0
+  - upstream: 13
+- **pilot firstorder/epsilonsquadroncadet** `Limited` (last edited 2026-06-08)
+  - live: 4
+  - upstream: 0
+- **pilot firstorder/epsilonsquadroncadet** `Slots` (last edited 2026-06-08)
+  - live: []
+  - upstream: ["Tech"]
+- **pilot firstorder/lieutenantrivas** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot firstorder/lieutenantrivas** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 11
+- **pilot firstorder/lieutenantrivas** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification"]
+  - upstream: ["Talent","Tech","Modification"]
+- **pilot firstorder/null** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot firstorder/null** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 7
+- **pilot firstorder/null** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification"]
+  - upstream: ["Talent","Talent","Tech","Tech"]
+- **pilot firstorder/lieutenantgalek** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot firstorder/lieutenantgalek** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 15
+- **pilot firstorder/lieutenantgalek** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification","Talent","Tech"]
+  - upstream: ["Talent","Tech","Tech","Cannon","Modification"]
+- **pilot firstorder/dt798** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot firstorder/dt798** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot firstorder/dt798** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification","Talent"]
+  - upstream: ["Talent","Tech","Modification","Modification"]
+- **pilot firstorder/lingaava** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot firstorder/lingaava** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Tech","Modification","Talent"]
+  - upstream: ["Talent","Talent","Tech","Modification"]
+- **pilot firstorder/longshot-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot firstorder/midnight-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot firstorder/omega2-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot firstorder/scorch-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot firstorder/zeta5-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **ship firstorder/tiesffighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Tsf"]
+- **pilot firstorder/quickdraw** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 5
+- **pilot firstorder/quickdraw** `Loadout` (last edited 2026-05-31)
+  - live: 24
+  - upstream: 12
+- **pilot firstorder/quickdraw** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Gunner","Modification","Tech","Missile","Talent","Talent","Modification"]
+  - upstream: ["Talent","Talent","Sensor","Modification","Gunner","Tech"]
+- **pilot firstorder/quickdraw** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/backdraft** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot firstorder/backdraft** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Gunner","Modification","Tech","Missile","Talent","Modification"]
+  - upstream: ["Talent","Sensor","Missile","Modification","Gunner","Tech"]
+- **pilot firstorder/backdraft** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/omegasquadronexpert** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot firstorder/omegasquadronexpert** `Loadout` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 13
+- **pilot firstorder/omegasquadronexpert** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Gunner","Modification","Tech","Missile","Talent"]
+  - upstream: ["Sensor","Missile","Modification","Gunner","Tech"]
+- **pilot firstorder/omegasquadronexpert** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/zetasquadronsurvivor** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/zetasquadronsurvivor** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 11
+- **pilot firstorder/zetasquadronsurvivor** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Gunner","Modification","Tech","Missile"]
+  - upstream: ["Sensor","Talent","Gunner","Tech"]
+- **pilot firstorder/zetasquadronsurvivor** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/lieutenantlehuse** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot firstorder/lieutenantlehuse** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 6
+- **pilot firstorder/lieutenantlehuse** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Gunner","Modification","Tech","Missile","Talent","Modification"]
+  - upstream: ["Talent","Sensor","Tech","Missile","Missile","Gunner","Modification"]
+- **pilot firstorder/lieutenantlehuse** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/captainphasma** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/captainphasma** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 9
+- **pilot firstorder/captainphasma** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Gunner","Modification","Tech","Missile","Talent"]
+  - upstream: ["Talent","Sensor","Tech","Missile","Gunner","Modification","Modification"]
+- **pilot firstorder/captainphasma** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/lieutenantlehuse-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot firstorder/lieutenantlehuse-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Heavy Weapon Turret","text":"After you perform an action, you may perform a white [Rotate] action. You can only rotate your [single turret arc] arc to your [front arc] or [rear arc]. You must treat the [front arc] requirement of your equipped [Missile] upgrades as [Rotate Arc]."}
+  - upstream: {"name":"Heavy Weapon Turret","text":"After you perform an action, you may perform a white [Rotate Arc] action. You can only rotate your [Single Turret Arc] arc to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/theta3-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/theta3-evacuationofdqar** `Ability` (last edited 2026-05-31)
+  - live: At the start of the Engagement Phase, if you have no green tokens, you may spend 1 [Charge] to gain an evade token.
+  - upstream: At the start of the engagement phase, if you have no green tokens, you may spend 1 [Charge] to gain an evade token.
+- **pilot firstorder/theta3-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Heavy Weapon Turret","text":"After you perform an action, you may perform a white [Rotate] action. You can only rotate your [single turret arc] arc to your [front arc] or [rear arc]. You must treat the [front arc] requirement of your equipped [Missile] upgrades as [Rotate Arc]."}
+  - upstream: {"name":"Heavy Weapon Turret","text":"After you perform an action, you may perform a white [Rotate Arc] action. You can only rotate your [Single Turret Arc] arc to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/theta4-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot firstorder/theta4-evacuationofdqar** `Ability` (last edited 2026-05-31)
+  - live: While an enemy ship in your [Single Turret Arc] performs an attack, you may spend 1 [Charge]. If you do, spend 1 [Charge] from your [Missile] upgrade to choose two attack dice. The attacker must reroll those dice.
+  - upstream: While an enemy ship in your [Single Turret Arc] performs an attack you may spend 1 [Charge]. If you do, spend 1 [Charge] from your [Missile] upgrade to choose two attack dice. The attacker must reroll those dice.
+- **pilot firstorder/theta4-evacuationofdqar** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Heavy Weapon Turret","text":"After you perform an action, you may perform a white [Rotate] action. You can only rotate your [single turret arc] arc to your [front arc] or [rear arc]. You must treat the [front arc] requirement of your equipped [Missile] upgrades as [Rotate Arc]."}
+  - upstream: {"name":"Heavy Weapon Turret","text":"After you perform an action, you may perform a white [Rotate Arc] action. You can only rotate your [Single Turret Arc] arc to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **ship firstorder/tievnsilencer** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Tvn"]
+- **pilot firstorder/blackout** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 5
+- **pilot firstorder/blackout** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot firstorder/blackout** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Modification","Missile","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Tech","Tech","Configuration"]
+- **pilot firstorder/blackout** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot firstorder/kyloren** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot firstorder/kyloren** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 8
+- **pilot firstorder/kyloren** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Modification","Missile","Torpedo","Configuration","Force Power"]
+  - upstream: ["Torpedo","Missile","Force Power","Talent","Tech","Configuration"]
+- **pilot firstorder/kyloren** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot firstorder/firstordertestpilot** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot firstorder/firstordertestpilot** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 9
+- **pilot firstorder/firstordertestpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Modification","Missile","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Tech","Configuration"]
+- **pilot firstorder/firstordertestpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot firstorder/recoil** `Cost` (last edited 2026-08-17)
+  - live: 13
+  - upstream: 5
+- **pilot firstorder/recoil** `Loadout` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 9
+- **pilot firstorder/recoil** `Slots` (last edited 2026-08-17)
+  - live: ["Tech","Modification","Missile","Torpedo","Configuration","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Tech","Configuration"]
+- **pilot firstorder/recoil** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot firstorder/avenger** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 5
+- **pilot firstorder/avenger** `Loadout` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 9
+- **pilot firstorder/avenger** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Modification","Missile","Torpedo","Configuration"]
+  - upstream: ["Talent","Torpedo","Missile","Tech","Configuration"]
+- **pilot firstorder/avenger** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot firstorder/sienarjaemusengineer** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot firstorder/sienarjaemusengineer** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 15
+- **pilot firstorder/sienarjaemusengineer** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Missile","Torpedo","Configuration"]
+  - upstream: ["Tech","Torpedo","Missile","Modification","Configuration"]
+- **pilot firstorder/sienarjaemusengineer** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot firstorder/rush** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot firstorder/rush** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 8
+- **pilot firstorder/rush** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Modification","Missile","Torpedo","Configuration"]
+  - upstream: ["Tech","Talent","Talent","Missile","Configuration"]
+- **pilot firstorder/rush** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Autothrusters","text":"After you perform an action, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **pilot firstorder/kyloren-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **ship firstorder/upsilonclassshuttle** `Name` (last edited 2026-05-31)
+  - live: Upsilon-class Shuttle
+  - upstream: Upsilon-class command shuttle
+- **ship firstorder/upsilonclassshuttle** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Ups"]
+- **pilot firstorder/lieutenantdormitz** `Cost` (last edited 2026-07-15)
+  - live: 17
+  - upstream: 7
+- **pilot firstorder/lieutenantdormitz** `Loadout` (last edited 2026-07-15)
+  - live: 22
+  - upstream: 18
+- **pilot firstorder/lieutenantdormitz** `Ability` (last edited 2026-07-15)
+  - live: Setup: After you are placed, friendly ships can be placed anywhere in the play area at range 0-2 of you.
+  - upstream: Setup: After you are placed, other friendly ships can be placed anywhere in the play area at range 0-2 of you.
+- **pilot firstorder/lieutenantdormitz** `Slots` (last edited 2026-07-15)
+  - live: ["Cannon","Sensor","Tech","Tech","Crew","Crew","Crew","Modification"]
+  - upstream: ["Sensor","Sensor","Cannon","Crew","Crew","Crew","Modification","Tech","Tech"]
+- **pilot firstorder/lieutenantdormitz** `ShipAbility` (last edited 2026-07-15)
+  - live: null
+  - upstream: {"name":"Linked Battery","text":"While you perform a [Cannon] attack, roll 1 additional die."}
+- **pilot firstorder/lieutenantdormitz** `Standard` (last edited 2026-07-15)
+  - live: true
+  - upstream: false
+- **pilot firstorder/majorstridan** `Cost` (last edited 2026-06-09)
+  - live: 17
+  - upstream: 6
+- **pilot firstorder/majorstridan** `Loadout` (last edited 2026-06-09)
+  - live: 25
+  - upstream: 17
+- **pilot firstorder/majorstridan** `Slots` (last edited 2026-06-09)
+  - live: ["Cannon","Sensor","Tech","Tech","Crew","Crew","Crew","Modification","Talent"]
+  - upstream: ["Sensor","Cannon","Crew","Crew","Crew","Modification","Tech","Tech"]
+- **pilot firstorder/majorstridan** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Linked Battery","text":"While you perform a [Cannon] attack, roll 1 additional die."}
+- **pilot firstorder/majorstridan** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot firstorder/pettyofficerthanisson** `Cost` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 6
+- **pilot firstorder/pettyofficerthanisson** `Loadout` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 19
+- **pilot firstorder/pettyofficerthanisson** `Slots` (last edited 2026-06-09)
+  - live: ["Cannon","Sensor","Tech","Tech","Crew","Crew","Crew","Modification"]
+  - upstream: ["Sensor","Cannon","Cannon","Crew","Crew","Crew","Modification","Tech","Tech"]
+- **pilot firstorder/pettyofficerthanisson** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Linked Battery","text":"While you perform a [Cannon] attack, roll 1 additional die."}
+- **pilot firstorder/pettyofficerthanisson** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot firstorder/starkillerbasepilot** `Cost` (last edited 2026-06-09)
+  - live: 15
+  - upstream: 7
+- **pilot firstorder/starkillerbasepilot** `Loadout` (last edited 2026-06-09)
+  - live: 18
+  - upstream: 22
+- **pilot firstorder/starkillerbasepilot** `Slots` (last edited 2026-06-09)
+  - live: ["Cannon","Sensor","Tech","Tech","Crew","Crew","Crew","Modification"]
+  - upstream: ["Sensor","Cannon","Crew","Crew","Modification","Tech","Tech"]
+- **pilot firstorder/starkillerbasepilot** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Linked Battery","text":"While you perform a [Cannon] attack, roll 1 additional die."}
+- **pilot firstorder/starkillerbasepilot** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot firstorder/lieutenanttavson** `Cost` (last edited 2026-06-09)
+  - live: 16
+  - upstream: 7
+- **pilot firstorder/lieutenanttavson** `Loadout` (last edited 2026-06-09)
+  - live: 17
+  - upstream: 25
+- **pilot firstorder/lieutenanttavson** `Slots` (last edited 2026-06-09)
+  - live: ["Cannon","Sensor","Tech","Tech","Crew","Crew","Crew","Modification"]
+  - upstream: ["Sensor","Cannon","Crew","Crew","Modification","Tech","Tech"]
+- **pilot firstorder/lieutenanttavson** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Linked Battery","text":"While you perform a [Cannon] attack, roll 1 additional die."}
+- **pilot firstorder/lieutenanttavson** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot firstorder/captaincardinal** `Cost` (last edited 2026-06-09)
+  - live: 16
+  - upstream: 6
+- **pilot firstorder/captaincardinal** `Loadout` (last edited 2026-06-09)
+  - live: 19
+  - upstream: 16
+- **pilot firstorder/captaincardinal** `Slots` (last edited 2026-06-09)
+  - live: ["Cannon","Sensor","Tech","Tech","Crew","Crew","Crew","Modification","Talent"]
+  - upstream: ["Sensor","Talent","Cannon","Crew","Crew","Crew","Modification","Tech","Tech"]
+- **pilot firstorder/captaincardinal** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Linked Battery","text":"While you perform a [Cannon] attack, roll 1 additional die."}
+- **pilot firstorder/captaincardinal** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot firstorder/pettyofficerthanisson-evacuationofdqar** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **ship firstorder/xiclasslightshuttle** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Xi"]
+- **pilot firstorder/agentterex** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot firstorder/agentterex** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 6
+- **pilot firstorder/agentterex** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Tech","Crew","Crew","Modification","Illicit","Illicit","Illicit"]
+  - upstream: ["Talent","Crew","Illicit","Illicit","Illicit","Modification","Tech","Tech"]
+- **pilot firstorder/commandermalarus-xiclasslightshuttle** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/commandermalarus-xiclasslightshuttle** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 8
+- **pilot firstorder/commandermalarus-xiclasslightshuttle** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Tech","Crew","Crew","Modification","Talent"]
+  - upstream: ["Talent","Crew","Crew","Modification","Modification","Tech","Tech"]
+- **pilot firstorder/firstordercourier** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 4
+- **pilot firstorder/firstordercourier** `Loadout` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 14
+- **pilot firstorder/firstordercourier** `Slots` (last edited 2026-08-17)
+  - live: ["Tech","Tech","Crew","Crew","Modification"]
+  - upstream: ["Crew","Modification","Tech","Tech"]
+- **pilot firstorder/gideonhask-xiclasslightshuttle** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot firstorder/gideonhask-xiclasslightshuttle** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 12
+- **pilot firstorder/gideonhask-xiclasslightshuttle** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Tech","Crew","Crew","Modification"]
+  - upstream: ["Talent","Talent","Crew","Crew","Modification","Tech","Tech"]
+- **pilot firstorder/agenttierny** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot firstorder/agenttierny** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 20
+- **pilot firstorder/agenttierny** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Tech","Crew","Crew","Modification","Talent"]
+  - upstream: ["Talent","Talent","Tech","Crew","Crew","Modification","Modification"]
+- **ship firstorder/tiesebomber** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Tse"]
+- **pilot firstorder/breach** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot firstorder/breach** `Loadout` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 16
+- **pilot firstorder/breach** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Tech","Device","Device","Missile","Talent","Torpedo"]
+  - upstream: ["Talent","Talent","Tech","Torpedo","Torpedo","Missile","Gunner","Device","Modification"]
+- **pilot firstorder/breach** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pursuit Thrusters","text":"During the System Phase, you may perform a [Boost] action."}
+- **pilot firstorder/scorch-tiesebomber** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 3
+- **pilot firstorder/scorch-tiesebomber** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 6
+- **pilot firstorder/scorch-tiesebomber** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Tech","Device","Device","Missile","Missile","Talent"]
+  - upstream: ["Talent","Tech","Missile","Gunner","Device","Device","Modification","Modification"]
+- **pilot firstorder/scorch-tiesebomber** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pursuit Thrusters","text":"During the System Phase, you may perform a [Boost] action."}
+- **pilot firstorder/dread** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot firstorder/dread** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 20
+- **pilot firstorder/dread** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Tech","Device","Device","Missile","Missile","Talent"]
+  - upstream: ["Tech","Torpedo","Missile","Gunner","Device","Device","Modification"]
+- **pilot firstorder/dread** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pursuit Thrusters","text":"During the System Phase, you may perform a [Boost] action."}
+- **pilot firstorder/grudge** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/grudge** `Loadout` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 16
+- **pilot firstorder/grudge** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Tech","Device","Device","Missile","Torpedo"]
+  - upstream: ["Tech","Talent","Missile","Gunner","Device","Device","Modification"]
+- **pilot firstorder/grudge** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pursuit Thrusters","text":"During the System Phase, you may perform a [Boost] action."}
+- **pilot firstorder/firstordercadet** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 3
+- **pilot firstorder/firstordercadet** `Loadout` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 4
+- **pilot firstorder/firstordercadet** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Tech","Device","Device","Missile","Torpedo"]
+  - upstream: ["Tech","Torpedo","Missile","Gunner","Device","Device","Modification"]
+- **pilot firstorder/firstordercadet** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pursuit Thrusters","text":"During the System Phase, you may perform a [Boost] action."}
+- **pilot firstorder/sienarjaemustestpilot** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot firstorder/sienarjaemustestpilot** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 6
+- **pilot firstorder/sienarjaemustestpilot** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Tech","Device","Device","Missile","Missile"]
+  - upstream: ["Tech","Tech","Missile","Device","Device","Modification"]
+- **pilot firstorder/sienarjaemustestpilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pursuit Thrusters","text":"During the System Phase, you may perform a [Boost] action."}
+- **pilot firstorder/juljerjerrod** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 3
+- **pilot firstorder/juljerjerrod** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 7
+- **pilot firstorder/juljerjerrod** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Tech","Device","Device","Missile","Talent","Torpedo"]
+  - upstream: ["Tech","Talent","Torpedo","Missile","Gunner","Device","Device","Modification","Modification"]
+- **ship firstorder/tiewiwhispermodifiedinterceptor** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Twi"]
+- **pilot firstorder/kyloren-tiewiwhispermodifiedinterceptor** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot firstorder/kyloren-tiewiwhispermodifiedinterceptor** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 20
+- **pilot firstorder/kyloren-tiewiwhispermodifiedinterceptor** `Slots` (last edited 2026-05-31)
+  - live: ["Tech","Tech","Modification","Missile","Configuration","Force Power","Force Power"]
+  - upstream: ["Force Power","Force Power","Talent","Missile","Tech","Tech","Modification","Configuration"]
+- **pilot firstorder/kyloren-tiewiwhispermodifiedinterceptor** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/wrath** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot firstorder/wrath** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 17
+- **pilot firstorder/wrath** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Tech","Tech","Modification","Configuration","Talent","Cannon"]
+  - upstream: ["Talent","Talent","Cannon","Tech","Tech","Configuration"]
+- **pilot firstorder/wrath** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/nightfall** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot firstorder/nightfall** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 8
+- **pilot firstorder/nightfall** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Tech","Tech","Modification","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Missile","Tech","Tech","Configuration"]
+- **pilot firstorder/nightfall** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/whirlwind** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot firstorder/whirlwind** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 20
+- **pilot firstorder/whirlwind** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Tech","Tech","Modification","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Talent","Missile","Tech","Tech","Configuration"]
+- **pilot firstorder/whirlwind** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/709thlegionace** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot firstorder/709thlegionace** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 5
+- **pilot firstorder/709thlegionace** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Tech","Tech","Modification","Missile","Configuration","Talent"]
+  - upstream: ["Talent","Missile","Tech","Tech","Configuration"]
+- **pilot firstorder/709thlegionace** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **pilot firstorder/redfuryzealot** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot firstorder/redfuryzealot** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 8
+- **pilot firstorder/redfuryzealot** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Tech","Tech","Modification","Missile"]
+  - upstream: ["Talent","Tech","Tech","Configuration"]
+- **pilot firstorder/redfuryzealot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Heavy Weapon Turret","text":"You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]. You must treat the [Front Arc] requirement of your equipped [Missile] upgrades as [Single Turret Arc]."}
+- **ship separatistalliance/vultureclassdroidfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["VDF"]
+- **pilot separatistalliance/tradefederationdrone** `Cost` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 2
+- **pilot separatistalliance/tradefederationdrone** `Loadout` (last edited 2026-05-31)
+  - live: 3
+  - upstream: 5
+- **pilot separatistalliance/tradefederationdrone** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/precisehunter** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 2
+- **pilot separatistalliance/precisehunter** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 4
+- **pilot separatistalliance/precisehunter** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Cannon","Configuration"]
+  - upstream: ["Cannon","Modification","Configuration"]
+- **pilot separatistalliance/precisehunter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/haorchallprototype** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 2
+- **pilot separatistalliance/haorchallprototype** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 2
+- **pilot separatistalliance/haorchallprototype** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Configuration","Missile"]
+  - upstream: ["Missile","Modification","Configuration"]
+- **pilot separatistalliance/haorchallprototype** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dfs081** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot separatistalliance/dfs081** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 16
+- **pilot separatistalliance/dfs081** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Configuration","Missile"]
+  - upstream: ["Missile","Modification","Configuration"]
+- **pilot separatistalliance/dfs081** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/separatistdrone** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot separatistalliance/separatistdrone** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 14
+- **pilot separatistalliance/separatistdrone** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Configuration","Missile"]
+  - upstream: ["Missile","Modification","Configuration"]
+- **pilot separatistalliance/separatistdrone** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dfs311** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 2
+- **pilot separatistalliance/dfs311** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 2
+- **pilot separatistalliance/dfs311** `Slots` (last edited 2026-05-31)
+  - live: ["Configuration","Missile","Modification"]
+  - upstream: ["Missile","Modification","Modification","Configuration"]
+- **pilot separatistalliance/dfs311** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dfs081-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 2
+- **pilot separatistalliance/dfs081-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dfs081-siegeofcoruscant** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":2,"recovers":0}
+- **pilot separatistalliance/dfs311-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 2
+- **pilot separatistalliance/dfs311-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/haorchallprototype-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 2
+- **pilot separatistalliance/haorchallprototype-siegeofcoruscant** `Limited` (last edited 2026-05-31)
+  - live: 2
+  - upstream: 1
+- **pilot separatistalliance/haorchallprototype-siegeofcoruscant** `Ability` (last edited 2026-05-31)
+  - live: After an enemy ship in your [Bullseye Arc] declares a scenario feature or another friendly ship as the defender, you may perform a [Calculate] or [Lock] action.
+  - upstream: After an enemy ship in your [Bullseye Arc] at range 0-2 declares a scenario feature or another friendly ship as the defender, you may perform a [Calculate] or [Lock] action.
+- **pilot separatistalliance/haorchallprototype-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/theironassembler** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot separatistalliance/theironassembler** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 12
+- **pilot separatistalliance/theironassembler** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Configuration","Missile","Modification"]
+  - upstream: ["Missile","Modification","Modification","Configuration"]
+- **pilot separatistalliance/kelrodoaiholdout** `Cost` (last edited 2026-08-17)
+  - live: 6
+  - upstream: 3
+- **pilot separatistalliance/kelrodoaiholdout** `Loadout` (last edited 2026-08-17)
+  - live: 6
+  - upstream: 14
+- **pilot separatistalliance/kelrodoaiholdout** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Modification","Talent"]
+  - upstream: ["Talent","Missile","Modification"]
+- **pilot separatistalliance/kelrodoaiholdout** `ShipAbility` (last edited 2026-08-17)
+  - live: {"name":"Modified for Organics","text":"This ship is not affected by the Standardized restriction. Reduce the difficulty of your speed 2 and 3 bank ([Bank Left] or [Bank Right]) maneuvers. Increase the difficulty of your speed 3 turn ([Turn Left] or [Turn Right]) maneuvers."}
+  - upstream: {"name":"Modified for Organics","text":"This ship is not affected by the Standardized restriction. Reduce the difficulty of your speed 2 and 3 bank [[Bank Left] or [Bank Right]] maneuvers. Increase the difficulty of your speed 3 turn [[Turn Left] or [Turn Right]] maneuvers."}
+- **ship separatistalliance/croccruiser** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["CRC-SE"]
+- **ship separatistalliance/croccruiser** `Actions` (last edited 2026-05-31)
+  - live: [{"type":"Focus","difficulty":"White"},{"type":"Lock","difficulty":"White"},{"type":"Reinforce","difficulty":"White"},{"type":"Coordinate","difficulty":"Red"},{"type":"Jam","difficulty":"White"}]
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Lock"},{"difficulty":"Red","type":"Coordinate"},{"difficulty":"White","type":"Reinforce"},{"difficulty":"White","type":"Jam"}]
+- **pilot separatistalliance/separatistprivateers** `Cost` (last edited 2026-05-31)
+  - live: 24
+  - upstream: 10
+- **pilot separatistalliance/separatistprivateers** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Overdrive Burners","text":"While you defend, if your revealed maneuver is speed 3-5, roll 1 additional defense die."}
+- **ship separatistalliance/belbullab22starfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["B22"]
+- **pilot separatistalliance/generalgrievous** `Cost` (last edited 2026-08-17)
+  - live: 14
+  - upstream: 4
+- **pilot separatistalliance/generalgrievous** `Loadout` (last edited 2026-08-17)
+  - live: 22
+  - upstream: 11
+- **pilot separatistalliance/generalgrievous** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Modification","Talent","Title"]
+  - upstream: ["Talent","Modification","Modification","Missile","Title"]
+- **pilot separatistalliance/wattambor** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/wattambor** `Loadout` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 15
+- **pilot separatistalliance/wattambor** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Modification","Tactical Relay","Talent"]
+  - upstream: ["Talent","Modification","Modification","Tactical Relay","Title"]
+- **pilot separatistalliance/feethanottrawautopilot** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/feethanottrawautopilot** `Loadout` (last edited 2026-08-17)
+  - live: 6
+  - upstream: 17
+- **pilot separatistalliance/feethanottrawautopilot** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Modification","Tactical Relay"]
+  - upstream: ["Modification","Tactical Relay"]
+- **pilot separatistalliance/captainsear** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/skakoanace** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/skakoanace** `Loadout` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 14
+- **pilot separatistalliance/skakoanace** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Modification","Talent"]
+  - upstream: ["Talent","Modification","Modification"]
+- **ship separatistalliance/sithinfiltrator** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["SIn"]
+- **pilot separatistalliance/darthmaul** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot separatistalliance/darthmaul** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Force Power","Force Power","Torpedo","Device","Title","Tech"]
+  - upstream: ["Cannon","Torpedo","Crew","Crew","Device","Modification","Title","Force Power","Force Power","Tactical Relay"]
+- **pilot separatistalliance/countdooku** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot separatistalliance/countdooku** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 13
+- **pilot separatistalliance/countdooku** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Force Power","Force Power","Device","Title","Tech"]
+  - upstream: ["Cannon","Torpedo","Crew","Crew","Device","Modification","Title","Force Power","Tactical Relay"]
+- **pilot separatistalliance/darkcourier** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 6
+- **pilot separatistalliance/darkcourier** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 15
+- **pilot separatistalliance/darkcourier** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Device","Modification","Tech"]
+  - upstream: ["Cannon","Torpedo","Device","Modification"]
+- **pilot separatistalliance/066** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot separatistalliance/066** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 12
+- **pilot separatistalliance/066** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Sensor","Modification","Torpedo","Tactical Relay","Device","Title","Tech"]
+  - upstream: ["Talent","Torpedo","Cannon","Device","Modification","Title"]
+- **pilot separatistalliance/countdooku-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot separatistalliance/countdooku-siegeofcoruscant** `ShipActions` (last edited 2026-05-31)
+  - live: null
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Lock"},{"difficulty":"White","type":"Jam"},{"difficulty":"Red","type":"Barrel Roll"},{"difficulty":"Red","type":"Cloak"}]
+- **ship separatistalliance/hyenaclassdroidbomber** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["HDB"]
+- **pilot separatistalliance/technounionbomber** `Cost` (last edited 2026-08-17)
+  - live: 7
+  - upstream: 3
+- **pilot separatistalliance/technounionbomber** `Loadout` (last edited 2026-08-17)
+  - live: 4
+  - upstream: 13
+- **pilot separatistalliance/technounionbomber** `Slots` (last edited 2026-08-17)
+  - live: ["Modification","Device","Configuration","Torpedo"]
+  - upstream: ["Torpedo","Device","Modification","Configuration"]
+- **pilot separatistalliance/technounionbomber** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/bombardmentdrone** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/bombardmentdrone** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Device","Device"]
+  - upstream: ["Device","Device","Modification"]
+- **pilot separatistalliance/bombardmentdrone** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dbs404** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/dbs404** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 9
+- **pilot separatistalliance/dbs404** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Device","Configuration","Torpedo"]
+  - upstream: ["Torpedo","Missile","Device","Modification","Configuration"]
+- **pilot separatistalliance/dbs404** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/baktoidprototype** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot separatistalliance/baktoidprototype** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Device","Configuration","Missile","Missile"]
+  - upstream: ["Sensor","Missile","Missile","Modification","Configuration"]
+- **pilot separatistalliance/baktoidprototype** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/separatistbomber** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/separatistbomber** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 10
+- **pilot separatistalliance/separatistbomber** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Device","Configuration","Missile"]
+  - upstream: ["Missile","Device","Modification","Configuration"]
+- **pilot separatistalliance/separatistbomber** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dbs32c** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/dbs32c** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 3
+- **pilot separatistalliance/dbs32c** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Device","Configuration","Missile","Tactical Relay","Sensor"]
+  - upstream: ["Sensor","Tactical Relay","Modification","Configuration"]
+- **pilot separatistalliance/dbs32c** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dbs32c-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/dbs32c-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dbs404-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/baktoidprototype-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **ship separatistalliance/nantexclassstarfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["NTX"]
+- **pilot separatistalliance/stalgasinhiveguard** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/stalgasinhiveguard** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 7
+- **pilot separatistalliance/stalgasinhiveguard** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Configuration"]
+  - upstream: ["Talent"]
+- **pilot separatistalliance/stalgasinhiveguard** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pinpoint Tractor Array","text":"You cannot rotate your [Single Turret Arc] to your [Rear Arc]. After you fully execute a maneuver, you may gain 1 tractor token to perform a [Rotate Arc] action."}
+- **pilot separatistalliance/sunfac** `Cost` (last edited 2026-08-17)
+  - live: 14
+  - upstream: 5
+- **pilot separatistalliance/sunfac** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Modification","Modification","Talent","Talent","Configuration"]
+  - upstream: ["Talent","Talent","Talent","Modification"]
+- **pilot separatistalliance/sunfac** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Pinpoint Tractor Array","text":"You cannot rotate your [Single Turret Arc] to your [Rear Arc]. After you fully execute a maneuver, you may gain 1 tractor token to perform a [Rotate Arc] action."}
+- **pilot separatistalliance/berwerkret** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/berwerkret** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 2
+- **pilot separatistalliance/berwerkret** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Talent","Configuration"]
+  - upstream: ["Talent","Talent"]
+- **pilot separatistalliance/berwerkret** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pinpoint Tractor Array","text":"You cannot rotate your [Single Turret Arc] to your [Rear Arc]. After you fully execute a maneuver, you may gain 1 tractor token to perform a [Rotate Arc] action."}
+- **pilot separatistalliance/chertek** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/chertek** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 16
+- **pilot separatistalliance/chertek** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Talent","Configuration"]
+  - upstream: ["Talent","Talent"]
+- **pilot separatistalliance/chertek** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pinpoint Tractor Array","text":"You cannot rotate your [Single Turret Arc] to your [Rear Arc]. After you fully execute a maneuver, you may gain 1 tractor token to perform a [Rotate Arc] action."}
+- **pilot separatistalliance/gorgol** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/gorgol** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 7
+- **pilot separatistalliance/gorgol** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Configuration"]
+  - upstream: ["Talent","Modification"]
+- **pilot separatistalliance/gorgol** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pinpoint Tractor Array","text":"You cannot rotate your [Single Turret Arc] to your [Rear Arc]. After you fully execute a maneuver, you may gain 1 tractor token to perform a [Rotate Arc] action."}
+- **pilot separatistalliance/petranakiarenaace** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot separatistalliance/petranakiarenaace** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 9
+- **pilot separatistalliance/petranakiarenaace** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Modification","Configuration"]
+  - upstream: ["Talent","Talent"]
+- **pilot separatistalliance/petranakiarenaace** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Pinpoint Tractor Array","text":"You cannot rotate your [Single Turret Arc] to your [Rear Arc]. After you fully execute a maneuver, you may gain 1 tractor token to perform a [Rotate Arc] action."}
+- **ship separatistalliance/droidtrifighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["DTF"]
+- **pilot separatistalliance/dist81** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/dist81** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 15
+- **pilot separatistalliance/dist81** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Sensor","Modification","Modification","Missile","Cannon","Configuration"]
+  - upstream: ["Talent","Sensor","Cannon","Modification","Modification","Configuration"]
+- **pilot separatistalliance/dist81** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/phlacarphoccprototype** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/phlacarphoccprototype** `Loadout` (last edited 2026-06-09)
+  - live: 9
+  - upstream: 14
+- **pilot separatistalliance/phlacarphoccprototype** `Slots` (last edited 2026-06-09)
+  - live: ["Talent","Sensor","Modification","Modification","Missile","Cannon","Configuration"]
+  - upstream: ["Talent","Sensor","Missile","Modification","Modification","Configuration"]
+- **pilot separatistalliance/phlacarphoccprototype** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/phlacarphoccprototype** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot separatistalliance/fearsomepredator** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/fearsomepredator** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot separatistalliance/fearsomepredator** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Sensor","Modification","Modification","Missile","Cannon","Configuration"]
+  - upstream: ["Talent","Sensor","Missile","Modification","Modification","Configuration"]
+- **pilot separatistalliance/fearsomepredator** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dis347** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/dis347** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot separatistalliance/dis347** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Sensor","Modification","Modification","Missile","Cannon","Configuration"]
+  - upstream: ["Talent","Sensor","Missile","Modification","Modification","Configuration"]
+- **pilot separatistalliance/dis347** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/separatistinterceptor** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot separatistalliance/separatistinterceptor** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot separatistalliance/separatistinterceptor** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Sensor","Modification","Modification","Missile","Cannon","Configuration"]
+  - upstream: ["Talent","Missile","Modification","Configuration"]
+- **pilot separatistalliance/separatistinterceptor** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/colicoidinterceptor** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot separatistalliance/colicoidinterceptor** `Slots` (last edited 2026-05-31)
+  - live: ["Sensor","Modification","Modification","Missile","Cannon","Configuration"]
+  - upstream: ["Talent","Modification","Configuration"]
+- **pilot separatistalliance/colicoidinterceptor** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/dis347-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/dist81-siegeofcoruscant** `Cost` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 4
+- **pilot separatistalliance/phlacarphoccprototype-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/volandas** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/volandas** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 10
+- **pilot separatistalliance/volandas** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Sensor","Modification","Modification","Missile","Cannon","Illicit"]
+  - upstream: ["Talent","Missile","Illicit","Modification"]
+- **pilot separatistalliance/volandas** `ShipAbility` (last edited 2026-05-31)
+  - live: {"name":"Modified for Organics","text":"This ship is not affected by the Standardized restriction. Reduce the difficulty of your speed 2 and 3 bank ([Bank Left] or [Bank Right]) maneuvers. Increase the difficulty of your speed 3 turn ([Turn Left] or [Turn Right]) maneuvers."}
+  - upstream: {"name":"Modified for Organics","text":"This ship is not affected by the Standardized restriction. Reduce the difficulty of your speed 2 and 3 bank [[Bank Left] or [Bank Right]] maneuvers. Increase the difficulty of your speed 3 turn [[Turn Left] or [Turn Right]] maneuvers."}
+- **ship separatistalliance/hmpdroidgunship** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["HMP"]
+- **pilot separatistalliance/dgs047** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/dgs047** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 12
+- **pilot separatistalliance/dgs047** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Missile","Modification","Device","Configuration","Tactical Relay"]
+  - upstream: ["Missile","Missile","Crew","Device","Modification","Configuration","Tactical Relay"]
+- **pilot separatistalliance/dgs047** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Aim","text":"You cannot spend your locks to reroll attack dice. While you perform an attack, you may reroll a number of attack dice up to the number of friendly locks on the defender."}
+- **pilot separatistalliance/baktoiddrone** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/baktoiddrone** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 8
+- **pilot separatistalliance/baktoiddrone** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Missile","Modification","Device","Configuration"]
+  - upstream: ["Missile","Device","Modification","Configuration"]
+- **pilot separatistalliance/baktoiddrone** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Aim","text":"You cannot spend your locks to reroll attack dice. While you perform an attack, you may reroll a number of attack dice up to the number of friendly locks on the defender."}
+- **pilot separatistalliance/geonosianprototype** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/geonosianprototype** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 12
+- **pilot separatistalliance/geonosianprototype** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Device","Configuration","Cannon","Cannon"]
+  - upstream: ["Cannon","Cannon","Missile","Missile","Modification","Configuration","Tactical Relay"]
+- **pilot separatistalliance/geonosianprototype** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Aim","text":"You cannot spend your locks to reroll attack dice. While you perform an attack, you may reroll a number of attack dice up to the number of friendly locks on the defender."}
+- **pilot separatistalliance/dgs286** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 3
+- **pilot separatistalliance/dgs286** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 6
+- **pilot separatistalliance/dgs286** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Missile","Modification","Device","Configuration","Tactical Relay","Torpedo"]
+  - upstream: ["Missile","Missile","Modification","Configuration","Tactical Relay"]
+- **pilot separatistalliance/dgs286** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Aim","text":"You cannot spend your locks to reroll attack dice. While you perform an attack, you may reroll a number of attack dice up to the number of friendly locks on the defender."}
+- **pilot separatistalliance/onderonoppressor** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/onderonoppressor** `Loadout` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 14
+- **pilot separatistalliance/onderonoppressor** `Slots` (last edited 2026-08-17)
+  - live: ["Missile","Missile","Modification","Device","Configuration"]
+  - upstream: ["Missile","Missile","Crew","Device","Modification","Configuration"]
+- **pilot separatistalliance/onderonoppressor** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Networked Aim","text":"You cannot spend your locks to reroll attack dice. While you perform an attack, you may reroll a number of attack dice up to the number of friendly locks on the defender."}
+- **pilot separatistalliance/separatistpredator** `Cost` (last edited 2026-08-17)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/separatistpredator** `Loadout` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 9
+- **pilot separatistalliance/separatistpredator** `Slots` (last edited 2026-08-17)
+  - live: ["Missile","Missile","Modification","Device","Configuration"]
+  - upstream: ["Missile","Missile","Device","Modification","Configuration"]
+- **pilot separatistalliance/separatistpredator** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Networked Aim","text":"You cannot spend your locks to reroll attack dice. While you perform an attack, you may reroll a number of attack dice up to the number of friendly locks on the defender."}
+- **ship separatistalliance/tridentclassassaultship** `Name` (last edited 2026-05-31)
+  - live: Trident-class Assault Ship
+  - upstream: Trident-Class Assault Ship
+- **ship separatistalliance/tridentclassassaultship** `Dial` (last edited 2026-05-31)
+  - live: []
+  - upstream: ["0BR","0OR","0NR","1SW","2BB","2NB","2FB","2SR","3NW","3FB","3BW","4FB","4KR","5FW"]
+- **ship separatistalliance/tridentclassassaultship** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["TAS"]
+- **ship separatistalliance/tridentclassassaultship** `Stats` (last edited 2026-05-31)
+  - live: [{"arc":"Front Arc","type":"attack","value":3},{"type":"hull","value":10},{"type":"shields","value":4,"recovers":1},{"type":"energy","value":3,"recovers":2}]
+  - upstream: [{"arc":"Front Arc","type":"attack","value":3},{"type":"agility","value":0},{"type":"hull","value":10},{"type":"shields","value":4,"recovers":1},{"type":"energy","value":3,"recovers":2}]
+- **pilot separatistalliance/colicoiddestroyer** `Cost` (last edited 2026-05-31)
+  - live: 25
+  - upstream: 11
+- **pilot separatistalliance/colicoiddestroyer** `Loadout` (last edited 2026-05-31)
+  - live: 40
+  - upstream: 45
+- **pilot separatistalliance/colicoiddestroyer** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Tractor Grasp","text":"After you perform a Tractor Tentacles attack that hits, the defender gains 1 tractor token."}
+- **pilot separatistalliance/colicoiddestroyer** `Engagement` (last edited 2026-05-31)
+  - live: null
+  - upstream: 0
+- **pilot separatistalliance/asajjventress-epicsl** `Cost` (last edited 2026-08-31)
+  - live: 19
+  - upstream: 8
+- **pilot separatistalliance/asajjventress-epicsl** `Initiative` (last edited 2026-08-31)
+  - live: 8
+  - upstream: 0
+- **pilot separatistalliance/asajjventress-epicsl** `Text` (last edited 2026-08-31)
+  - live: null
+  - upstream: 
+- **ship separatistalliance/firesprayclasspatrolcraft** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["FPC"]
+- **pilot separatistalliance/jangofett** `Cost` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 8
+- **pilot separatistalliance/jangofett** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 21
+- **pilot separatistalliance/jangofett** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Title","Talent"]
+  - upstream: ["Talent","Cannon","Missile","Crew","Device","Illicit","Illicit","Modification","Title"]
+- **pilot separatistalliance/zamwesell** `Cost` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 8
+- **pilot separatistalliance/zamwesell** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 17
+- **pilot separatistalliance/zamwesell** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Title","Talent"]
+  - upstream: ["Talent","Cannon","Missile","Crew","Device","Illicit","Modification","Title"]
+- **pilot separatistalliance/zamwesell** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":4,"recovers":0}
+- **pilot separatistalliance/bobafett-firesprayclasspatrolcraft** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot separatistalliance/bobafett-firesprayclasspatrolcraft** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 5
+- **pilot separatistalliance/bobafett-firesprayclasspatrolcraft** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Title"]
+  - upstream: ["Cannon","Missile","Crew","Device","Illicit","Modification","Title"]
+- **pilot separatistalliance/separatistracketeer** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot separatistalliance/separatistracketeer** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 9
+- **pilot separatistalliance/separatistracketeer** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device"]
+  - upstream: ["Cannon","Missile","Device"]
+- **pilot separatistalliance/aurrasing** `Cost` (last edited 2026-05-31)
+  - live: 17
+  - upstream: 7
+- **pilot separatistalliance/aurrasing** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 15
+- **pilot separatistalliance/aurrasing** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Crew","Illicit","Missile","Modification","Device","Title","Force Power"]
+  - upstream: ["Talent","Cannon","Cannon","Device","Illicit","Modification","Title"]
+- **ship separatistalliance/rogueclassstarfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["RCS"]
+- **pilot separatistalliance/cadbane-separatistalliance** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot separatistalliance/cadbane-separatistalliance** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 13
+- **pilot separatistalliance/cadbane-separatistalliance** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Illicit","Modification","Modification","Talent","Title","Missile"]
+  - upstream: ["Cannon","Cannon","Modification","Title","Illicit","Illicit","Talent","Missile"]
+- **pilot separatistalliance/ig101** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/ig101** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 16
+- **pilot separatistalliance/ig101** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Modification","Modification","Talent"]
+  - upstream: ["Cannon","Cannon","Modification","Modification"]
+- **pilot separatistalliance/ig101** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/magnaguardexecutioner** `Cost` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/magnaguardexecutioner** `Loadout` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 16
+- **pilot separatistalliance/magnaguardexecutioner** `Text` (last edited 2026-08-17)
+  - live: In addition to guarding Separatist leaders, MagnaGuard droids are sometimes dispatched in swift Rogue-class Starfighters to eliminate their enemies.
+  - upstream: In addition to guarding Separatist leaders, MagneGuard droids are sometimes dispatched in swift Rogue-class Starfighters to eliminate their enemies.
+- **pilot separatistalliance/magnaguardexecutioner** `Slots` (last edited 2026-08-17)
+  - live: ["Cannon","Cannon","Modification","Modification"]
+  - upstream: ["Cannon","Cannon","Modification"]
+- **pilot separatistalliance/magnaguardexecutioner** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/magnaguardprotector** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/magnaguardprotector** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 6
+- **pilot separatistalliance/magnaguardprotector** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Modification","Modification","Talent"]
+  - upstream: ["Cannon","Cannon","Modification","Missile"]
+- **pilot separatistalliance/magnaguardprotector** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/ig102** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot separatistalliance/ig102** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 13
+- **pilot separatistalliance/ig102** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Modification","Modification","Talent"]
+  - upstream: ["Cannon","Cannon","Modification","Modification"]
+- **pilot separatistalliance/ig102** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/ig111** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot separatistalliance/ig111** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 8
+- **pilot separatistalliance/ig111** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Networked Calculations","text":"While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 to change 1 [Focus] result to an [Evade] or [Hit] result."}
+- **pilot separatistalliance/durge-separatistalliance** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot separatistalliance/durge-separatistalliance** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 6
+- **pilot separatistalliance/durge-separatistalliance** `Slots` (last edited 2026-05-31)
+  - live: ["Cannon","Cannon","Illicit","Illicit","Modification","Modification","Talent"]
+  - upstream: ["Talent","Cannon","Cannon","Illicit","Modification","Modification"]
+- **ship separatistalliance/gauntletfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GtF"]
+- **pilot separatistalliance/bokatankryze-separatistalliance** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot separatistalliance/bokatankryze-separatistalliance** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 8
+- **pilot separatistalliance/bokatankryze-separatistalliance** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Talent","Title"]
+  - upstream: ["Talent","Crew","Gunner","Device","Illicit","Modification","Modification","Configuration","Title"]
+- **pilot separatistalliance/bokatankryze-separatistalliance** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":1,"recovers":1}
+- **pilot separatistalliance/previzsla** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 7
+- **pilot separatistalliance/previzsla** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 20
+- **pilot separatistalliance/previzsla** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Talent"]
+  - upstream: ["Talent","Crew","Gunner","Device","Illicit","Modification","Configuration"]
+- **pilot separatistalliance/previzsla** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":2,"recovers":1}
+- **pilot separatistalliance/deathwatchwarrior** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot separatistalliance/deathwatchwarrior** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 15
+- **pilot separatistalliance/deathwatchwarrior** `Initiative` (last edited 2026-05-31)
+  - live: 2
+  - upstream: 1
+- **pilot separatistalliance/deathwatchwarrior** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration"]
+  - upstream: ["Talent","Crew","Gunner","Device","Illicit","Modification","Configuration"]
+- **ship galacticrepublic/arc170starfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["AR"]
+- **pilot galacticrepublic/sinker** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticrepublic/sinker** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 12
+- **pilot galacticrepublic/sinker** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Crew","Modification","Torpedo","Talent"]
+  - upstream: ["Talent","Torpedo","Crew","Astromech","Modification","Gunner","Gunner"]
+- **pilot galacticrepublic/jag** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot galacticrepublic/jag** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 18
+- **pilot galacticrepublic/jag** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Crew","Modification","Torpedo"]
+  - upstream: ["Torpedo","Astromech","Modification","Modification","Gunner","Gunner","Talent"]
+- **pilot galacticrepublic/oddball-arc170starfighter** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticrepublic/oddball-arc170starfighter** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 17
+- **pilot galacticrepublic/oddball-arc170starfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Crew","Modification","Torpedo","Talent"]
+  - upstream: ["Talent","Sensor","Torpedo","Torpedo","Astromech","Modification","Gunner","Gunner"]
+- **pilot galacticrepublic/wolffe** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot galacticrepublic/wolffe** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot galacticrepublic/wolffe** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Crew","Modification","Torpedo","Talent"]
+  - upstream: ["Talent","Torpedo","Astromech","Modification","Gunner","Crew"]
+- **pilot galacticrepublic/104thbattalionpilot** `Cost` (last edited 2026-06-08)
+  - live: 10
+  - upstream: 5
+- **pilot galacticrepublic/104thbattalionpilot** `Loadout` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 13
+- **pilot galacticrepublic/104thbattalionpilot** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **pilot galacticrepublic/104thbattalionpilot** `Slots` (last edited 2026-06-08)
+  - live: ["Astromech","Gunner","Crew","Modification","Torpedo"]
+  - upstream: ["Torpedo","Astromech","Modification","Gunner","Gunner"]
+- **pilot galacticrepublic/squadsevenveteran** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot galacticrepublic/squadsevenveteran** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 5
+- **pilot galacticrepublic/squadsevenveteran** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Crew","Modification","Torpedo","Talent"]
+  - upstream: ["Talent","Astromech","Gunner","Gunner"]
+- **pilot galacticrepublic/oddball-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/oddball-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Born for This","text":"While another friendly ship at range 0-2 defends, if you are not strained, it may spend your focus and evade tokens as if that ship has them. If it does, you gain 1 strain token."}
+- **pilot galacticrepublic/wolffe-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/wolffe-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Born for This","text":"While another friendly ship at range 0-2 defends, if you are not strained, it may spend your focus and evade tokens as if that ship has them. If it does, you gain 1 strain token."}
+- **pilot galacticrepublic/jag-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot galacticrepublic/jag-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Born for This","text":"While another friendly ship at range 0-2 defends, if you are not strained, it may spend your focus and evade tokens as if that ship has them. If it does, you gain 1 strain token."}
+- **ship galacticrepublic/delta7aethersprite** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["D7A"]
+- **pilot galacticrepublic/jediknight** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/jediknight** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 9
+- **pilot galacticrepublic/jediknight** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech"]
+  - upstream: ["Force Power","Configuration","Modification","Astromech"]
+- **pilot galacticrepublic/jediknight** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/obiwankenobi** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/obiwankenobi** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 9
+- **pilot galacticrepublic/obiwankenobi** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Configuration","Modification","Modification","Astromech"]
+- **pilot galacticrepublic/obiwankenobi** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/plokoon** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot galacticrepublic/plokoon** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/plokoon** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Configuration","Modification","Astromech"]
+- **pilot galacticrepublic/plokoon** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/saeseetiin** `Cost` (last edited 2026-06-09)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/saeseetiin** `Slots` (last edited 2026-06-09)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Configuration","Modification","Astromech"]
+- **pilot galacticrepublic/saeseetiin** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/saeseetiin** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticrepublic/macewindu** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/macewindu** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/macewindu** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Configuration","Modification","Astromech"]
+- **pilot galacticrepublic/macewindu** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/anakinskywalker** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 6
+- **pilot galacticrepublic/anakinskywalker** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 12
+- **pilot galacticrepublic/anakinskywalker** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Configuration","Modification","Modification","Astromech"]
+- **pilot galacticrepublic/anakinskywalker** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/ahsokatano** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/ahsokatano** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 7
+- **pilot galacticrepublic/ahsokatano** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech"]
+  - upstream: ["Force Power","Configuration","Modification","Astromech"]
+- **pilot galacticrepublic/ahsokatano** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/barrissoffee** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/barrissoffee** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 9
+- **pilot galacticrepublic/barrissoffee** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech"]
+  - upstream: ["Force Power","Configuration","Modification","Astromech"]
+- **pilot galacticrepublic/barrissoffee** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/luminaraunduli** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/luminaraunduli** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Configuration","Modification","Astromech"]
+- **pilot galacticrepublic/luminaraunduli** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/adigallia** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/adigallia** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Configuration","Modification","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Configuration","Modification","Astromech"]
+- **ship galacticrepublic/delta7baethersprite** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["D7A"]
+- **pilot galacticrepublic/jediknight-delta7baethersprite** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticrepublic/jediknight-delta7baethersprite** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 9
+- **pilot galacticrepublic/jediknight-delta7baethersprite** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Modification","Astromech"]
+  - upstream: ["Force Power","Astromech","Modification"]
+- **pilot galacticrepublic/jediknight-delta7baethersprite** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/obiwankenobi-delta7baethersprite** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot galacticrepublic/obiwankenobi-delta7baethersprite** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 9
+- **pilot galacticrepublic/obiwankenobi-delta7baethersprite** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Modification","Modification","Astromech"]
+- **pilot galacticrepublic/obiwankenobi-delta7baethersprite** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/plokoon-delta7baethersprite** `Cost` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot galacticrepublic/plokoon-delta7baethersprite** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 15
+- **pilot galacticrepublic/plokoon-delta7baethersprite** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Astromech","Modification"]
+- **pilot galacticrepublic/plokoon-delta7baethersprite** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/saeseetiin-delta7baethersprite** `Cost` (last edited 2026-06-09)
+  - live: 13
+  - upstream: 6
+- **pilot galacticrepublic/saeseetiin-delta7baethersprite** `Loadout` (last edited 2026-06-09)
+  - live: 8
+  - upstream: 6
+- **pilot galacticrepublic/saeseetiin-delta7baethersprite** `Slots` (last edited 2026-06-09)
+  - live: ["Force Power","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Astromech","Modification"]
+- **pilot galacticrepublic/saeseetiin-delta7baethersprite** `ShipAbility` (last edited 2026-06-09)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/saeseetiin-delta7baethersprite** `Standard` (last edited 2026-06-09)
+  - live: true
+  - upstream: false
+- **pilot galacticrepublic/macewindu-delta7baethersprite** `Cost` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot galacticrepublic/macewindu-delta7baethersprite** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/macewindu-delta7baethersprite** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Astromech","Modification"]
+- **pilot galacticrepublic/macewindu-delta7baethersprite** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/anakinskywalker-delta7baethersprite** `Cost` (last edited 2026-08-17)
+  - live: 17
+  - upstream: 7
+- **pilot galacticrepublic/anakinskywalker-delta7baethersprite** `Loadout` (last edited 2026-08-17)
+  - live: 14
+  - upstream: 15
+- **pilot galacticrepublic/anakinskywalker-delta7baethersprite** `Slots` (last edited 2026-08-17)
+  - live: ["Force Power","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Modification","Modification","Astromech"]
+- **pilot galacticrepublic/anakinskywalker-delta7baethersprite** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/ahsokatano-delta7baethersprite** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/ahsokatano-delta7baethersprite** `Loadout` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 10
+- **pilot galacticrepublic/ahsokatano-delta7baethersprite** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Modification","Astromech"]
+  - upstream: ["Force Power","Astromech","Modification"]
+- **pilot galacticrepublic/ahsokatano-delta7baethersprite** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/barrissoffee-delta7baethersprite** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticrepublic/barrissoffee-delta7baethersprite** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 12
+- **pilot galacticrepublic/barrissoffee-delta7baethersprite** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Modification","Astromech"]
+  - upstream: ["Force Power","Astromech","Modification"]
+- **pilot galacticrepublic/barrissoffee-delta7baethersprite** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/luminaraunduli-delta7baethersprite** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/luminaraunduli-delta7baethersprite** `Loadout` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 8
+- **pilot galacticrepublic/luminaraunduli-delta7baethersprite** `Slots` (last edited 2026-05-31)
+  - live: ["Force Power","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Astromech","Modification"]
+- **pilot galacticrepublic/luminaraunduli-delta7baethersprite** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fine-tuned Controls","text":"After you fully execute a maneuver, you may spend 1 [Force] to perform a [Boost] or [Barrel Roll] action."}
+- **pilot galacticrepublic/adigallia-delta7baethersprite** `Cost` (last edited 2026-10-11)
+  - live: 14
+  - upstream: 6
+- **pilot galacticrepublic/adigallia-delta7baethersprite** `Loadout` (last edited 2026-10-11)
+  - live: 9
+  - upstream: 10
+- **pilot galacticrepublic/adigallia-delta7baethersprite** `Slots` (last edited 2026-10-11)
+  - live: ["Force Power","Modification","Astromech","Force Power"]
+  - upstream: ["Force Power","Force Power","Astromech","Modification"]
+- **ship galacticrepublic/cr90corelliancorvette** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["CR90-REP"]
+- **ship galacticrepublic/cr90corelliancorvette** `Stats` (last edited 2026-05-31)
+  - live: [{"arc":"Left Arc","type":"attack","value":4},{"arc":"Right Arc","type":"attack","value":4},{"type":"hull","value":18},{"type":"shields","value":7,"recovers":2},{"type":"energy","value":7,"recovers":2}]
+  - upstream: [{"arc":"Left Arc","type":"attack","value":4},{"arc":"Right Arc","type":"attack","value":4},{"type":"agility","value":0},{"type":"hull","value":18},{"type":"shields","value":7,"recovers":2},{"type":"energy","value":7,"recovers":2}]
+- **ship galacticrepublic/cr90corelliancorvette** `Actions` (last edited 2026-05-31)
+  - live: [{"type":"Focus","difficulty":"White"},{"type":"Reinforce","difficulty":"White"},{"type":"Lock","difficulty":"White"},{"type":"Coordinate","difficulty":"Red"},{"type":"Jam","difficulty":"Red"}]
+  - upstream: [{"difficulty":"White","type":"Focus"},{"difficulty":"White","type":"Reinforce"},{"difficulty":"White","type":"Lock"},{"difficulty":"Red","type":"Coordinate"},{"difficulty":"White","type":"Jam"}]
+- **pilot galacticrepublic/republicjudiciary** `Cost` (last edited 2026-05-31)
+  - live: 35
+  - upstream: 131
+- **pilot galacticrepublic/republicjudiciary** `Loadout` (last edited 2026-05-31)
+  - live: 40
+  - upstream: 0
+- **pilot galacticrepublic/republicjudiciary** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Broadside Batteries","text":"You can acquire locks and perform primary attacks at range 1-4."}
+- **ship galacticrepublic/v19torrentstarfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["V19*"]
+- **pilot galacticrepublic/kickback** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/kickback** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 10
+- **pilot galacticrepublic/kickback** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Modification","Modification","Talent"]
+  - upstream: ["Talent","Missile","Modification"]
+- **pilot galacticrepublic/oddball** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/oddball** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 23
+- **pilot galacticrepublic/oddball** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Modification","Modification","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Modification"]
+- **pilot galacticrepublic/swoop** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/swoop** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 7
+- **pilot galacticrepublic/swoop** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Modification","Modification","Talent"]
+  - upstream: ["Talent","Missile","Missile","Modification"]
+- **pilot galacticrepublic/axe** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/axe** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 11
+- **pilot galacticrepublic/axe** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Modification","Modification","Talent"]
+  - upstream: ["Talent","Missile","Modification"]
+- **pilot galacticrepublic/tucker** `Cost` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/tucker** `Loadout` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 13
+- **pilot galacticrepublic/tucker** `Slots` (last edited 2026-08-17)
+  - live: ["Missile","Modification","Modification"]
+  - upstream: ["Talent","Missile","Missile","Modification"]
+- **pilot galacticrepublic/bluesquadronprotector** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot galacticrepublic/bluesquadronprotector** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 8
+- **pilot galacticrepublic/bluesquadronprotector** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Missile","Modification","Modification","Talent"]
+  - upstream: ["Talent","Modification"]
+- **pilot galacticrepublic/goldsquadrontrooper** `Cost` (last edited 2026-05-31)
+  - live: 6
+  - upstream: 3
+- **pilot galacticrepublic/goldsquadrontrooper** `Loadout` (last edited 2026-05-31)
+  - live: 2
+  - upstream: 8
+- **pilot galacticrepublic/goldsquadrontrooper** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Missile","Modification","Modification"]
+  - upstream: ["Missile","Talent","Modification"]
+- **pilot galacticrepublic/kickback-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/axe-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot galacticrepublic/slammer** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/slammer** `Loadout` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 6
+- **pilot galacticrepublic/slammer** `Slots` (last edited 2026-05-31)
+  - live: ["Missile","Modification","Modification"]
+  - upstream: ["Talent","Missile","Missile","Modification"]
+- **ship galacticrepublic/nabooroyaln1starfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["N1"]
+- **pilot galacticrepublic/anakinskywalker-nabooroyaln1starfighter** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/anakinskywalker-nabooroyaln1starfighter** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Modification","Torpedo","Sensor","Force Power","Tech"]
+  - upstream: ["Force Power","Sensor","Torpedo","Modification","Astromech"]
+- **pilot galacticrepublic/anakinskywalker-nabooroyaln1starfighter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticrepublic/ricolie** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticrepublic/ricolie** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 12
+- **pilot galacticrepublic/ricolie** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Modification","Torpedo","Sensor","Talent","Tech"]
+  - upstream: ["Talent","Talent","Sensor","Torpedo","Astromech"]
+- **pilot galacticrepublic/ricolie** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticrepublic/padmeamidala** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot galacticrepublic/padmeamidala** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 22
+- **pilot galacticrepublic/padmeamidala** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Modification","Torpedo","Sensor","Tech"]
+  - upstream: ["Talent","Sensor","Torpedo","Astromech"]
+- **pilot galacticrepublic/padmeamidala** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticrepublic/dineeellberger** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/dineeellberger** `Loadout` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 14
+- **pilot galacticrepublic/dineeellberger** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Modification","Torpedo","Sensor","Tech"]
+  - upstream: ["Talent","Sensor","Torpedo","Astromech"]
+- **pilot galacticrepublic/dineeellberger** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticrepublic/bravoflightofficer** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/bravoflightofficer** `Loadout` (last edited 2026-05-31)
+  - live: 3
+  - upstream: 6
+- **pilot galacticrepublic/bravoflightofficer** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Modification","Torpedo","Sensor","Tech"]
+  - upstream: ["Sensor","Torpedo","Astromech"]
+- **pilot galacticrepublic/bravoflightofficer** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticrepublic/naboohandmaiden** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot galacticrepublic/naboohandmaiden** `Loadout` (last edited 2026-05-31)
+  - live: 4
+  - upstream: 11
+- **pilot galacticrepublic/naboohandmaiden** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Modification","Torpedo","Sensor","Tech"]
+  - upstream: ["Sensor","Modification","Astromech"]
+- **pilot galacticrepublic/naboohandmaiden** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Full Throttle","text":"After you fully execute a speed 3-5 maneuver, you may perform an [Evade] action."}
+- **pilot galacticrepublic/gavynsykes** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/gavynsykes** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 16
+- **pilot galacticrepublic/gavynsykes** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Astromech","Modification","Torpedo","Sensor","Tech"]
+  - upstream: ["Talent","Sensor","Torpedo","Astromech","Modification"]
+- **ship galacticrepublic/btlbywing** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["YwB"]
+- **pilot galacticrepublic/shadowsquadronveteran** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot galacticrepublic/shadowsquadronveteran** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 8
+- **pilot galacticrepublic/shadowsquadronveteran** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Turret","Torpedo","Astromech","Device","Modification"]
+- **pilot galacticrepublic/shadowsquadronveteran** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Plated Hull","text":"While you defend, if you are not critically damaged, change 1 [Critical Hit] result to a [Hit] result."}
+- **pilot galacticrepublic/anakinskywalker-btlbywing** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/anakinskywalker-btlbywing** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 20
+- **pilot galacticrepublic/anakinskywalker-btlbywing** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Modification","Device","Torpedo","Turret","Force Power","Force Power"]
+  - upstream: ["Turret","Torpedo","Astromech","Device","Gunner","Force Power"]
+- **pilot galacticrepublic/anakinskywalker-btlbywing** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Plated Hull","text":"While you defend, if you are not critically damaged, change 1 [Critical Hit] result to a [Hit] result."}
+- **pilot galacticrepublic/r2d2** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 3
+- **pilot galacticrepublic/r2d2** `Loadout` (last edited 2026-05-31)
+  - live: 20
+  - upstream: 8
+- **pilot galacticrepublic/r2d2** `Slots` (last edited 2026-05-31)
+  - live: ["Gunner","Modification","Device","Torpedo","Turret","Crew"]
+  - upstream: ["Sensor","Turret","Torpedo","Crew","Device","Device","Modification"]
+- **pilot galacticrepublic/r2d2** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Plated Hull","text":"While you defend, if you are not critically damaged, change 1 [Critical Hit] result to a [Hit] result."}
+- **pilot galacticrepublic/oddball-btlbywing** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticrepublic/oddball-btlbywing** `Loadout` (last edited 2026-05-31)
+  - live: 19
+  - upstream: 13
+- **pilot galacticrepublic/oddball-btlbywing** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Talent","Turret","Torpedo","Torpedo","Astromech","Modification","Gunner"]
+- **pilot galacticrepublic/oddball-btlbywing** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Plated Hull","text":"While you defend, if you are not critically damaged, change 1 [Critical Hit] result to a [Hit] result."}
+- **pilot galacticrepublic/matchstick** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/matchstick** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 11
+- **pilot galacticrepublic/matchstick** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Modification","Device","Torpedo","Turret","Talent"]
+  - upstream: ["Talent","Turret","Astromech","Device","Modification"]
+- **pilot galacticrepublic/matchstick** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Plated Hull","text":"While you defend, if you are not critically damaged, change 1 [Critical Hit] result to a [Hit] result."}
+- **pilot galacticrepublic/broadside** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 3
+- **pilot galacticrepublic/broadside** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 6
+- **pilot galacticrepublic/broadside** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Modification","Device","Torpedo","Turret"]
+  - upstream: ["Talent","Turret","Astromech","Device","Modification"]
+- **pilot galacticrepublic/broadside** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Plated Hull","text":"While you defend, if you are not critically damaged, change 1 [Critical Hit] result to a [Hit] result."}
+- **pilot galacticrepublic/goji** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/goji** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 16
+- **pilot galacticrepublic/goji** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Modification","Device","Torpedo","Turret"]
+  - upstream: ["Talent","Turret","Astromech","Device","Device","Device","Modification","Gunner"]
+- **pilot galacticrepublic/goji** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Plated Hull","text":"While you defend, if you are not critically damaged, change 1 [Critical Hit] result to a [Hit] result."}
+- **pilot galacticrepublic/redsquadronbomber** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/redsquadronbomber** `Slots` (last edited 2026-05-31)
+  - live: ["Astromech","Gunner","Modification","Device","Torpedo","Turret"]
+  - upstream: ["Turret","Torpedo","Astromech","Device"]
+- **pilot galacticrepublic/redsquadronbomber** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Plated Hull","text":"While you defend, if you are not critically damaged, change 1 [Critical Hit] result to a [Hit] result."}
+- **ship galacticrepublic/eta2actis** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["E2A"]
+- **pilot galacticrepublic/anakinskywalker-eta2actis** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 4
+- **pilot galacticrepublic/anakinskywalker-eta2actis** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 5
+- **pilot galacticrepublic/anakinskywalker-eta2actis** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Force Power","Astromech","Cannon","Modification","Force Power"]
+  - upstream: ["Talent","Force Power","Force Power","Cannon","Astromech","Modification"]
+- **pilot galacticrepublic/anakinskywalker-eta2actis** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/anakinskywalker-eta2actis** `Force` (last edited 2026-05-31)
+  - live: {"side":["light","dark"],"value":3,"recovers":1}
+  - upstream: {"value":3,"recovers":1,"side":["light"]}
+- **pilot galacticrepublic/obiwankenobi-eta2actis** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticrepublic/obiwankenobi-eta2actis** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 7
+- **pilot galacticrepublic/obiwankenobi-eta2actis** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Force Power","Astromech","Cannon","Modification","Force Power"]
+  - upstream: ["Talent","Force Power","Force Power","Astromech","Modification","Cannon"]
+- **pilot galacticrepublic/obiwankenobi-eta2actis** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/aaylasecura** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticrepublic/aaylasecura** `Loadout` (last edited 2026-05-31)
+  - live: 14
+  - upstream: 6
+- **pilot galacticrepublic/aaylasecura** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Force Power","Astromech","Cannon","Modification","Force Power"]
+  - upstream: ["Talent","Force Power","Force Power","Astromech","Modification","Cannon"]
+- **pilot galacticrepublic/aaylasecura** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/shaakti** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 5
+- **pilot galacticrepublic/shaakti** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 17
+- **pilot galacticrepublic/shaakti** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Force Power","Astromech","Cannon","Modification","Force Power"]
+  - upstream: ["Talent","Force Power","Force Power","Astromech","Modification","Cannon"]
+- **pilot galacticrepublic/shaakti** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/jedigeneral** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/jedigeneral** `Loadout` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 10
+- **pilot galacticrepublic/jedigeneral** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Force Power","Astromech","Cannon","Modification"]
+  - upstream: ["Force Power","Astromech","Modification","Cannon"]
+- **pilot galacticrepublic/jedigeneral** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/yoda** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/yoda** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 9
+- **pilot galacticrepublic/yoda** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Force Power","Astromech","Cannon","Modification","Force Power"]
+  - upstream: ["Force Power","Force Power","Astromech","Modification","Cannon"]
+- **pilot galacticrepublic/yoda** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/anakinskywalker-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/anakinskywalker-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/obiwankenobi-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 4
+- **pilot galacticrepublic/obiwankenobi-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/shaakti-siegeofcoruscant** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/shaakti-siegeofcoruscant** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Intuitive Controls","text":"During the System Phase, you may perform a purple [Barrel Roll] or purple [Boost] action."}
+- **pilot galacticrepublic/kitfisto** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/kitfisto** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 8
+- **pilot galacticrepublic/kitfisto** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Force Power","Astromech","Cannon","Modification","Force Power"]
+  - upstream: ["Force Power","Force Power","Astromech","Modification","Cannon"]
+- **ship galacticrepublic/gauntletfighter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["GtF"]
+- **pilot galacticrepublic/bokatankryze** `Cost` (last edited 2026-05-31)
+  - live: 16
+  - upstream: 6
+- **pilot galacticrepublic/bokatankryze** `Loadout` (last edited 2026-05-31)
+  - live: 22
+  - upstream: 12
+- **pilot galacticrepublic/bokatankryze** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration","Talent","Title"]
+  - upstream: ["Talent","Crew","Gunner","Torpedo","Device","Illicit","Modification","Modification","Configuration","Title"]
+- **pilot galacticrepublic/niteowlliberator** `Cost` (last edited 2026-05-31)
+  - live: 15
+  - upstream: 6
+- **pilot galacticrepublic/niteowlliberator** `Loadout` (last edited 2026-05-31)
+  - live: 18
+  - upstream: 16
+- **pilot galacticrepublic/niteowlliberator** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Gunner","Illicit","Modification","Modification","Device","Configuration"]
+  - upstream: ["Talent","Crew","Gunner","Device","Illicit","Modification","Configuration"]
+- **ship galacticrepublic/laatigunship** `Name` (last edited 2026-05-31)
+  - live: Laat/i Gunship
+  - upstream: LAAT/i Gunship
+- **ship galacticrepublic/laatigunship** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["LAT"]
+- **ship galacticrepublic/laatigunship** `Stats` (last edited 2026-05-31)
+  - live: [{"arc":"Double Turret Arc","type":"attack","value":2},{"type":"agility","value":1},{"type":"hull","value":8},{"type":"shields","value":2},{"type":"charges","value":2,"recovers":1}]
+  - upstream: [{"arc":"Double Turret Arc","type":"attack","value":2},{"type":"agility","value":1},{"type":"hull","value":8},{"type":"shields","value":2}]
+- **pilot galacticrepublic/hawk** `Cost` (last edited 2026-08-17)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/hawk** `Slots` (last edited 2026-08-17)
+  - live: ["Crew","Crew","Gunner","Gunner","Modification","Missile","Missile","Torpedo","Talent"]
+  - upstream: ["Talent","Missile","Missile","Crew","Crew","Modification","Gunner","Gunner"]
+- **pilot galacticrepublic/hawk** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Fire Convergence","text":"While a friendly ship performs a non-[Single Turret Arc] attack, if the defender is in your [Single Turret Arc], you may spend 1 [Charge]. If you do, the attacker rerolls up to 2 attack dice."}
+- **pilot galacticrepublic/hawk** `Charges` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"value":2,"recovers":1}
+- **pilot galacticrepublic/hound** `Cost` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 5
+- **pilot galacticrepublic/hound** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 14
+- **pilot galacticrepublic/hound** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Gunner","Modification","Torpedo","Missile","Missile"]
+  - upstream: ["Sensor","Missile","Missile","Crew","Crew","Modification","Gunner","Gunner"]
+- **pilot galacticrepublic/hound** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fire Convergence","text":"While a friendly ship performs a non-[Single Turret Arc] attack, if the defender is in your [Single Turret Arc], you may spend 1 [Charge]. If you do, the attacker rerolls up to 2 attack dice."}
+- **pilot galacticrepublic/hound** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":2,"recovers":1}
+- **pilot galacticrepublic/warthog** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 6
+- **pilot galacticrepublic/warthog** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 26
+- **pilot galacticrepublic/warthog** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Gunner","Modification","Missile","Missile","Torpedo","Talent"]
+  - upstream: ["Talent","Torpedo","Missile","Crew","Crew","Modification","Gunner","Gunner"]
+- **pilot galacticrepublic/warthog** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Fire Convergence","text":"While a friendly ship performs a non-[Single Turret Arc] attack, if the defender is in your [Single Turret Arc], you may spend 1 [Charge]. If you do, the attacker rerolls up to 2 attack dice."}
+- **pilot galacticrepublic/warthog** `Charges` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"value":2,"recovers":1}
+- **pilot galacticrepublic/212thbattalionpilot** `Cost` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 4
+- **pilot galacticrepublic/212thbattalionpilot** `Loadout` (last edited 2026-08-17)
+  - live: 9
+  - upstream: 5
+- **pilot galacticrepublic/212thbattalionpilot** `Slots` (last edited 2026-08-17)
+  - live: ["Crew","Crew","Gunner","Gunner","Modification","Torpedo","Missile","Missile"]
+  - upstream: ["Missile","Missile","Crew","Crew","Modification","Gunner","Gunner"]
+- **pilot galacticrepublic/212thbattalionpilot** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Fire Convergence","text":"While a friendly ship performs a non-[Single Turret Arc] attack, if the defender is in your [Single Turret Arc], you may spend 1 [Charge]. If you do, the attacker rerolls up to 2 attack dice."}
+- **pilot galacticrepublic/212thbattalionpilot** `Charges` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"value":2,"recovers":1}
+- **pilot galacticrepublic/sicko** `Cost` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 5
+- **pilot galacticrepublic/sicko** `Slots` (last edited 2026-05-31)
+  - live: ["Crew","Crew","Gunner","Gunner","Modification","Torpedo","Missile","Missile"]
+  - upstream: ["Talent","Missile","Missile","Crew","Crew","Modification","Gunner","Gunner"]
+- **ship galacticrepublic/nimbusclassvwing** `DialCodes` (last edited 2026-08-11)
+  - live: null
+  - upstream: ["A3N"]
+- **pilot galacticrepublic/wilhufftarkin** `Cost` (last edited 2026-06-02)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/wilhufftarkin** `Loadout` (last edited 2026-06-02)
+  - live: 6
+  - upstream: 8
+- **pilot galacticrepublic/wilhufftarkin** `Slots` (last edited 2026-06-02)
+  - live: ["Astromech","Configuration","Modification"]
+  - upstream: ["Talent","Missile","Astromech","Modification","Configuration"]
+- **pilot galacticrepublic/wilhufftarkin** `ShipAbility` (last edited 2026-06-02)
+  - live: null
+  - upstream: {"name":"Twin Ion Engines","text":"Ignore the “TIE” ship restriction on upgrade cards."}
+- **pilot galacticrepublic/oddball-nimbusclassvwing** `Cost` (last edited 2026-06-02)
+  - live: 9
+  - upstream: 3
+- **pilot galacticrepublic/oddball-nimbusclassvwing** `Loadout` (last edited 2026-06-02)
+  - live: 11
+  - upstream: 8
+- **pilot galacticrepublic/oddball-nimbusclassvwing** `Slots` (last edited 2026-06-02)
+  - live: ["Astromech","Configuration","Modification","Talent"]
+  - upstream: ["Talent","Torpedo","Astromech","Modification","Configuration"]
+- **pilot galacticrepublic/oddball-nimbusclassvwing** `ShipAbility` (last edited 2026-06-02)
+  - live: null
+  - upstream: {"name":"Twin Ion Engines","text":"Ignore the “TIE” ship restriction on upgrade cards."}
+- **pilot galacticrepublic/oddball-nimbusclassvwing** `Keywords` (last edited 2026-06-02)
+  - live: ["Clone","TIE"]
+  - upstream: ["Clone"]
+- **pilot galacticrepublic/contrail** `Cost` (last edited 2026-06-02)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/contrail** `Loadout` (last edited 2026-06-02)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/contrail** `Slots` (last edited 2026-06-02)
+  - live: ["Astromech","Configuration","Modification","Talent"]
+  - upstream: ["Talent","Astromech","Modification","Configuration"]
+- **pilot galacticrepublic/contrail** `ShipAbility` (last edited 2026-06-02)
+  - live: null
+  - upstream: {"name":"Twin Ion Engines","text":"Ignore the “TIE” ship restriction on upgrade cards."}
+- **pilot galacticrepublic/contrail** `Keywords` (last edited 2026-06-02)
+  - live: ["Clone","TIE"]
+  - upstream: ["Clone"]
+- **pilot galacticrepublic/klick** `Cost` (last edited 2026-06-02)
+  - live: 10
+  - upstream: 3
+- **pilot galacticrepublic/klick** `Loadout` (last edited 2026-06-02)
+  - live: 17
+  - upstream: 5
+- **pilot galacticrepublic/klick** `Slots` (last edited 2026-06-02)
+  - live: ["Talent","Astromech","Configuration","Modification"]
+  - upstream: ["Talent","Astromech","Modification","Configuration"]
+- **pilot galacticrepublic/klick** `ShipAbility` (last edited 2026-06-02)
+  - live: null
+  - upstream: {"name":"Twin Ion Engines","text":"Ignore the “TIE” ship restriction on upgrade cards."}
+- **pilot galacticrepublic/klick** `Charges` (last edited 2026-06-02)
+  - live: null
+  - upstream: {"value":1,"recovers":1}
+- **pilot galacticrepublic/klick** `Keywords` (last edited 2026-06-02)
+  - live: ["Clone","TIE"]
+  - upstream: ["Clone"]
+- **pilot galacticrepublic/shadowsquadronescort** `Cost` (last edited 2026-06-02)
+  - live: 9
+  - upstream: 3
+- **pilot galacticrepublic/shadowsquadronescort** `Loadout` (last edited 2026-06-02)
+  - live: 10
+  - upstream: 4
+- **pilot galacticrepublic/shadowsquadronescort** `Slots` (last edited 2026-06-02)
+  - live: ["Astromech","Configuration","Modification","Talent"]
+  - upstream: ["Modification","Configuration"]
+- **pilot galacticrepublic/shadowsquadronescort** `ShipAbility` (last edited 2026-06-02)
+  - live: null
+  - upstream: {"name":"Twin Ion Engines","text":"Ignore the “TIE” ship restriction on upgrade cards."}
+- **pilot galacticrepublic/shadowsquadronescort** `Keywords` (last edited 2026-06-02)
+  - live: ["Clone","TIE"]
+  - upstream: ["Clone"]
+- **pilot galacticrepublic/loyalistvolunteer** `Cost` (last edited 2026-08-11)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/loyalistvolunteer** `Loadout` (last edited 2026-08-11)
+  - live: 3
+  - upstream: 5
+- **pilot galacticrepublic/loyalistvolunteer** `Slots` (last edited 2026-08-11)
+  - live: ["Astromech","Configuration","Modification"]
+  - upstream: ["Modification","Configuration"]
+- **pilot galacticrepublic/loyalistvolunteer** `ShipAbility` (last edited 2026-08-11)
+  - live: null
+  - upstream: {"name":"Twin Ion Engines","text":"Ignore the “TIE” ship restriction on upgrade cards."}
+- **pilot galacticrepublic/klick-siegeofcoruscant** `Cost` (last edited 2026-06-02)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/klick-siegeofcoruscant** `Charges` (last edited 2026-06-02)
+  - live: null
+  - upstream: {"value":1,"recovers":1}
+- **pilot galacticrepublic/klick-siegeofcoruscant** `Keywords` (last edited 2026-06-02)
+  - live: ["Clone","TIE"]
+  - upstream: ["Clone"]
+- **pilot galacticrepublic/contrail-siegeofcoruscant** `Cost` (last edited 2026-06-02)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/contrail-siegeofcoruscant** `Keywords` (last edited 2026-06-02)
+  - live: ["Clone","TIE"]
+  - upstream: ["Clone"]
+- **pilot galacticrepublic/transgalmegcontrollink** `Cost` (last edited 2026-05-31)
+  - live: 1
+  - upstream: 2
+- **pilot galacticrepublic/transgalmegcontrollink** `Loadout` (last edited 2026-05-31)
+  - live: 5
+  - upstream: 0
+- **pilot galacticrepublic/transgalmegcontrollink** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Hyperspace Docking Ring","text":"1 Delta-7 Aethersprite, Eta-2 Actis, or Nimbus-class V-wing can dock with you. While a ship is docked with you, you gain that ships initiative and are assigned that ship's dial. While you execute a maneuver, reduce its speed to 1. Before you execute an advanced maneuver, execute a white stationary maneuver [Stationary] instead, then you may rotate 90° or 180°. While no ship is docked with you, you are not assigned a maneuver dial and do not activate or engage."}
+- **ship galacticrepublic/clonez95headhunter** `DialCodes` (last edited 2026-05-31)
+  - live: null
+  - upstream: ["Z95"]
+- **pilot galacticrepublic/killer** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/killer** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Sensor"]
+  - upstream: ["Talent","Talent","Sensor","Cannon","Modification"]
+- **pilot galacticrepublic/killer** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/drift** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot galacticrepublic/drift** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 16
+- **pilot galacticrepublic/drift** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Sensor"]
+  - upstream: ["Talent","Sensor","Modification"]
+- **pilot galacticrepublic/drift** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/boost** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/boost** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Sensor"]
+  - upstream: ["Talent","Talent","Sensor","Modification"]
+- **pilot galacticrepublic/boost** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/stub** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/stub** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 8
+- **pilot galacticrepublic/stub** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Sensor"]
+  - upstream: ["Talent","Sensor","Modification"]
+- **pilot galacticrepublic/stub** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/knack** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/knack** `Loadout` (last edited 2026-05-31)
+  - live: 13
+  - upstream: 9
+- **pilot galacticrepublic/knack** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Sensor","Talent"]
+  - upstream: ["Talent","Talent","Sensor","Modification"]
+- **pilot galacticrepublic/knack** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/hawk-clonez95headhunter** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 4
+- **pilot galacticrepublic/hawk-clonez95headhunter** `Loadout` (last edited 2026-05-31)
+  - live: 12
+  - upstream: 14
+- **pilot galacticrepublic/hawk-clonez95headhunter** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Sensor"]
+  - upstream: ["Talent","Sensor","Modification","Modification"]
+- **pilot galacticrepublic/hawk-clonez95headhunter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/7thskycorpspilot** `Cost` (last edited 2026-05-31)
+  - live: 7
+  - upstream: 3
+- **pilot galacticrepublic/7thskycorpspilot** `Loadout` (last edited 2026-05-31)
+  - live: 10
+  - upstream: 8
+- **pilot galacticrepublic/7thskycorpspilot** `Text` (last edited 2026-05-31)
+  - live: null
+  - upstream: 
+- **pilot galacticrepublic/7thskycorpspilot** `Slots` (last edited 2026-05-31)
+  - live: ["Modification","Sensor"]
+  - upstream: ["Sensor","Modification"]
+- **pilot galacticrepublic/7thskycorpspilot** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/reapersquadronscout** `Cost` (last edited 2026-05-31)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/reapersquadronscout** `Loadout` (last edited 2026-05-31)
+  - live: 11
+  - upstream: 6
+- **pilot galacticrepublic/reapersquadronscout** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Sensor"]
+  - upstream: ["Talent","Sensor"]
+- **pilot galacticrepublic/reapersquadronscout** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/slider** `Cost` (last edited 2026-08-17)
+  - live: 8
+  - upstream: 3
+- **pilot galacticrepublic/slider** `Loadout` (last edited 2026-08-17)
+  - live: 11
+  - upstream: 3
+- **pilot galacticrepublic/slider** `Slots` (last edited 2026-08-17)
+  - live: ["Talent","Modification","Sensor"]
+  - upstream: ["Talent","Talent","Sensor","Modification","Modification"]
+- **pilot galacticrepublic/slider** `ShipAbility` (last edited 2026-08-17)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **pilot galacticrepublic/warthog-clonez95headhunter** `Cost` (last edited 2026-05-31)
+  - live: 9
+  - upstream: 4
+- **pilot galacticrepublic/warthog-clonez95headhunter** `Loadout` (last edited 2026-05-31)
+  - live: 21
+  - upstream: 19
+- **pilot galacticrepublic/warthog-clonez95headhunter** `Slots` (last edited 2026-05-31)
+  - live: ["Talent","Modification","Sensor"]
+  - upstream: ["Talent","Sensor","Modification"]
+- **pilot galacticrepublic/warthog-clonez95headhunter** `ShipAbility` (last edited 2026-05-31)
+  - live: null
+  - upstream: {"name":"Versatile Frame","text":"You can equip 1 [Torpedo] or [Missile] upgrade. While your revealed maneuver is blue, add white [Boost] to your action bar."}
+- **upgrade astromech/r2astromech** `Cost` (last edited 2026-06-08)
+  - live: {"value":7}
+  - upstream: {"value":8}
+- **upgrade astromech/r2astromech** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade astromech/r2d2** `Cost` (last edited 2026-05-31)
+  - live: {"value":8}
+  - upstream: {"value":10}
+- **upgrade astromech/r5astromech** `Cost` (last edited 2026-06-08)
+  - live: {"value":6}
+  - upstream: {"value":7}
+- **upgrade astromech/r5astromech** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade astromech/r5d8** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":9}
+- **upgrade astromech/r5x3** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade astromech/r2ha** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":3}
+- **upgrade astromech/bbastromech** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade astromech/r2a6** `Cost` (last edited 2026-08-17)
+  - live: {"value":7}
+  - upstream: {"value":6}
+- **upgrade astromech/r2a6** `Standard` (last edited 2026-08-17)
+  - live: true
+  - upstream: false
+- **upgrade astromech/r6d8** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade astromech/l4er5** `Cost` (last edited 2026-06-12)
+  - live: {"value":4}
+  - upstream: {"value":3}
+- **upgrade astromech/l4er5** `Restrictions` (last edited 2026-06-12)
+  - live: [{"factions":["resistance"]},{"action":{"type":"Rotate Arc"}}]
+  - upstream: [{"factions":["resistance"],"action":{"type":"Rotate Arc"}}]
+- **upgrade astromech/r2a3-battleoverendor** `Limited` (last edited 2026-05-31)
+  - live: 0
+  - upstream: 1
+- **upgrade astromech/stabilizingastromech-battleoverendor** `Limited` (last edited 2026-05-31)
+  - live: 0
+  - upstream: 1
+- **upgrade astromech/modifiedr4punit-battleoverendor** `Limited` (last edited 2026-05-31)
+  - live: 0
+  - upstream: 1
+- **upgrade astromech/modifiedr4punit-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: efore you execute a red maneuver, you may spend 1 [Charge]. If you do, while you execute that maneuver, reduce its difficulty.
+  - upstream: Before you execute a red maneuver, you may spend 1 [Charge]. If you do, while you execute that maneuver, reduce its difficulty.
+- **upgrade astromech/bb8-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase, you may spend 1[charge] to perform a [barrel roll] or [boost] action.
+
+Before you engage, you may spend 1[charge] and gain a strain token. If you do, you may remove 1 disarm token.
+  - upstream: During the System Phase, you may spend 1[Charge] to perform a [Barrel Roll] or [Boost] action.
+
+Before you engage, you may spend 1[Charge] and gain a strain token. If you do, you may remove 1 disarm token.
+- **upgrade astromech/r5x3-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Before you activate or engage, you may spend 1[charge] to ignore obstacles until the end of this phase.
+  - upstream: Before you activate or engage, you may spend 1[Charge] to ignore obstacles until the end of this phase.
+- **upgrade astromech/blacksquadronr4-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you fully execute a blue maneuver, you may spend 1[charge] to remove all of your stress tokens.
+  - upstream: After you fully execute a blue maneuver, you may spend 1[Charge] to remove all of your stress tokens.
+- **upgrade cannon/tractorbeam** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":6}
+- **upgrade cannon/autoblasters** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **upgrade cannon/autoblasters** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade cannon/syncedlasercannons** `Cost` (last edited 2026-08-17)
+  - live: {"value":9}
+  - upstream: {"value":6}
+- **upgrade cannon/precisiontunedcannons-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: <strong>Attack:</strong> If the defender is in your [Bullseye Arc], add 1 [Focus] result.
+  - upstream: Attack: if the defender is in your [Bullseye Arc], add 1 [Focus] result.
+- **upgrade cannon/precisiontunedcannons-battleoverendor** `Sides[0].attack` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"arc":"Front Arc","value":2,"minrange":2,"maxrange":3,"ordnance":false}
+- **upgrade cannon/flechettecannons-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Attack: After this attack hits, if the defender is in your [bullseye], the defender gains 1 strain token.
+  - upstream: Attack: After this attack hits, if the defender is in your [Bullseye Arc], the defender gains 1 strain token.
+- **upgrade command/martuuk** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: After placing forces, choose 1 friendly wing of ships with [Calculate] on their action bars and place that wing in reserve. During the End Phase, you may place that wing within your deployment area or beyond range 2 of any enemy ship. Then you may choose 1 enemy ship at range 0-1 of you; each ship in that wing acquires a lock on it.
+  - upstream: Setup: After placing forces, choose 1 friendly wing of ships with [Calculate] on their action bars and place that wing in reserve. During the End Phase, you may place that wing within your deployment area or beyond range 2 of any enemy shp. Then you may choose 1 enemy ship at range 0-1 of you; each ship in that wing acquires a lock on it.
+- **upgrade command/rifftamson** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the Engagement Phase, at initiative 5, you may spend 1 [Energy] to perform a bonus attack. After you perform an attack, if the defender was dealt 1 or more faceup damage cards, it gains 2 strain tokens.
+  - upstream: During the Engagement Phase, at initiative 5, you may spend 1 [Energy] to perform a bonus [Hardpoint] attack. After you perform an attack, if the defender was dealt 1 or more faceup damage cards, it gains 2 strain tokens.
+- **upgrade command/zealouscaptain** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the Engagement Phase, at initiative 4, you may spend 1 [Energy] to perform a bonus attack.
+  - upstream: During the Engagement Phase, at initiative 4, you may spend 1 [Energy] to perform a bonus [Hardpoint] attack.
+- **upgrade command/generalgrievouscommand** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["separatistalliance"]},{"baseSizes":["Huge"]}]
+  - upstream: [{"baseSizes":["Huge"]},{"factions":["separatistalliance"]}]
+- **upgrade configuration/swivelwing** `Standarized` (last edited 2026-05-31)
+  - live: true
+  - upstream: false
+- **upgrade configuration/swivelwing** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you execute a (0 [Stop]) maneuver, you may rotate your ship 90º or 180º. If you do, you <strong>must</strong> flip this card.
+  - upstream: After you execute a (0 [Stationary]) maneuver, you may rotate your ship 90° or 180°. If you do, you must flip this card.
+- **upgrade configuration/swivelwing** `Sides[1].ability` (last edited 2026-05-31)
+  - live: While you defend, roll 1 fewer defense die.
+
+After you fully execute a non-stationary [Stop] maneuver, you may flip this card.
+  - upstream: While you defend, roll 1 fewer defense die. After you fully execute a non-stationary ([Stationary]) maneuver, you may flip this card.
+- **upgrade configuration/grapplingstruts** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: Equip this side faceup. While you execute a maneuver, if you overlap an asteroid or debris cloud and there are 1 or fewer other friendly ships at range 0 of that obstacle, you may flip this card.
+  - upstream: Setup: Equip this side faceup. After you execute a maneuver, if you overlap an asteroid or debris cloud and there are 1 or fewer other friendly ships at range 0 of that obstacle, you may flip this card. If you do, you do not suffer the effects of overlapping the asteroid or debris cloud.
+- **upgrade configuration/grapplingstruts** `Sides[1].ability` (last edited 2026-05-31)
+  - live: You ignore obstacles at range 0 and while you move through them. After you reveal your dial, if you reveal a maneuver other than a (2 [Straight]) and are at range 0 of an asteroid or debris cloud, skip your Execute Maneuver step and remove 1 stress token; if you revealed a right or left maneuver, rotate your ship 90° in that direction. After you execute a maneuver, flip this card.
+  - upstream: You ignore obstacles at range 0. You cannot perform [Barrel Roll] actions. After you reveal your dial, if you reveal a maneuver other than a (2 [Straight]) and are at range 0 of an asteroid or debris cloud, skip your Execute Maneuver step and remove 1 stress token; if you revealed a right or left maneuver, rotate your ship 90° in that direction. After you execute a maneuver, flip this card.
+- **upgrade configuration/delta7b** `Restrictions` (last edited 2026-06-08)
+  - live: [{"chassis":["delta7aethersprite"]},{"baseSizes":["Huge"]}]
+  - upstream: [{"chassis":["delta7aethersprite"]}]
+- **upgrade configuration/landingstruts** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: Equip this side faceup. While you execute a maneuver, if you overlap an asteroid or debris cloud and there are 1 or fewer other friendly ships at range 0 of that obstacle, you may flip this card.
+  - upstream: Setup: Equip this side faceup. After you execute a maneuver, if you overlap an asteroid or debris cloud and there are 1 or fewer other friendly ships at range 0 of that obstacle, you may flip this card. If you do, you do not suffer the effects of overlapping the asteroid or debris cloud.
+- **upgrade configuration/landingstruts** `Sides[1].ability` (last edited 2026-05-31)
+  - live: You ignore obstacles at range 0 and while you move through them. After you reveal your dial, if you reveal a maneuver other than a (2 [Straight]) and are at range 0 of an asteroid or debris cloud, skip your Execute Maneuver step and remove 1 stress token; if you revealed a right or left maneuver, rotate your ship 90° in that direction. After you execute a maneuver, flip this card.
+  - upstream: You ignore obstacles at range 0. You cannot perform [Barrel Roll] actions. After you reveal your dial, if you reveal a maneuver other than a (2 [Straight]) and are at range 0 of an asteroid or debris cloud, skip your Execute Maneuver step and remove 1 stress token; if you revealed a right or left maneuver, rotate your ship 90° in that direction. After you execute a maneuver, flip this card.
+- **upgrade configuration/corsairrefit** `Extended` (last edited 2026-05-31)
+  - live: false
+  - upstream: true
+- **upgrade configuration/alpha3bbesh** `Sides[0].title` (last edited 2026-05-31)
+  - live: Alpha-3B "Besh"
+  - upstream: Alpha-3B “Besh”
+- **upgrade configuration/alpha3eesk** `Sides[0].title` (last edited 2026-05-31)
+  - live: Alpha-3E "Esk"
+  - upstream: Alpha-3E “Esk”
+- **upgrade configuration/sensitivecontrols** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Replace your Autothrusters ship ability with the following:
+<strong>Sensitive Controls:</strong> During the System Phase, you may perform a red [Barrel Roll] or red [Boost] action.
+  - upstream: Replace your Autothrusters ship ability with the following:
+- **upgrade configuration/sensitivecontrols** `Sides[0].shipAbility` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"name":"Sensitive Controls","text":"During the System Phase, you may perform a red [Barrel Roll] or red [Boost] action."}
+- **upgrade configuration/tiedefenderelite** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Decrease the difficulty of your turn ([Turn Left] or [Turn Right]) maneuvers. Increase the difficulty of your Koiogran Turn ([Koiogran Turn]) maneuvers. Replace your Full Throttle ship ability with the following: Advanced Fire Control: After you perform a [Cannon] or [Missile] attack, if you have a lock on the defender, you may perform a bonus primary attack against the defender.
+  - upstream: Decrease the difficulty of your turn ([Turn Left] or [Turn Right]) maneuvers. Increase the difficulty of your Koiogran Turn ([Koiogran Turn]) maneuvers. Replace your Full Throttle ship ability with the following:
+- **upgrade configuration/tiedefenderelite** `Sides[0].shipAbility` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"name":"Advanced Fire Control","text":"After you perform a [Cannon] or [Missile] attack, if you have a lock on the defender, you may perform a bonus primary attack against the defender."}
+- **upgrade configuration/vectoredcannonsrz1** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Gain a [Single Turret Arc] indicator. Treat the arc requirement of your [Front Arc] primary attack as [Single Turret Arc]. Replace your Vectored Thrusters ship ability with the following: Vectored Cannons: During the System Phase, you may perform a red [Boost] or red [Rotate Arc] action. You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc].
+  - upstream: Gain a [Single Turret Arc] indicator. Treat the arc requirement of your [Front Arc] primary attack as [Single Turret Arc]. Replace your Vectored Thrusters ship ability with the following:
+- **upgrade configuration/vectoredcannonsrz1** `Sides[0].shipAbility` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"name":"Vectored Cannons","text":"During the System Phase, you may perform a red [Boost] or red [Rotate Arc] action. You can rotate your [Single Turret Arc] indicator only to your [Front Arc] or [Rear Arc]."}
+- **upgrade configuration/wartimeloadout** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"value":1,"action":{"type":"Lock","difficulty":"White"}},{"value":1,"action":{"type":"Reload","difficulty":"White"}},{"stat":"shields","value":2},{"slot":"Torpedo","value":1},{"slot":"Missile","value":1}]
+  - upstream: [{"action":{"type":"Lock","difficulty":"White"},"value":1},{"action":{"type":"Reload","difficulty":"White"},"value":1},{"stat":"shields","value":2}]
+- **upgrade configuration/wartimeloadout** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Gain 1 [Torpedo] slot and 1 [Missile] slot. Replace your ship ability with the following: Devastating Barrage: While you perform a [Torpedo] or [Missile] attack, if the defender is in your [Bullseye Arc], your [Critical Hit] results cannont be canceled by [Evade] results.
+  - upstream: Gain 1 [Torpedo] slot and 1 [Missile] slot. Replace your ship ability with the following:
+- **upgrade configuration/wartimeloadout** `Sides[0].shipAbility` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"name":"Devastating Barrage","text":"While you perform a [Torpedo] or [Missile] attack, if the defender is in your [Bullseye Arc], your [Critical Hit] results cannot be canceled by [Evade] results."}
+- **upgrade configuration/enhancedjammingsuite** `Standarized` (last edited 2026-05-31)
+  - live: true
+  - upstream: false
+- **upgrade crew/chopper-crew** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":1}
+- **upgrade crew/chopper-crew** `Sides[0].title` (last edited 2026-05-31)
+  - live: "Chopper"
+  - upstream: “Chopper”
+- **upgrade crew/zeborrelios** `Sides[0].title` (last edited 2026-05-31)
+  - live: "Zeb" Orrelios
+  - upstream: “Zeb” Orrelios
+- **upgrade crew/000** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade crew/admiralsloane** `Cost` (last edited 2026-05-31)
+  - live: {"value":50}
+  - upstream: {"value":25}
+- **upgrade crew/cassianandor** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade crew/chewbacca-crew** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":3}
+- **upgrade crew/cienaree** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":4}
+- **upgrade crew/directorkrennic** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade crew/generalhux** `Cost` (last edited 2026-05-31)
+  - live: {"value":6}
+  - upstream: {"value":8}
+- **upgrade crew/generalhux** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["firstorder"]},{"action":{"type":"Coordinate"}}]
+  - upstream: [{"factions":["firstorder"]}]
+- **upgrade crew/gnkgonkdroid** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":5}
+- **upgrade crew/gnkgonkdroid** `Sides[0].title` (last edited 2026-05-31)
+  - live: GNK "Gonk" Droid
+  - upstream: GNK “Gonk” Droid
+- **upgrade crew/grandinquisitor** `Cost` (last edited 2026-05-31)
+  - live: {"value":10}
+  - upstream: {"value":12}
+- **upgrade crew/grandmofftarkin** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":4}
+- **upgrade crew/herasyndulla** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade crew/informant** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade crew/jabbathehutt** `Cost` (last edited 2026-05-31)
+  - live: {"value":14}
+  - upstream: {"value":11}
+- **upgrade crew/jynerso** `Cost` (last edited 2026-05-31)
+  - live: {"value":6}
+  - upstream: {"value":7}
+- **upgrade crew/kananjarrus** `Cost` (last edited 2026-05-31)
+  - live: {"value":10}
+  - upstream: {"value":12}
+- **upgrade crew/ketsuonyo** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade crew/kyloren** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":9}
+- **upgrade crew/l337** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":4}
+- **upgrade crew/landocalrissian-crew** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":4}
+- **upgrade crew/lattsrazzi** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade crew/maul** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you suffer damage, you may gain 1 stress token to recover 1 [Force]. You can equip "Dark Side" upgrades.
+  - upstream: After you suffer damage, you may gain 1 stress token to recover 1 [Force]. You can equip “Dark Side” upgrades.
+- **upgrade crew/moffjerjerrod** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":7}
+- **upgrade crew/niennunb** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade crew/pettyofficerthanisson** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade crew/r2d2-crew** `Cost` (last edited 2026-09-29)
+  - live: {"value":6}
+  - upstream: {"value":8}
+- **upgrade crew/sabinewren** `Cost` (last edited 2026-05-31)
+  - live: {"value":6}
+  - upstream: {"value":5}
+- **upgrade crew/seasonednavigator** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade crew/supremeleadersnoke** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade crew/tobiasbeckett** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade crew/unkarplutt** `Cost` (last edited 2026-05-31)
+  - live: {"value":1}
+  - upstream: {"value":2}
+- **upgrade crew/zuckuss** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade crew/generalgrievous** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade crew/ga97** `Sides[0].charges` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"value":5,"recovers":1}
+- **upgrade crew/kaydelconnix** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade crew/larmadacy** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":4}
+- **upgrade crew/leiaorgana-resistance** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After a friendly ship reveals a non 0 [Stop], you may spend 1 [Force]. If you do, the chosen ship reduces the difficulty of that maneuver.
+  - upstream: After a friendly ship reveals a non-(0 [Stationary]) maneuver, you may spend 1 [Force]. If you do, the chosen ship reduces the difficulty of that maneuver.
+- **upgrade crew/pz4co** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade crew/torynfarr** `Extended` (last edited 2026-05-31)
+  - live: false
+  - upstream: true
+- **upgrade crew/kitfisto** `Cost` (last edited 2026-05-31)
+  - live: {"value":9}
+  - upstream: {"value":8}
+- **upgrade crew/fives** `Sides[0].title` (last edited 2026-05-31)
+  - live: "Fives"
+  - upstream: “Fives”
+- **upgrade crew/commanderpyre** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade crew/hondoohnaka** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":8}
+- **upgrade crew/jangofett** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["separatistalliance","scumandvillainy"]}]
+  - upstream: [{"factions":["scumandvillainy","separatistalliance"]}]
+- **upgrade crew/zamwesell** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["separatistalliance","scumandvillainy"]}]
+  - upstream: [{"factions":["scumandvillainy","separatistalliance"]}]
+- **upgrade crew/gamutkey** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":7}
+- **upgrade crew/protectorategleb** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":6}
+- **upgrade crew/protectorategleb** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticempire","firstorder","scumandvillainy"]}]
+  - upstream: [{"factions":["scumandvillainy","galacticempire","firstorder"]}]
+- **upgrade crew/themandalorian** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":2}
+- **upgrade crew/thechild** `Cost` (last edited 2026-05-31)
+  - live: {"value":9}
+  - upstream: {"value":7}
+- **upgrade crew/thechild** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: After placing forces, choose an opponent; they assign the <strong>Merciless Pursuit</strong> condition to two of their ships. Your [Force] lose the recurring icon. After you defend, if you suffered damage during that attack, recover 1 [Force].
+  - upstream: Setup: After placing forces, choose an opponent; they assign the Merciless Pursuit condition to 2 of their ships. Your [Force] lose the recurring icon. After you defend, if you suffer damage during that attack, recover 1 [Force].
+- **upgrade crew/ig11** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":6}
+- **upgrade crew/ig11** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: Equip this side face up.
+Before you would be dealt a faceup damage card, you <strong>must</strong> place one fuse marker on this card and gain 1 calculate token instead. Then, if there are 2 fuse markers on this card, flip it
+  - upstream: Setup: Equip this side faceup. Before you would be dealt a faceup damage card, you must place 1 fuse marker on this card and gain 1 calculate token instead. Then, if there are 2 fuse markers on this card, flip it.
+- **upgrade crew/ig11** `Sides[1].ability` (last edited 2026-05-31)
+  - live: During the End Phase, remove 1 fuse marker from this card. Then if this card has no fuse markers on it, you are destroyed and each other ship at range 0-1 suffers 1 [Critical Hit] damage.
+
+Action: Place 1 fuse marker on this card.
+  - upstream: During the End Phase, remove 1 fuse marker from this card. Then, if this card has no fuse markers on it, you are destroyed and each other ship at range 0-1 suffers 1 [Critical Hit] damage. Action: Place 1 fuse marker on this card.
+- **upgrade crew/greefkarga** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade crew/pelimotto** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":3}
+- **upgrade crew/primeministeralmec** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic","scumandvillainy"]}]
+  - upstream: [{"factions":["scumandvillainy","galacticrepublic"]}]
+- **upgrade crew/primeministeralmec** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: Equip this side faceup. 
+
+After a friendly ship at range 0-2 reveals a white maneuver, if it has no green tokens, it may gain 1 stress token to gain 1 calculate token.
+
+During the End Phase, if you have 2 or more stress tokens, flip this card.
+  - upstream: Setup: Equip this side faceup. After a friendly ship at range 0-2 reveals a white maneuver, if it has no green tokens, it may gain 1 stress token to gain 1 calculate token. During the End Phase, if you have 2 or more stress tokens, flip this card. 
+- **upgrade crew/primeministeralmec** `Sides[1].title` (last edited 2026-05-31)
+  - live: Almec, Maul's Puppet 
+  - upstream: Almec, Maul's Puppet
+- **upgrade crew/obiwankenobi** `Sides[0].title` (last edited 2026-05-31)
+  - live: Obi-Wan Kenobi
+  - upstream: Obi-wan Kenobi
+- **upgrade crew/bokatankryze-rebel-scum** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["rebelalliance","scumandvillainy"]}]
+  - upstream: [{"factions":["scumandvillainy","rebelalliance"]}]
+- **upgrade crew/satinekryze** `Sides[0].ability` (last edited 2026-05-31)
+  - live: At the start of the Engagement Phase, you may spend 2 [Charge]. If you do, each friendly ship may choose to gain 1 deplete token and 1 focus token or to gain 1 disarm token and 1 evade token.
+  - upstream: At the start of the Engagement Phase, you may spend 2 [Charge]. If you do, each friendly ship may choose to gain 1 deplete token and 1 focus tokken or to gain 1 disarm token and 1 evade token.
+- **upgrade crew/talmerrik** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade crew/talmerrik** `Sides[0].ability` (last edited 2026-06-08)
+  - live: Setup: Before placing forces, choose 1 enemy ship and assign the <strong>False Friend</strong> condition to it. 
+
+Action: If the <strong>False Friend</strong> condition is not assigned to an enemy ship, assign it to an enemy ship in your [Front Arc] at range 0-2.
+  - upstream: Setup: Before placing forces, choose 1 enemy ship and assign the False Friend condition to it. Action: If the False Friend condition is not assigned to an enemy ship, assign it to an enemy ship in your [Front Arc] at range 0-2.
+- **upgrade crew/savageopress** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After a friendly ship in your [Front Arc] at range 1-2 gains a stress or strain token, you may spend 1 [Force]. If you do, that ship gains 1 focus token.
+  - upstream: After a friendly ship in your [Front Arc] at range 1-2 gains a stress of strain token, you may spend 1 [Force]. If you do, that ship gains 1 focus token.
+- **upgrade crew/fennrau** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["rebelalliance","scumandvillainy"]}]
+  - upstream: [{"factions":["scumandvillainy","rebelalliance"]}]
+- **upgrade crew/previzsla** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":8}
+- **upgrade crew/tristanwren** `Cost` (last edited 2026-05-31)
+  - live: {"value":1}
+  - upstream: {"value":2}
+- **upgrade crew/ursawren** `Sides[0].ability` (last edited 2026-05-31)
+  - live: You can maintain up to 2 locks. Each lock must be on a different object.
+
+After a friendly ship at range 0-3 is locked by an enemy ship, you may perform a [Lock] action.
+  - upstream: You can maintain up to 2 locks. Each lock must be on a different object. After a friendly ship at range 0-3 is locked by an enemy ship, you may perform a [Lock] action.
+- **upgrade crew/ahsokatano-crew** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["galacticrepublic","scumandvillainy"]}]
+  - upstream: [{"factions":["scumandvillainy","galacticrepublic"]}]
+- **upgrade crew/clanwrencommandos** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase, you may spend 1 [Charge] to drop a Commando Team remote using the (1 [Straight]) template. You can place that device using the front or rear guides. 
+
+This card's [Charge] cannot be recovered.
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop a Commando Team remote using the (1 [Straight]) template. You can place that device using its front or rear guides. This card's [Charge] cannot be recovered.
+- **upgrade crew/clanwrencommandos** `Sides[0].device` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"name":"Clan Wren Commandos","type":"Remote","image":"https://infinitearenas.com/xw2/images/remotes/clanwrencommandos.png","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a [1 [Turn Left]], [2 [Straight]] or [1 [Turn Right]] template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result.","initiative":2,"charges":{"value":2,"recovers":0},"stats":[{"type":"attack","arc":"Front Arc","value":2,"minrange":1,"maxrange":2,"ordnance":true},{"type":"agility","value":2},{"type":"hull","value":2}]}
+- **upgrade crew/imperialsupercommandos** `Sides[0].device` (last edited 2026-05-31)
+  - live: {"name":"Imperial Super Commandos","type":"Remote","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a (1 [Turn Left]), (2 [Straight]) or (1 [Turn Right]) template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result."}
+  - upstream: {"name":"Imperial Super Commandos","type":"Remote","image":"https://infinitearenas.com/xw2/images/remotes/imperialsupercommandos.png","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a [1 [Turn Left]], [2 [Straight]] or [1 [Turn Right]] template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result.","initiative":2,"charges":{"value":2,"recovers":0},"stats":[{"type":"attack","arc":"Front Arc","value":2,"minrange":1,"maxrange":2,"ordnance":true},{"type":"agility","value":2},{"type":"hull","value":2}]}
+- **upgrade crew/mandaloriansupercommandos** `Sides[0].device` (last edited 2026-05-31)
+  - live: {"name":"Mandalorian Super Commandos","type":"Remote","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a (1 [Turn Left]), (2 [Straight]) or (1 [Turn Right]) template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result."}
+  - upstream: {"name":"Mandalorian Super Commandos","type":"Remote","image":"https://infinitearenas.com/xw2/images/remotes/mandaloriansupercommandos.png","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a [1 [Turn Left]], [2 [Straight]] or [1 [Turn Right]] template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result.","initiative":2,"charges":{"value":2,"recovers":0},"stats":[{"type":"attack","arc":"Front Arc","value":2,"minrange":1,"maxrange":2,"ordnance":true},{"type":"agility","value":2},{"type":"hull","value":2}]}
+- **upgrade crew/niteowlcommandos** `Sides[0].title` (last edited 2026-05-31)
+  - live: Nite Owl Commando Team
+  - upstream: Nite Owl Commandos
+- **upgrade crew/niteowlcommandos** `Sides[0].device` (last edited 2026-05-31)
+  - live: {"name":"Nite Owl Commandos","type":"Remote","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a (1 [Turn Left]), (2 [Straight]) or (1 [Turn Right]) template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result."}
+  - upstream: {"name":"Nite Owl Commandos","type":"Remote","image":"https://infinitearenas.com/xw2/images/remotes/niteowlcommandos.png","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a [1 [Turn Left]], [2 [Straight]] or [1 [Turn Right]] template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result.","initiative":2,"charges":{"value":2,"recovers":0},"stats":[{"type":"attack","arc":"Front Arc","value":2,"minrange":1,"maxrange":2,"ordnance":true},{"type":"agility","value":2},{"type":"hull","value":2}]}
+- **upgrade crew/deathwatchcommandos** `Sides[0].device` (last edited 2026-05-31)
+  - live: {"name":"Death Watch Commandos","type":"Remote","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a (1 [Turn Left]), (2 [Straight]) or (1 [Turn Right]) template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result."}
+  - upstream: {"name":"Death Watch Commandos","type":"Remote","image":"https://infinitearenas.com/xw2/images/remotes/deathwatchcommandos.png","effect":"After an enemy ship overlaps you, it gains 1 strain token. Activation Phase: At the start of this phase, you may relocate forward using a [1 [Turn Left]], [2 [Straight]] or [1 [Turn Right]] template. Engagement Phase: You cannot attack if there are enemy ships at range 0. To perform an attack, you must spend 1 [Charge]. While you perform an attack, you may change 1 [Focus] result to a [Hit] result.","initiative":2,"charges":{"value":2,"recovers":0},"stats":[{"type":"attack","arc":"Front Arc","value":2,"minrange":1,"maxrange":2,"ordnance":true},{"type":"agility","value":2},{"type":"hull","value":2}]}
+- **upgrade crew/generalhux-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: General Hux: While you perform a white [coordinate] action, if you choose a friendly TIE/fo or TIE/sf, you may treat that action as red. If you do, coordinate up to 2 additional friendly TIE/fo or TIE/sf, and each ship you coordinate must perform the same action, treating it as red.
+  - upstream: General Hux: While you perform a white [Coordinate] action, if you choose a friendly TIE/fo or TIE/sf, you may treat that action as red. If you do, coordinate up to 2 additional friendly TIE/fo or TIE/sf, and each ship you coordinate must perform the same action, treating it as red.
+- **upgrade crew/thechild-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you defend, if you suffered damage during that attack, recover 1 [force].
+  - upstream: After you defend, if you suffered damage during that attack, recover 1 [Force].
+- **upgrade crew/chewbacca-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase, you may spend 2 [charges] to repair 1 faceup damage card.
+  - upstream: During the System Phase, you may spend 2 [Charge] to repair 1 faceup damage card.
+- **upgrade crew/l337-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you defend, you may spend 1 [Charge]. If you do, the attacker must reroll all attack dice.
+
+If this [Charge] is inactive, decrease the difficulty of your bank ([left bank] and [right bank]) maneuvers.
+
+This upgrade's [charge] cannot be recovered.
+  - upstream: While you defend, you may spend 1 [Charge]. If you do, the attacker must reroll all attack dice.
+
+If this [Charge] is inactive, decrease the difficulty of your bank ([Bank Left] and [Bank Right]) maneuvers.
+
+This upgrade's [Charge] cannot be recovered.
+- **upgrade crew/niteowlsentries-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase, you may spend 3[charges]. At the end of the Activation Phase, if this upgrade has 0 active [charges], each enemy ship at range 0-1 of you rolls 1 attack die. On a [hit] or [crit] result it suffers a [hit]. [Keep those in two separate paragraphs]
+  - upstream: During the System Phase, you may spend 3[Charge]. At the end of the Activation Phase, if this upgrade has 0 active [Charge], each enemy ship at range 0-1 of you rolls 1 attack die. On a [Hit] or [Critical Hit] result it suffers a [Hit].
+- **upgrade crew/todo360-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase, you may spend 1 [charges]. If you do, you may remove 1 stress token to gain 1 strain token and 1 calculate token.
+  - upstream: During the System Phase, you may spend 1 [Charge]. If you do, you may remove 1 stress token to gain 1 strain token and 1 calculate token.
+- **upgrade crew/r0gr-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you have 2 or fewer stress tokens, you may perform [coordinate] and [jam] actions, even while stressed. After you perform a [coordinate] or [jam] action, gain 1 calculate token.
+  - upstream: While you have 2 or fewer stress tokens, you may perform [Coordinate] and [Jam] actions, even while stressed. After you perform a [Coordinate] or [Jam] action, gain 1 calculate token.
+- **upgrade crew/nixjerd-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a [reload] action, you may spend 1 [charge] and gain 1 strain token. If you do, you may recover 1 additional [charge] on a [payload] upgrade.
+  - upstream: While you perform a [Reload] action, you may spend 1 [Charge] and gain 1 strain token. If you do, you may recover 1 additional [Charge] on a [Device] upgrade.
+- **upgrade device/bombletgenerator** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Bomb During the System Phase, you may spend 1 [Charge] to drop a Bomblet with the (1 [Straight]) template. At the start of the Activation Phase, you may spend 1 shield to recover 2 [Charge].
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop a Bomblet with the (1 [Straight]) template. At the start of the Activation Phase, you may spend 1 shield to recover 2 [Charge].
+- **upgrade device/blazerbomb** `Cost` (last edited 2026-12-16)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade device/blazerbomb** `Sides[0].device` (last edited 2026-12-16)
+  - live: {"name":"Blazer Bomb","type":"Bomb","effect":"When this device detonates, each ship and remote at range 0–1 rolls 1 attack die. Each ship or remote suffers 1 [hit] damage for each [hit]/[crit] result.\n\nAfter this device detonates, place a Blaze by aligning the Blaze’s guides to the device’s tab.\n\nBlaze is an Obstacle. After this obstacle is placed, place a fuse marker on it.\n\n• During the End Phase, remove each Blaze with no fuse markers, then remove one fuse marker from each Blaze. \n\nWhile a ship moves, if it moves through or overlaps a Blaze obstacle, it\nsuffers the following effect:\n\n• After the move is resolved, roll one attack die. On a [hit] or [crit] result, the ship suffers one [hit] damage; on a [focus] result, it gains one stress token. Then the ship skips its Perform Action step this round. \n\nAfter a remote relocates, if it relocates so that it at range 0 of a Blaze obstacle, it suffers one [hit] damage.\n\nWhile a unit defends, if the attack is obstructed by a Blaze, it rolls 1 additional defense die."}
+  - upstream: {"name":"Blazer Bomb","type":"Bomb","effect":"At the end of the Activation Phase, this device detonates. When this device detonates, each ship and remote at range 0-1 rolls 1 attack die. Each ship or remote suffers 1 [Hit] damage for each [Hit]/[Critical Hit] result. After this device detonates, place a Blaze by aligning the Blaze's guides to the device's tab. A Blaze is an obstacle. After this obstacle is placed, place a fuse marker on it. During the End Phase, remove each Blaze with no fuse markers, then remove one fuse marker from each Blaze."}
+- **upgrade device/connernets** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Mine During the System Phase, you may spend 1 [Charge] to drop a Conner Net using the (1 [Straight]) template. This card's [Charge] cannot be recovered.
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop a Conner Net using the (1 [Straight]) template. This card's [Charge] cannot be recovered.
+- **upgrade device/protonbombs** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Bomb During the System Phase, you may spend 1 [Charge] to drop a Proton Bomb using the (1 [Straight]) template.
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop a Proton Bomb using the (1 [Straight]) template.
+- **upgrade device/proximitymines** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **upgrade device/proximitymines** `Sides[0].ability` (last edited 2026-06-08)
+  - live: Mine During the System Phase, you may spend 1 [Charge] to drop a Proximity Mine using the (1 [Straight]) template. This card's [Charge] cannot be recovered.
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop a Proximity Mine using the (1 [Straight]) template. This card's [Charge] cannot be recovered.
+- **upgrade device/seismiccharges** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Bomb During the System Phase, you may spend 1 [Charge] to drop a Seismic Charge with the (1 [Straight]) template.
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop a Seismic Charge with the (1 [Straight]) template.
+- **upgrade device/drk1probedroids** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":5}
+- **upgrade device/drk1probedroids** `Sides[0].device` (last edited 2026-05-31)
+  - live: {"name":"DRK-1 Probe Droid","type":"Remote","effect":"While a friendly ship locks an object or jams an enemy ship, it may measure range from you. After an enemy ship overlaps you, that ship rolls 1 attack die. On a [Focus] result, you suffer 1 [Hit] damage. System Phase: At your initiative, you may relocate useing a (2 [Bank Left]), (2 [Straight]), or (2 [Bank Right]) template."}
+  - upstream: {"name":"DRK-1 Probe Droid","type":"Remote","effect":"While a friendly ship locks an object or jams an enemy ship, it may measure range from you. After an enemy ship overlaps you, that ship rolls 1 attack die. On a [Focus] result, you suffer 1 [Hit] damage. System Phase: At your initiative, you may relocate useing a [2 [Bank Left]], [2 [Straight]], or [2 [Bank Right]] template.","initiative":0,"stats":[{"type":"agility","value":3},{"type":"hull","value":1}],"image":"https://infinitearenas.com/xw2/images/remotes/drk1probedroid.png"}
+- **upgrade device/electroprotonbomb** `Restrictions` (last edited 2026-06-18)
+  - live: [{"action":{"type":"Reload"}}]
+  - upstream: [{"action":{"type":"Reload","difficulty":"White"}}]
+- **upgrade device/electroprotonbomb** `Sides[0].ability` (last edited 2026-06-18)
+  - live: Bomb During the System Phase, you may spend 1 [Charge] to drop an Electro-Proton Bomb with the (1 [Straight]) template. Then place 1 fuse marker on that device. This card's [Charge] cannot be recovered.
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop an Electro-Proton Bomb with the (1 [Straight]) template. Then place 1 fuse marker on that device. This card's [Charge] cannot be recovered.
+- **upgrade device/clustermines** `Cost` (last edited 2026-05-31)
+  - live: {"value":6}
+  - upstream: {"value":7}
+- **upgrade device/clustermines** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Mine During the System Phase, you may spend 1 [Charge] to drop a Cluster Mine set using the (1 [Straight]) template. This card's [Charge] cannot be recovered.
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop a Cluster Mine set using the (1 [Straight]) template. This card's [Charge] cannot be recovered.
+- **upgrade device/ionbombs** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Bomb During the System Phase, you may spend 1 [Charge] to drop an Ion Bomb using the (1 [Straight]) template.
+  - upstream: During the System Phase, you may spend 1 [Charge] to drop an Ion Bomb using the (1 [Straight]) template.
+- **upgrade device/thermaldetonators** `Cost` (last edited 2026-05-31)
+  - live: {"value":6}
+  - upstream: {"value":5}
+- **upgrade device/thermaldetonators** `Sides[0].device` (last edited 2026-05-31)
+  - live: {"name":"Thermal Detonators","type":"Bomb","effect":"At the end of the Activation Phase, this device detonates.\n\nWhen this device detonates, each ship and remote at range 0–1 rolls 1 attack die. Each ship gains 1 strain token for each [Focus] result, and each ship and remote suffers 1 Hit/Critical Hit damage for each matching result."}
+  - upstream: {"name":"Thermal Detonators","type":"Bomb","effect":"At the end of the Activation Phase, this device detonates. When this device detonates, each ship and remote at range 0–1 rolls 1 attack die. Each ship gains 1 strain token for each [Focus] result, and each ship and remote suffers 1 [Hit]/[Crit] damage for each matching result."}
+- **upgrade device/thermaldetonators** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Bomb During the System Phase, you may spend up to 2 [Charge] to drop that many Thermal Detonators using the (1 [Straight]) or (2 [Straight]) template. Each must be placed using a different template. When you reload this card, recover 1 additional [Charge].
+  - upstream: During the System Phase, you may spend up to 2 [Charge] to drop that many Thermal Detonators using the (1 [Straight]) or (2 [Straight]) template. Each must be placed using a different template. When you reload this card, recover 1 additional [Charge].
+- **upgrade forcepower/sense** `Limited` (last edited 2026-06-08)
+  - live: 1
+  - upstream: 0
+- **upgrade forcepower/sense** `Cost` (last edited 2026-06-08)
+  - live: {"value":7}
+  - upstream: {"value":10}
+- **upgrade forcepower/sense** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade forcepower/supernaturalreflexes** `Cost` (last edited 2026-05-31)
+  - live: {"value":50}
+  - upstream: {"value":24}
+- **upgrade forcepower/hate** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade forcepower/battlemeditation** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **upgrade forcepower/precognitivereflexes** `Cost` (last edited 2026-06-08)
+  - live: {"value":8}
+  - upstream: {"value":15}
+- **upgrade forcepower/precognitivereflexes** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade forcepower/extrememaneuvers** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":5}
+- **upgrade forcepower/malice** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":4}
+- **upgrade gunner/bt1** `Cost` (last edited 2026-05-31)
+  - live: {"value":1}
+  - upstream: {"value":2}
+- **upgrade gunner/bistan** `Cost` (last edited 2026-05-31)
+  - live: {"value":50}
+  - upstream: {"value":12}
+- **upgrade gunner/greedo** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":1}
+- **upgrade gunner/hotshotgunner** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **upgrade gunner/hotshotgunner** `Cost` (last edited 2026-06-08)
+  - live: {"value":7}
+  - upstream: {"value":5}
+- **upgrade gunner/specialforcesgunner** `Cost` (last edited 2026-05-31)
+  - live: {"value":9}
+  - upstream: {"value":0}
+- **upgrade gunner/veterantailgunner** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade gunner/veteranturretgunner** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **upgrade gunner/veteranturretgunner** `Cost` (last edited 2026-06-08)
+  - live: {"value":6}
+  - upstream: {"value":4}
+- **upgrade gunner/seventhfleetgunner** `Cost` (last edited 2026-08-17)
+  - live: {"value":10}
+  - upstream: {"value":9}
+- **upgrade gunner/ahsokatano** `Cost` (last edited 2026-05-31)
+  - live: {"value":11}
+  - upstream: {"value":12}
+- **upgrade gunner/clonecaptainrex** `Cost` (last edited 2026-05-31)
+  - live: {"value":1}
+  - upstream: {"value":2}
+- **upgrade gunner/suppressivegunner** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **upgrade gunner/suppressivegunner** `Cost` (last edited 2026-06-08)
+  - live: {"value":6}
+  - upstream: {"value":7}
+- **upgrade gunner/sabinewren-gunner** `Cost` (last edited 2026-05-31)
+  - live: {"value":1}
+  - upstream: {"value":2}
+- **upgrade gunner/dt798** `Limited` (last edited 2026-05-31)
+  - live: 1
+  - upstream: 0
+- **upgrade gunner/firstorderordnancetech** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":3}
+- **upgrade gunner/garsaxon-gunner** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["scumandvillainy"]},{"baseSizes":["Large","Huge"]}]
+  - upstream: [{"baseSizes":["Large","Huge"]},{"factions":["scumandvillainy"]}]
+- **upgrade gunner/ursawren-gunner** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade gunner/migsmayfeld** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade gunner/firstorderordnancetech-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you gain a disarm token, gain 1 calculate token. While you have exactly 1 disarm token, you can still perform [front arc] primary attacks.
+  - upstream: After you gain a disarm token, gain 1 calculate token. While you have exactly 1 disarm token, you can still perform [Front Arc] primary attacks.
+- **upgrade gunner/fennecshand-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you defend or perform an attack, if you have a lock on the enemy ship, the enemy ship rolls 1 fewer die
+  - upstream: While you defend or perform an attack, if you have a lock on the enemy ship, the enemy ship rolls 1 fewer die.
+- **upgrade gunner/tobiasbeckett-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform an attack, if you are stressed, you may reroll up to 2 attack dice. Then suffer 1 [crit] damage if 1 or more of the rerolled results is a [crit] result.
+  - upstream: While you perform an attack, if you are stressed, you may reroll up to 2 attack dice. Then suffer 1 [Critical Hit] damage if 1 or more of the rerolled results is a [Critical Hit] result.
+- **upgrade gunner/r2g8-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you perform a primary attack that hits, you may spend 2 [charges] to choose an enemy ship at range 0-1 of the defender. If you do, that ship gains a strain token.
+  - upstream: After you perform a primary attack that hits, you may spend 2 [Charge] to choose an enemy ship at range 0-1 of the defender. If you do, that ship gains a strain token.
+- **upgrade gunner/r2g8-armedanddangerous** `Sides[0].charges` (last edited 2026-05-31)
+  - live: {"value":2,"recovers":0}
+  - upstream: {"value":2,"recovers":1}
+- **upgrade gunner/paigetico-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you have exactly 1 disarm token, you can still perform [single arc turret] attacks.
+
+After you perform an attack, you may drop a bomb or rotate your [single arc turret] indicator.
+  - upstream: While you have exactly 1 disarm token, you can still perform [Single Turret Arc] attacks.
+
+After you perform an attack, you may drop a bomb or rotate your [Single Turret Arc] indicator.
+- **upgrade gunner/dedicatedgunners-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a primary attack, if the defender is in your [single rotating arc], you may spend 1 focus token to roll 1 additional attack die.
+
+After you perform a primary attack, you may perform a bonus [single rotating arc] attack using a [single rotating arc] you did not already attack from this round.
+  - upstream: While you perform a primary attack, if the defender is in your [Single Turret Arc], you may spend 1 focus token to roll 1 additional attack die.
+
+After you perform a primary attack, you may perform a bonus [Single Turret Arc] attack using a [Single Turret Arc] you did not already attack from this round.
+- **upgrade hardpoint/ioncannonbattery** `Sides[0].title` (last edited 2026-05-31)
+  - live: Ion Cannon Battery (Offline)
+  - upstream: Ion Cannon Battery
+- **upgrade hardpoint/ioncannonbattery** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Offline After you engage, you may spend 2 [Energy] to flip this card.
+  - upstream: Setup: Equip this side faceup. Bonus Attack: Spend 1 [Energy]. If this attack hits, the defender suffers 1 [Critical Hit] damage, and all [Hit]/[Critical Hit] results inflict ion tokens instead of damage.
+- **upgrade hardpoint/ioncannonbattery** `Sides[0].attack` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"arc":"Single Turret Arc","value":4,"minrange":2,"maxrange":4,"ordnance":false}
+- **upgrade hardpoint/ioncannonbattery** `Sides[1].title` (last edited 2026-05-31)
+  - live: Ion Cannon Battery
+  - upstream: Ion Cannon Battery (Offline)
+- **upgrade hardpoint/ioncannonbattery** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Setup: Equip this side faceup. Bonus Attack: Spend 1 [Energy]. If this attack hits, the defender suffers 1 [Critical Hit] damage, and all [Hit]/[Critical Hit] results inflict ion tokens instead of damage.
+  - upstream: Offline: After you engage, you may spend 2 [Energy] to flip this card.
+- **upgrade hardpoint/ioncannonbattery** `Sides[1].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"action":{"type":"Rotate Arc","difficulty":"White"},"value":1}]
+- **upgrade hardpoint/ordnancetubes** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Offline You must treat the [Front Arc] requirement of your equipped [Torpedo] and [Missile] upgrades as [Bullseye Arc]. Action: Spend 2 [Energy] to flip this card.
+  - upstream: Offline: You must treat the [Front Arc] requirement of your equipped [Torpedo] and [Missile] upgrades as [Bullseye Arc]. Action: Spend 2 [Energy] to flip this card.
+- **upgrade hardpoint/pointdefensebattery** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"action":{"type":"Rotate Arc","difficulty":"White"},"value":1}]
+- **upgrade hardpoint/pointdefensebattery** `Sides[0].attack` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"arc":"Double Turret Arc","value":2,"minrange":1,"maxrange":2,"ordnance":false}
+- **upgrade hardpoint/pointdefensebattery** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Offline After you engage, you may spend 2 [Energy] to flip this card.
+  - upstream: Offline: After you engage, you may spend 2 [Energy] to flip this card.
+- **upgrade hardpoint/targetingbattery** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"action":{"type":"Rotate Arc","difficulty":"White"},"value":1}]
+- **upgrade hardpoint/targetingbattery** `Sides[0].attack` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"arc":"Single Turret Arc","value":3,"minrange":2,"maxrange":5,"ordnance":false}
+- **upgrade hardpoint/targetingbattery** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Offline After you engage, you may spend 2 [Energy] to flip this card.
+  - upstream: Offline: After you engage, you may spend 2 [Energy] to flip this card.
+- **upgrade hardpoint/turbolaserbattery** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"action":{"type":"Rotate Arc","difficulty":"White"},"value":1}]
+- **upgrade hardpoint/turbolaserbattery** `Sides[0].attack` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"arc":"Single Turret Arc","value":3,"minrange":3,"maxrange":5,"ordnance":false}
+- **upgrade hardpoint/turbolaserbattery** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Offline After you engage, you may spend 2 [Energy] to flip this card.
+  - upstream: Offline: After you engage, you may spend 2 [Energy] to flip this card.
+- **upgrade hardpoint/tractortentacles** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["tridentclassassaultship"]}]
+  - upstream: [{"baseSizes":["Huge"]},{"chassis":["tridentclassassaultship"]}]
+- **upgrade hardpoint/tractortentacles** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: Equip this side faceup. Bonus Attack Bonus Attack: Spend 1 [Energy]. Bonus Attack: Spend 1 [Energy]. Bonus Attack: Spend 1 [Energy].
+  - upstream: Setup: Equip this side faceup. Bonus Attack. Bonus Attack: Spend 1 [Energy]. Bonus Attack: Spend 1 [Energy]. Bonus Attack: Spend 1 [Energy]. Bonus Attack: Spend 1 [Energy].
+- **upgrade hardpoint/tractortentacles** `Sides[0].attack` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"arc":"Rear Arc","value":2,"minrange":1,"maxrange":2,"ordnance":true}
+- **upgrade hardpoint/tractortentacles** `Sides[1].slots` (last edited 2026-05-31)
+  - live: []
+  - upstream: ["Hardpoint"]
+- **upgrade hardpoint/tractortentacles** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Offline Action: Spend 1 [Energy] to repair this card.
+  - upstream: Action: Spend 1 [Energy] to repair this card.
+- **upgrade hardpoint/protoncannonbattery** `Sides[0].attack` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"arc":"Bullseye Arc","value":4,"minrange":2,"maxrange":5,"ordnance":false}
+- **upgrade hardpoint/protoncannonbattery** `Sides[1].slots` (last edited 2026-05-31)
+  - live: []
+  - upstream: ["Hardpoint","Cargo"]
+- **upgrade hardpoint/protoncannonbattery** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Offline Action: Spend 1 [Energy] to repair this card.
+  - upstream: Action: Spend 1 [Energy] to repair this card.
+- **upgrade hardpoint/enhancedpropulsion** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["tridentclassassaultship"]}]
+  - upstream: [{"baseSizes":["Huge"]},{"chassis":["tridentclassassaultship"]}]
+- **upgrade hardpoint/enhancedpropulsion** `Sides[1].slots` (last edited 2026-05-31)
+  - live: []
+  - upstream: ["Hardpoint","Cargo"]
+- **upgrade hardpoint/enhancedpropulsion** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Offline Action: Spend 1 [Energy] to repair this card.
+  - upstream: Action: Spend 1 [Energy] to repair this card.
+- **upgrade hardpoint/drillbeak** `Restrictions` (last edited 2026-05-31)
+  - live: [{"chassis":["tridentclassassaultship"]}]
+  - upstream: [{"baseSizes":["Huge"]},{"chassis":["tridentclassassaultship"]}]
+- **upgrade hardpoint/drillbeak** `Sides[0].attack` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"arc":"Rear Arc","value":3,"minrange":0,"maxrange":1,"ordnance":true}
+- **upgrade hardpoint/drillbeak** `Sides[1].slots` (last edited 2026-05-31)
+  - live: []
+  - upstream: ["Hardpoint","Cargo"]
+- **upgrade hardpoint/drillbeak** `Sides[1].ability` (last edited 2026-05-31)
+  - live: Offline Action: Spend 1 [Energy] to repair this card.
+  - upstream: Action: Spend 1 [Energy] to repair this card.
+- **upgrade hyperdrive/syliure31hyperdrive** `Cost` (last edited 2026-05-31)
+  - live: {"value":1}
+  - upstream: {"value":3}
+- **upgrade hyperdrive/syliure31hyperdrive** `Extended` (last edited 2026-05-31)
+  - live: true
+  - upstream: false
+- **upgrade illicit/contrabandcybernetics** `Cost` (last edited 2026-05-31)
+  - live: {"value":4}
+  - upstream: {"value":3}
+- **upgrade illicit/inertialdampeners** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade illicit/inertialdampeners** `Sides[0].ability` (last edited 2026-06-08)
+  - live: Before you would execute a maneuver, you may spend 1 shield. If you do, execute a white (0 [Stop]) instead of the maneuver you revealed, then gain 1 stress token.
+  - upstream: Before you would execute a maneuver, you may spend 1 shield. If you do, execute a white (0 [Stationary]) instead of the maneuver you revealed, then gain 1 stress token.
+- **upgrade illicit/riggedcargochute** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":3}
+- **upgrade illicit/coaxiumhyperfuel** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":4}
+- **upgrade illicit/quickreleaselocks** `Extended` (last edited 2026-05-31)
+  - live: false
+  - upstream: true
+- **upgrade illicit/saboteursmap** `Extended` (last edited 2026-05-31)
+  - live: false
+  - upstream: true
+- **upgrade illicit/scannerbaffler** `Extended` (last edited 2026-05-31)
+  - live: false
+  - upstream: true
+- **upgrade illicit/falsetranspondercodes** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **upgrade illicit/babufrik** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["resistance","scumandvillainy"]}]
+  - upstream: [{"factions":["scumandvillainy","resistance"]}]
+- **upgrade illicit/trackingfob** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: After placing forces, choose an opponent: they assign the <strong>Marked for Elimination</strong> condition to 1 of their ships. They must assign it to a limited ship, if able. 
+
+You ignore range restrictions while acquireing locks on the ship with the <strong>Marked for Elimination</strong> condition.
+  - upstream: Setup: After placing forces, choose an opponent: they assign the Marked for Elimination condition to 1 of their ships. They must assign it to a limited ship, if able. You ignore range restrictions while acquiring locks on the ship with the Marked for Elimination condition.
+- **upgrade illicit/trackingfob** `Sides[0].conditions` (last edited 2026-05-31)
+  - live: none
+  - upstream: ["markedforelimination"]
+- **upgrade illicit/hotshottailblaster** `Cost` (last edited 2026-05-31)
+  - live: {"value":1}
+  - upstream: {"value":2}
+- **upgrade illicit/hotshottailblaster** `Sides[0].ability` (last edited 2026-05-31)
+  - live: This attack can be performed at range 0.
+
+Attack: Spend 1 [Charge]
+  - upstream: This attack can be performed at range 0. Attack: Spend 1 [Charge].
+- **upgrade illicit/feedbackemitter-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After an object acquires a lock on you, you may spend 1 [Charge] to jam that object, ignoring range restrictions. This upgrade's [Charge] may not be recovered.
+  - upstream: After an object acquires a lock on you, you may spend 1 [Charge] to jam that object, ignoring range restrictions. This upgrade's [Charge] cannot be recovered.
+- **upgrade illicit/kinesoswitch-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you perform a [slam] action, if you fully executed the maneuver, you may spend 1 [charge] to break all locks assigned to you.
+  - upstream: After you perform a [SLAM] action, if you fully executed the maneuver, you may spend 1 [Charge] to break all locks assigned to you.
+- **upgrade missile/barragerockets** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **upgrade missile/clustermissiles** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade missile/concussionmissiles** `Cost` (last edited 2026-05-31)
+  - live: {"value":6}
+  - upstream: {"value":7}
+- **upgrade missile/homingmissiles** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **upgrade missile/homingmissiles** `Cost` (last edited 2026-06-08)
+  - live: {"value":4}
+  - upstream: {"value":5}
+- **upgrade missile/protonrockets** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **upgrade missile/protonrockets** `Cost` (last edited 2026-06-08)
+  - live: {"value":7}
+  - upstream: {"value":6}
+- **upgrade missile/energyshellcharges** `Limited` (last edited 2026-06-08)
+  - live: 4
+  - upstream: 0
+- **upgrade missile/energyshellcharges** `Cost` (last edited 2026-06-08)
+  - live: {"value":3}
+  - upstream: {"value":2}
+- **upgrade missile/energyshellcharges** `Restrictions` (last edited 2026-06-08)
+  - live: [{"factions":["separatistalliance"]},{"action":{"type":"Calculate","difficulty":"White"}}]
+  - upstream: [{"action":{"type":"Calculate","difficulty":"White"}},{"factions":["separatistalliance"]}]
+- **upgrade missile/energyshellcharges** `Sides[0].slots` (last edited 2026-06-08)
+  - live: ["Missile","Modification"]
+  - upstream: ["Missile"]
+- **upgrade missile/discordmissiles** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":4}
+- **upgrade missile/discordmissiles** `Sides[0].device` (last edited 2026-05-31)
+  - live: {"name":"Buzz Droid Swarm","type":"Remote","effect":"After an enemy ship moves through or overlaps you, relocate to its front or rear guides (you are at range 0 of this ship). You cannot overlap an object this way. If you cannot be placed at either set of guides, you and that ship each suffer 1 [Hit] damage. Engagement Phase: At your initiative, each enemy ship at range 0 suffers 1 [Critical Hit] damage."}
+  - upstream: {"name":"Buzz Droid Swarm","type":"Remote","effect":"After an enemy ship moves through or overlaps you, relocate to its front or rear guides (you are at range 0 of this ship). You cannot overlap an object this way. If you cannot be placed at either set of guides, you and that ship each suffer 1 [Hit] damage. Engagement Phase: At your initiative, each enemy ship at range 0 suffers 1 [Critical Hit] damage.","initiative":0,"stats":[{"type":"agility","value":1},{"type":"hull","value":1}]}
+- **upgrade missile/electrochaffmissiles** `Cost` (last edited 2026-05-31)
+  - live: {"value":10}
+  - upstream: {"value":11}
+- **upgrade missile/electrochaffmissiles** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase, you may spend 1 [Charge] from this card to launch 1 electro-chaff cloud using the (3 [Bank Left]), (4 [Straight]), or (3 [Bank Right]) template. Then place 1 fuse marker on it.
+This card’s [Charge] cannot be recovered
+  - upstream: During the System Phase, you may spend 1 [Charge] from this card to launch 1 electro-chaff cloud using the (3 [Bank Left]), (3 [Bank Right]), or (4 [Straight]) template. Then place 1 fuse marker on it. This card's [Charge] cannot be recovered.
+- **upgrade missile/multimissilepods** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade modification/advancedslam** `Restrictions` (last edited 2026-05-31)
+  - live: [{"action":{"type":"SLAM"}}]
+  - upstream: [{"action":{"type":"SLAM","difficulty":"White"}}]
+- **upgrade modification/hullupgrade** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade modification/staticdischargevanes** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade modification/stealthdevice** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade modification/imperviumplating** `Cost` (last edited 2026-08-17)
+  - live: {"value":0}
+  - upstream: {"value":2}
+- **upgrade modification/synchronizedconsole** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":1}
+- **upgrade modification/delayedfuses** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":1}
+- **upgrade modification/angleddeflectors** `Restrictions` (last edited 2026-05-31)
+  - live: [{"baseSizes":["Small","Medium"]},{"stat":{"type":"shields","value":1}}]
+  - upstream: [{"baseSizes":["Small","Medium"]}]
+- **upgrade modification/angleddeflectors** `Sides[0].restrictions` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"baseSizes":["Small","Medium"]}]
+- **upgrade modification/targetingcomputer** `Cost` (last edited 2026-08-17)
+  - live: {"value":2}
+  - upstream: {"value":1}
+- **upgrade modification/independentcalculations** `Cost` (last edited 2026-05-31)
+  - live: {"value":1}
+  - upstream: {"value":2}
+- **upgrade modification/dropseatbay** `Cost` (last edited 2026-05-31)
+  - live: {"value":0}
+  - upstream: {"value":2}
+- **upgrade modification/dropseatbay** `Sides[0].ability` (last edited 2026-05-31)
+  - live: If you would drop a [Crew] remote using a straight [Straight] template, you may use a bank [Bank Left] or [Bank Right] template of the same speed instead and can align that template's middle line with the hashmark on your ship's left or right side instead of your rear guides. Remove [Device] slot. Add 2 [Crew] slots.
+  - upstream: If you would drop a [Crew] remote using a straight ([Straight]) template, you may use a bank ([Bank Left] or [Bank Right]) template of the same speed instead and can align that template's middle line with the hashmark on your ship's left or right side instead of your rear guides. Remove [Device] slot. Add 2 [Crew] slots.
+- **upgrade modification/burnoutthrusters** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade modification/burnoutthrusters** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you perform a [SLAM] action, lose 1 [Charge]. Then you may gain 1 deplete token to remove 1 disarm token. 
+
+If your [Charge] is inactive, you cannot perform the [SLAM] action.
+  - upstream: After you perform a [SLAM] action, lose 1 [Charge]. Then you may gain 1 deplete token to remove 1 disarm token. If your [Charge] is inactive, you cannot perform the [SLAM] action.
+- **upgrade modification/evasionsequence7-siegeofcoruscant** `Sides[0].title` (last edited 2026-05-31)
+  - live: Evasion Sequence
+  - upstream: Evasion Sequence 7
+- **upgrade modification/ionmaneuveringjet-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you fully execute a Koiogran Turn [Koiogran Turn] maneuver, you may spend 1 [Charge] to perform an action, even while stressed.
+  - upstream: After you fully execute a Koiogran Turn ([Koiogran Turn]) maneuver, you may spend 1 [Charge] to perform an action, even while stressed.
+- **upgrade modification/fuelinjectionoverride-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a [Boost] or [Barrel Roll] action, you may spend 1 [Charge] to use a template of 1 speed higher.
+  - upstream: While you perform a [Boost] or [Barrel Roll] action, you may spend 1 [Charge] to use a template with a speed 1 higher instead.
+- **upgrade modification/manualailerons-tiephphantom** `Sides[0].ability` (last edited 2026-05-31)
+  - live: When you decloak, you may spend 1 [Charge] to use the [2 [Bank Left]) or [2 [Bank Right]) template instead of the [2 [Straight]) template.
+  - upstream: When you decloak, you may spend 1 [Charge] to use the (2 [Bank Left]) or (2 [Bank Right]) template instead of the (2 [Straight]) template.
+- **upgrade modification/advancedwarningsystems-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you are declared the defender of an attack, if a friendly ship at range 0-2 has a lock on the attacker, you may perform a red [evade] action.
+  - upstream: After you are declared the defender of an attack, if a friendly ship at range 0-2 has a lock on the attacker, you may perform a red [Evade] action.
+- **upgrade modification/adaptablepowersystems-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you fully execute a red maneuver or perform a red action, you may spend 1 [Charge]. If you do, you may gain 1 deplete token to remove 1 stress token. Before you engage, you may spend 1 [charge]. If you do, you may gain 1 strain token to remove 1 deplete token.
+  - upstream: After you fully execute a red maneuver or perform a red action, you may spend 1 [Charge]. If you do, you may gain 1 deplete token to remove 1 stress token.
+
+Before you engage, you may spend 1 [Charge]. If you do, you may gain 1 strain token to remove 1 deplete token.
+- **upgrade modification/starboardthrusters-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you reveal a turn ([LeftTurn]) or Segnor's Loop ([sloop left]) maneuver,  you may spend 1 [Charge]. If you do, decrease the difficulty of that maneuver. After you execute a white Segnor's Loop ([sloop left]), gain 1 strain token.
+  - upstream: After you reveal a turn ([Turn Left]) or Segnor's Loop ([Segnor's Loop Left]) maneuver,  you may spend 1 [Charge]. If you do, decrease the difficulty of that maneuver. After you execute a white Segnor's Loop ([Segnor's Loop Left]), gain 1 strain token.
+- **upgrade modification/repulsorliftengines-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a [barrel roll] action, you may gain 1 strain token to use the [left bank] or [right bank] template instead of the [straight] template.
+  - upstream: While you perform a [Barrel Roll] action, you may gain 1 strain token to use the [Bank Left] or [Bank Right] template instead of the [Straight] template.
+- **upgrade sensor/advancedsensors** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade sensor/firecontrolsystem** `Cost` (last edited 2026-08-17)
+  - live: {"value":3}
+  - upstream: {"value":2}
+- **upgrade sensor/trajectorysimulator** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **upgrade sensor/trajectorysimulator** `Cost` (last edited 2026-06-08)
+  - live: {"value":8}
+  - upstream: {"value":10}
+- **upgrade sensor/trajectorysimulator** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade sensor/blanksignature-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While defending, if you are not locked by the attacker, you may spend 1 [Focus] to change 1 result to an [Evade] result.
+  - upstream: While defending, if you are not locked by the attacker, you may spend 1 [Charge] to change 1 [Focus] result to an [Evade] result.
+- **upgrade sensor/homingbeacon-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a [lock] action, you may spend 1 [charge] to ignore range restrictions.
+  - upstream: While you perform a [lock] action, you may spend 1 [charge] to ignore range restrictions.
+
+After you fully execute an advanced maneuver, if there is an enemy ship at range 1-2 in your [Front Arc], you may spend 1 [Charge] to acquire a lock on that ship.
+- **upgrade tacticalrelay/kraken** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":6}
+- **upgrade tacticalrelay/ta175** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade talent/composure** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade talent/intimidation** `Limited` (last edited 2026-06-08)
+  - live: 1
+  - upstream: 0
+- **upgrade talent/intimidation** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade talent/juke** `Limited` (last edited 2026-09-30)
+  - live: 2
+  - upstream: 0
+- **upgrade talent/ruthless** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":1}
+- **upgrade talent/saturationsalvo** `Cost` (last edited 2026-05-31)
+  - live: {"value":6}
+  - upstream: {"value":4}
+- **upgrade talent/selfless** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade talent/squadleader** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":4}
+- **upgrade talent/swarmtactics** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **upgrade talent/trickshot** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":4}
+- **upgrade talent/dedicated** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":5}
+- **upgrade talent/ensnare** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **upgrade talent/snapshot** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **upgrade talent/backwardstailslide** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you boost or barrel roll, if your equipped [Configuration] upgrade has the "(Closed)" side faceup, you can move through and overlap obstacles. After you boost or barrel roll through an obstacle, if you are not at range 0 of it, gain 1 evade token.
+  - upstream: While you boost or barrel roll, if your equipped [Configuration] upgrade has the “(Closed)” side faceup, you can move through and overlap obstacles. After you boost or barrel roll through an obstacle, if you are not at range 0 of it, gain 1 evade token.
+- **upgrade talent/interloperturn** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade talent/feedbackping** `Restrictions` (last edited 2026-05-31)
+  - live: [{"keywords":["TIE"]},{"action":{"type":"Reload"}}]
+  - upstream: [{"action":{"type":"Reload"}},{"keywords":["TIE"]}]
+- **upgrade talent/enduring** `Cost` (last edited 2026-05-31)
+  - live: {"value":3}
+  - upstream: {"value":4}
+- **upgrade talent/enduring** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you defend, if you are not in the attacker's [Bullseye Arc], [Critical Hit] results are neutralized before [Hit] results. 
+
+After you suffer [Critical Hit] damage, you may perform a [Calculate] or [Focus] action on your action bar, even while stressed, treating that action as red.
+  - upstream: While you defend, if you are not in the attacker's [Bullseye Arc], [Critical Hit] results are neutralized before [Hit] results. After you suffer [Critical Hit] damage, you may perform a [Calculate] or [Focus] action on your action bar, even while stressed, treating that action as red.
+- **upgrade talent/noescape-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a primary attack, if there are more friendly ships then other enemy ships at range 0-1 of the defender, you may reroll 1 of your blank results.
+  - upstream: While you perform a primary attack, if there are more friendly ships than other enemy ships at range 0-1 of the defender, you may reroll 1 of your blank results.
+- **upgrade talent/reckless-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a red [Boost] or red [Barrel Roll] action, you may use the 1 [Turn Left] or 1 [Turn Right] template instead. If you do, roll an attack die. On a [Hit]/[Critical Hit] result, gain a stress token.
+  - upstream: While you perform a red [Boost] or a red [Barrel Roll] action, you may use the (1 [Turn Left]) or (1 [Turn Right]) template instead. If you do, roll an attack die. On a [Hit]/[Critical Hit] result, gain a stress token.
+- **upgrade talent/apexpredator-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a primary attack, if the defender's initative is lower than yours, you may reroll 1 attack die.
+  - upstream: While you perform a primary attack, if the defender's initiative is lower than yours, you may reroll 1 attack die.
+- **upgrade talent/aceinthehole-battleoverendor** `Sides[0].title` (last edited 2026-05-31)
+  - live: Ace In The Hole
+  - upstream: Ace in the Hole
+- **upgrade talent/partinggift-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: When you are destroyed, before you are removed, you may spend 1 [Charge] on an equipped [Device] upgrade to drop or launch a bomb using a speed 1 straight or bank template.
+  - upstream: When you are destroyed, before you are removed, you may spend 1 [Charge] on an equipped [Device] upgrade to drop or launch a bomb using a speed 1 straight or bank ([Bank Left], [Straight], [Bank Right]) template.
+- **upgrade talent/heroicsacrifice-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you perform a [Slam] action, roll 5 attack dice. Each large ship, huge ship, and scenario feature at range 0 suffers 1 [Hit] damage for each [Hit]/[Critical Hit] result, bypassing shields.Then this ship is destroyed.
+
+You can perform [Slam] actions, even while stressed.
+  - upstream: After you perform a [SLAM] action, roll 5 attack dice. Each large ship, huge ship, and scenario feature at range 0 suffers 1 [Hit] damage for each [Hit]/[Critical Hit] result, bypassing shields. Then this ship is destroyed. You can perform [SLAM] actions, even while stressed.
+- **upgrade talent/determination-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a primary attack, if the defender is in your [bullseye], you may suffer 1 [hit] to add 1 [focus] result.
+  - upstream: While you perform a primary attack, if the defender is in your [Bullseye Arc], you may suffer 1 [Hit] to add 1 [Focus] result.
+- **upgrade talent/forthecause-evacuationofdqar** `Sides[0].title` (last edited 2026-05-31)
+  - live: For the Cause
+  - upstream: Persistant Tracker
+- **upgrade talent/escortfighter-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While a friendly non-small ship defends, if you are in the attacker's firing arc, you may spend 1 [charge] and gain 1 strain token to add 1 [focus] result to the roll.
+  - upstream: While a friendly non-small ship defends, if you are in the attacker's firing arc, you may spend 1 [Charge] and gain 1 strain token to add 1 [Focus] result to the roll.
+- **upgrade team/tractortechnicians** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the End Phase, each other ship at range 0-1 cannot remove its tractor tokens. Before a tractored enemy ship at range 0-1 reveals its dial, you may spend 1 [Energy]. If you do, while that ship executes its maneuver this activation, it reduces the speed of that maneuver by 1, to a minimum of 1.
+  - upstream: During the End Phase, each other ship at range 0-1 cannot remove its tractor tokens. Before a tractored enemy ship at range 0-1 reveals its dial, you may spend 1 [Energy]. if you do, while that ship executes its maneuver this activation, it reduces the speed of that maneuver by 1, to a minimum of 1.
+- **upgrade team/corsaircrew** `Sides[0].text` (last edited 2026-05-31)
+  - live: none
+  - upstream: While you perform an attack against a standard ship, you may spend 1 [Hit] result. If you do, the defender gains 1 deplete token.
+- **upgrade team/droidcrew** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"action":{"type":"Calculate","difficulty":"White","linked":{"type":"Lock","difficulty":"Red"}},"value":1}]
+- **upgrade tech/primedthrusters** `Cost` (last edited 2026-05-31)
+  - live: {"value":5}
+  - upstream: {"value":6}
+- **upgrade tech/biohexacryptcodes** `Cost` (last edited 2026-05-31)
+  - live: {"value":2}
+  - upstream: {"value":1}
+- **upgrade tech/deuteriumpowercells** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":8}
+- **upgrade tech/sensorbuoysuite** `Sides[0].device` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"name":"Sensor Buoy","type":"Remote","initiative":0,"stats":[{"type":"agility","value":3},{"type":"hull","value":2}],"image":"https://infinitearenas.com/xw2/images/remotes/sensorbuoy.png","text":"First Order sensor buoys are often placed to warn of enemies approaching their hidden fortresses."}
+- **upgrade tech/threatsensors-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you defend, if you are not stressed, you may reroll 1 [focus] result.
+  - upstream: While you defend, if you are not stressed, you may reroll 1 [Focus] result.
+- **upgrade tech/targetingrelay-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After a friendly ship acquires a lock on an enemy ship at range 0-1 of you, you may spend 1 [charge] and gain a stress token. If you do, that friendly ship may gain a calculate token.
+  - upstream: After a friendly ship acquires a lock on an enemy ship at range 0-1 of you, you may spend 1 [Charge] and gain a stress token. If you do, that friendly ship may gain a calculate token.
+- **upgrade tech/interferencearray-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you coordinate a ship, you may spend 1 [charge]. If you do, assign a jam token to an enemy ship at range 0-1 of the coordinated ship.
+  - upstream: After you coordinate a ship, you may spend 1 [Charge]. If you do, assign a jam token to an enemy ship at range 0-1 of the coordinated ship.
+- **upgrade tech/synchronizedhandling-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Before you engage, you may spend 1 [Charge] to gain a [Calculate] token.
+
+After you fully execute a turn [[Turn Left]], bank [[Bank Left]] or [[Segnor's Loop Left]] maneuver, recover 1[Charge].
+  - upstream: Before you engage, you may spend 1 [Charge] to gain a [Calculate] token.
+
+After you fully execute a turn ([Turn Left]), bank ([Bank Left]) or ([Segnor's Loop Left]) maneuver, recover 1[Charge].
+- **upgrade tech/primedoverdrivethrusters-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a red [boost], [barrel roll], or [slam] action, you must use a template 1 speed higher if able. Then, you may gain 1 strain token to remove 1 stress token.
+  - upstream: While you perform a red [Boost], [Barrel Roll], or [SLAM] action, you must use a template 1 speed higher if able. Then, you may gain 1 strain token to remove 1 stress token.
+- **upgrade title/havoc** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade title/ig2000** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade title/marauder** `Cost` (last edited 2026-10-11)
+  - live: {"value":2}
+  - upstream: {"value":0}
+- **upgrade title/misthunter** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade title/moldycrow** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Gain a [Front Arc] primary weapon with a value of "3." During the End Phase, do not remove up to 2 focus tokens.
+  - upstream: Gain a [Front Arc] primary weapon with a value of “3.” During the End Phase, do not remove up to 2 focus tokens.
+- **upgrade title/outrider** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a primary attack at range 3, roll 1 additional attack die. 
+
+While you perform an attack that is obstructed by an obstacle, you may change one of the defender's [Evade] results to a [Focus] result.
+  - upstream: While you perform a primary attack at range 3, roll 1 additional attack die. While you perform an attack that is obstructed by an obstacle, you may change one of the defender's [Evade] results to a [Focus] result.
+- **upgrade title/st321** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade title/shadowcaster** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade title/virago** `Standard` (last edited 2026-06-08)
+  - live: true
+  - upstream: false
+- **upgrade title/assailer** `Extended` (last edited 2026-05-31)
+  - live: false
+  - upstream: true
+- **upgrade title/assailer** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Gunner","value":1},{"stat":"hull","value":2},{"stat":"shields","value":-2}]
+  - upstream: [{"stat":"hull","value":2},{"stat":"shields","value":-2},{"slot":"Gunner","value":1}]
+- **upgrade title/bloodcrow** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Gunner","value":1},{"stat":"shields","value":-1},{"stat":"energy","value":2}]
+  - upstream: [{"stat":"energy","value":2},{"stat":"shields","value":-1},{"slot":"Gunner","value":1}]
+- **upgrade title/brokenhorn** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Crew","value":1},{"slot":"Illicit","value":1}]
+  - upstream: [{"slot":"Illicit","value":1},{"slot":"Crew","value":1}]
+- **upgrade title/dodonnaspride** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Team","value":1},{"slot":"Cargo","value":1},{"stat":"shields","value":-2},{"value":1,"action":{"type":"Evade","linked":{"type":"Coordinate","difficulty":"Red"},"difficulty":"White"}},{"value":1,"action":{"type":"Focus","linked":{"type":"Coordinate","difficulty":"Red"},"difficulty":"White"}}]
+  - upstream: [{"action":{"type":"Evade","difficulty":"White","linked":{"type":"Coordinate","difficulty":"Red"}},"value":1},{"action":{"type":"Focus","difficulty":"White","linked":{"type":"Coordinate","difficulty":"Red"}},"value":1},{"stat":"shields","value":-2},{"slot":"Team","value":1},{"slot":"Cargo","value":1}]
+- **upgrade title/impetuous** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Crew","value":1},{"stat":"shields","value":-2},{"stat":"energy","value":2}]
+  - upstream: [{"stat":"energy","value":2},{"stat":"shields","value":-2},{"slot":"Crew","value":1}]
+- **upgrade title/insatiableworrt** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Cargo","value":1},{"stat":"hull","value":3},{"stat":"shields","value":-1},{"stat":"energy","value":-1}]
+  - upstream: [{"stat":"energy","value":-1},{"stat":"hull","value":3},{"stat":"shields","value":-1},{"slot":"Cargo","value":1}]
+- **upgrade title/jainaslight** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"stat":"energy","value":-1},{"stat":"shields","value":1}]
+- **upgrade title/luminous** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"stat":"shields","value":-1},{"stat":"energy","value":2}]
+  - upstream: [{"stat":"energy","value":2},{"stat":"shields","value":-1}]
+- **upgrade title/merchantone** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Turret","value":1},{"slot":"Team","value":1},{"slot":"Cargo","value":1}]
+  - upstream: [{"action":{"type":"Evade","difficulty":"Red"},"value":1},{"action":{"type":"Coordinate","difficulty":"White"},"value":1},{"slot":"Turret","value":1},{"slot":"Team","value":1},{"slot":"Cargo","value":1}]
+- **upgrade title/quantumstorm** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Team","value":1},{"slot":"Cargo","value":1},{"stat":"energy","value":1}]
+  - upstream: [{"stat":"energy","value":1},{"slot":"Team","value":1},{"slot":"Cargo","value":1}]
+- **upgrade title/suppressor** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Sensor","value":1}]
+  - upstream: [{"stat":"hull","value":-2},{"stat":"shields","value":2},{"slot":"Sensor","value":1}]
+- **upgrade title/tantiveiv** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Crew","value":1},{"slot":"Crew","value":1}]
+  - upstream: [{"slot":"Crew","value":2}]
+- **upgrade title/thunderstrike** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Gunner","value":1},{"stat":"shields","value":-3},{"stat":"hull","value":3}]
+  - upstream: [{"stat":"hull","value":3},{"stat":"shields","value":-3},{"slot":"Gunner","value":1}]
+- **upgrade title/vector** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Crew","value":1},{"slot":"Cargo","value":1}]
+  - upstream: [{"slot":"Cargo","value":1},{"slot":"Crew","value":1}]
+- **upgrade title/slavei-swz82** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["separatistalliance","scumandvillainy"]},{"chassis":["firesprayclasspatrolcraft"]}]
+  - upstream: [{"factions":["scumandvillainy","separatistalliance"]},{"chassis":["firesprayclasspatrolcraft"]}]
+- **upgrade title/nautolansrevenge** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"stat":"energy","value":1},{"stat":"hull","value":-2},{"stat":"shields","value":1}]
+- **upgrade title/grappler** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform a Drill Beak attack at attack range 1, if the defender is tractored, treat it as being at range 0 instead.
+  - upstream: While you perform a Drill Beak attack at range 1, if the defender is tractored, treat it as being range 0 instead.
+- **upgrade title/grappler** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"stat":"hull","value":2},{"stat":"shields","value":-1}]
+- **upgrade title/neimoidiangrasp** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"stat":"shields","value":-2}]
+- **upgrade title/trident** `Sides[0].grants` (last edited 2026-05-31)
+  - live: none
+  - upstream: [{"stat":"energy","value":1}]
+- **upgrade title/nightbrother** `Restrictions` (last edited 2026-05-31)
+  - live: [{"factions":["rebelalliance","scumandvillainy"]},{"chassis":["gauntletfighter"]}]
+  - upstream: [{"factions":["scumandvillainy","rebelalliance"]},{"chassis":["gauntletfighter"]}]
+- **upgrade title/nightbrother** `Standarized` (last edited 2026-05-31)
+  - live: true
+  - upstream: false
+- **upgrade title/nightbrother** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you reveal a non-blue maneuver, if you are stressed, you may spend 2 [Charge] to gain 1 focus or evade token.
+  - upstream: After you reveal a non-blue maneuver, if you are stressed, you may spend 2 [Charge] to gain 1 focus or evade token. Add [Crew] slot.
+- **upgrade title/gauntlet** `Standarized` (last edited 2026-05-31)
+  - live: true
+  - upstream: false
+- **upgrade title/gauntlet** `Sides[0].grants` (last edited 2026-05-31)
+  - live: [{"slot":"Crew","value":1}]
+  - upstream: [{"slot":"Crew","value":-1}]
+- **upgrade title/gauntlet** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase, you may spend 1 [Charge] to repair 1 faceup <strong>Ship</strong> damage card.
+  - upstream: During the System Phase, you may spend 1 [Charge] to repair 1 faceup ship damage card. Add [Crew] slot.
+- **upgrade title/razorcrest** `Sides[0].ability` (last edited 2026-05-31)
+  - live: Setup: Place 1 non-limited [Illicit] upgrade facedown under this card. 
+
+During the System Phase, you may reveal that [Illicit] upgrade and equip it as if it were equipped at Setup (without paying its points cost).
+  - upstream: Setup: Place 1 non-limited [Illicit] upgrade facedown under this card. During the System Phase, you may reveal that [Illicit] upgrade and equip it as if it were equipped at Setup (without paying its points cost).
+- **upgrade title/millenniumfalcon-battleoverendor** `Limited` (last edited 2026-05-31)
+  - live: 0
+  - upstream: 1
+- **upgrade title/millenniumfalcon-battleoverendor** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While attacking or defending, if you have a non-lock red or orange token, you may reroll 1 die.        
+  - upstream: While attacking or defending, if you have a non-lock red or orange token, you may reroll 1 die.
+- **upgrade title/houndstooth-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: While you perform an attack, if you are reinforced and the defender is in the [Full Front Arc] or [Full Rear Arc] matching your reinforce token, you may change 1 of your [Focus] results to a [Hit] result. If the defender is stressed, you may change 1 of your %focus% results to a [Crit] result instead. 
+  - upstream: While you perform an attack, if you are reinforced and the defender is in the [Full Front Arc] or [Full Rear Arc] matching your reinforce token, you may change 1 of your [Focus] results to a [Hit] result. If the defender is stressed, you may change 1 of your [Focus] results to a [Critical Hit] result instead. 
+- **upgrade title/xanadublood-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you decloak, you may choose an enemy ship in your [bullseye]. If you do, that ship gains 1 strain token.
+  - upstream: After you decloak, you may choose an enemy ship in your [Bullseye Arc]. If you do, that ship gains 1 strain token.
+- **upgrade title/virago-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase you may perform a red [roll] or red [boost] action.
+  - upstream: During the System Phase you may perform a red [Barrel Roll] or red [Boost] action.
+- **upgrade title/misthunter-armedanddangerous** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you perform a [cannon] attack, you may gain 1 strain token to perform a bonus primary attack against the same target.
+  - upstream: After you perform a [Cannon] attack, you may gain 1 strain token to perform a bonus primary attack against the same target.
+- **upgrade title/blackone-evacuationofdqar** `Sides[0].ability` (last edited 2026-05-31)
+  - live: After you perform a [slam] action, lose 1[charge]. If this upgrade has 0 active [charges], you cannot perform the [slam] action.
+  - upstream: After you perform a [SLAM] action, lose 1[Charge]. If this upgrade has 0 active [Charge], you cannot perform the [SLAM] action.
+- **upgrade torpedo/homingtorpedoes** `Limited` (last edited 2026-06-08)
+  - live: 2
+  - upstream: 0
+- **upgrade torpedo/advprotontorpedoes** `Cost` (last edited 2026-05-31)
+  - live: {"value":7}
+  - upstream: {"value":9}
+- **upgrade torpedo/protontorpedoes** `Limited` (last edited 2026-06-08)
+  - live: 3
+  - upstream: 0
+- **upgrade torpedo/trackingtorpedoes** `Sides[0].ability` (last edited 2026-05-31)
+  - live: During the System Phase, you may spend up to 3 [Charge] to launch that many tracking torpedoes using the ([Bank Left] 3], ([Straight] 4], and ([Bank Right] 3] templates. Each device must use a separate template. Then each device may acquire a lock on an object you have locked, ignoring range restrictions.
+  - upstream: During the System Phase, you may spend up to 3 [Charge] to launch that many tracking torpedoes using the (3 [Bank Left]), (4 [Straight]), and (3 [Bank Right]) templates. Each device must use a seperate template. Then each device may acquire a lock on an object you have locked, ignoring range restrictions. This card's [Charge] cannot be recovered.
+- **upgrade torpedo/trackingtorpedoes** `Sides[0].charges` (last edited 2026-05-31)
+  - live: none
+  - upstream: {"value":3,"recovers":0}
+- **condition listeningdevice** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/listeningdevice.png
+- **condition rattled** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/rattled.png
+- **condition suppressivefire** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/suppressivefire.png
+- **condition decoyed** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/decoyed.png
+- **condition compromisingintel** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/compromisingintel.png
+- **condition itstheresistance** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/itstheresistance.png
+- **condition fearfulprey** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/fearfulprey.png
+- **condition youdbettermeanbusiness** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/youdbettermeanbusiness.png
+- **condition youshouldthankme** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/youshouldthankme.png
+- **condition falsefriend** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/falsefriend.png
+- **condition mercilesspursuit** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/mercilesspursuit.png
+- **condition markedforelimination** `Image` (last edited unknown)
+  - live: null
+  - upstream: https://infinitearenas.com/xw2/images/conditions/markedforelimination.png

@@ -1,10 +1,11 @@
 /**
- * Syncs a xwing-data2-legacy release into the live database. Without --apply it only reports, over
- * a read-only connection.
+ * Syncs an xwing-data2 release (XWA or Legacy) into the live database. Without --apply it only
+ * reports, over a read-only connection.
  *
  * Usage:
  *   bun run sync:legacy --ref 3.13.0 --out report.md             report what would change
  *   bun run sync:legacy --ref 3.13.0 --out report.md --apply     apply it
+ *   bun run sync:xwa --ref 4.0 --out report.md                   same, for XWA
  *
  * Fields are compared against the release in GameDataVersions.UpstreamVersion, and only fields that
  * upstream changed since then are touched. Hand edits are kept and listed. Before anything has been
@@ -35,24 +36,42 @@ import {
   reconcile,
 } from './sync/normalize';
 
-const REPO = 'https://raw.githubusercontent.com/SogeMoge/xwing-data2-legacy';
-const RULESET = 'legacy';
-
-/** Upstream ships whose xws differs from the row we already have. */
-const SHIP_ALIASES: Record<string, string> = {
-  'firstorder/upsilonclasscommandshuttle': 'upsilonclassshuttle',
+type RulesetConfig = {
+  repo: string;
+  /** Upstream ships whose xws differs from the row we already have. */
+  shipAliases: Record<string, string>;
+  /** Upstream pilots whose xws differs from the row we keep, because saved lists use our ID. */
+  pilotAliases: Record<string, string>;
+  /** Upstream values we have decided not to take, by `<entity> <id> <field>`. */
+  skippedFields: Record<string, string>;
 };
 
-/** Upstream pilots whose xws differs from the row we keep, because saved lists use our ID. */
-const PILOT_ALIASES: Record<string, string> = {
-  'galacticempire/whisper-pnp-lsl': 'galacticempire/whisper-pnp-ls',
+const CONFIGS: Record<string, RulesetConfig> = {
+  legacy: {
+    repo: 'https://raw.githubusercontent.com/SogeMoge/xwing-data2-legacy',
+    shipAliases: { 'firstorder/upsilonclasscommandshuttle': 'upsilonclassshuttle' },
+    pilotAliases: { 'galacticempire/whisper-pnp-lsl': 'galacticempire/whisper-pnp-ls' },
+    skippedFields: {
+      'pilot rebelalliance/leebo-swz103-rebelalliance ShipActions':
+        'upstream drops the linked Rotate Arc on this card only, every sibling card keeps it',
+    },
+  },
+  xwa: {
+    repo: 'https://raw.githubusercontent.com/gregkash16/xwing-data2',
+    shipAliases: {},
+    pilotAliases: {},
+    skippedFields: {},
+  },
 };
 
-/** Upstream values we have decided not to take, by `<entity> <id> <field>`. */
-const SKIPPED_FIELDS: Record<string, string> = {
-  'pilot rebelalliance/leebo-swz103-rebelalliance ShipActions':
-    'upstream drops the linked Rotate Arc on this card only, every sibling card keeps it',
-};
+const RULESET = process.argv[process.argv.indexOf('--ruleset') + 1];
+const CONFIG = CONFIGS[RULESET];
+if (!CONFIG) throw new Error(`--ruleset must be one of ${Object.keys(CONFIGS).join(', ')}`);
+const { repo: REPO, shipAliases: SHIP_ALIASES, pilotAliases: PILOT_ALIASES, skippedFields: SKIPPED_FIELDS } = CONFIG;
+
+// Cost is an integer on pilots but jsonb on upgrades.
+const isJsonColumn = (entity: Entity, column: string) =>
+  JSON_COLUMNS.has(column) || (entity === 'upgrade' && column === 'Cost');
 
 const JSON_COLUMNS = new Set([
   'Dial',
@@ -68,7 +87,6 @@ const JSON_COLUMNS = new Set([
   'Keywords',
   'StandardLoadout',
   'PilotStats',
-  'Cost',
   'Sides',
   'Restrictions',
 ]);
@@ -273,7 +291,7 @@ const applyPlan = async (sql: postgres.Sql, plan: RowPlan[], ref: string) => {
 
       const update: Raw = {};
       for (const [column, value] of Object.entries(buildUpdate(current, row.apply))) {
-        update[column] = JSON_COLUMNS.has(column) && value !== null ? tx.json(value) : value;
+        update[column] = isJsonColumn(row.entity, column) && value !== null ? tx.json(value) : value;
       }
       // Conditions have no UpdatedAt column.
       if (row.entity !== 'condition') update.UpdatedAt = now;
@@ -293,7 +311,7 @@ const main = async () => {
   const out = argument('out');
   const shouldApply = process.argv.includes('--apply');
   const baseline = process.argv.includes('--baseline');
-  if (!ref || !out) throw new Error('Usage: bun run sync:legacy --ref <release tag> --out <report.md> [--apply] [--baseline]');
+  if (!ref || !out) throw new Error(`Usage: bun run sync:${RULESET} --ref <release tag> --out <report.md> [--apply] [--baseline]`);
   if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL is required');
 
   const sql = postgres(process.env.DATABASE_URL, {
@@ -346,7 +364,7 @@ const main = async () => {
   );
 
   const report = [
-    `# Legacy sync: ${ref} (manifest ${target.version}), ${shouldApply ? 'applied' : 'dry run'}`,
+    `# ${RULESET} sync: ${ref} (manifest ${target.version}), ${shouldApply ? 'applied' : 'dry run'}`,
     `Compared against ${syncedVersion ? `release ${syncedVersion}` : 'nothing, this is the baseline sync'}. Existing images are kept, upstream images only fill empty values.`,
     `## To apply\n\n| Field | Real | Cosmetic |\n|---|---|---|\n${countRows || '| None | | |'}`,
     `## Problems\n\n${problems.map(problem => `- ${problem}`).join('\n') || 'None'}`,

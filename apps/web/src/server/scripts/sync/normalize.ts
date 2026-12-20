@@ -45,6 +45,8 @@ const PILOT_KEYS = [
   'engagement',
   'loadout',
   'restricted',
+  // XWA upstream calls the caption `subtitle`.
+  'subtitle',
 ];
 const UPGRADE_KEYS = [
   'name',
@@ -200,7 +202,7 @@ export const normalizePilot = (raw: Raw): Raw => {
   assertKnown(raw, PILOT_KEYS, `pilot ${raw.xws}`);
   return {
     Name: raw.name,
-    Caption: raw.caption ?? null,
+    Caption: raw.caption ?? raw.subtitle ?? null,
     Cost: raw.cost,
     Loadout: raw.loadout ?? null,
     Initiative: raw.initiative,
