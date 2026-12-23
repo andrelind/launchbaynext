@@ -5,7 +5,7 @@ export default {
     name: IS_DEV ? 'LBN (dev)' : 'Launch Bay Next',
     slug: 'lbn',
     scheme: 'lbn',
-    version: '4.2.0',
+    version: '4.2.1',
     runtimeVersion: { policy: 'appVersion' },
     orientation: 'portrait',
     icon: './assets/icon.png',
@@ -18,7 +18,7 @@ export default {
     },
     assetBundlePatterns: ['**/*'],
     ios: {
-      buildNumber: '1',
+      buildNumber: '2',
       supportsTablet: true,
       bundleIdentifier: IS_DEV ? 'se.andrelind.launch-bay-2.dev' : 'se.andrelind.launch-bay-2',
       associatedDomains: ['applinks:launchbaynext.app'],
@@ -27,7 +27,7 @@ export default {
       },
     },
     android: {
-      versionCode: 55,
+      versionCode: 56,
       package: IS_DEV ? 'com.launchbaynext.dev' : 'com.launchbaynext',
       adaptiveIcon: {
         foregroundImage: './assets/adaptive-icon.png',
@@ -47,6 +47,9 @@ export default {
       'expo-web-browser',
       'expo-router',
       ['expo-drawable-assets', './assets/drawables'],
+      'expo-image',
+      'expo-splash-screen',
+      'expo-status-bar',
     ],
     extra: {
       eas: {
