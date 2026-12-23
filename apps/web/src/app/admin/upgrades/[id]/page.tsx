@@ -161,7 +161,8 @@ const FACTION_KEY_LABELS: Record<string, string> = {
 
 const RESTRICTION_FIELD_TYPES = [
     'factions', 'baseSizes', 'chassis', 'arcs', 'action', 'sides', 'equipped',
-    'keywords', 'character', 'solitary', 'non-limited', 'initiative', 'stat', 'shipAbility',
+    'keywords', 'keywordsInSquad', 'character', 'pilot', 'solitary', 'limited', 'non-limited', 'initiative', 'stat',
+    'shipAbility',
 ] as const;
 
 type RestrictionFieldType = typeof RESTRICTION_FIELD_TYPES[number];
@@ -175,8 +176,11 @@ const RESTRICTION_FIELD_LABELS: Record<RestrictionFieldType, string> = {
     sides: 'Force Sides',
     equipped: 'Equipped Slots',
     keywords: 'Keywords',
-    character: 'Character',
+    keywordsInSquad: 'Keywords in Squad',
+    character: 'Character in Squad',
+    pilot: 'Pilot',
     solitary: 'Solitary',
+    limited: 'Limited',
     'non-limited': 'Non-Limited',
     initiative: 'Initiative',
     stat: 'Stat',
@@ -195,8 +199,11 @@ interface RestrictionGroupState {
     sides: string[];
     equipped: string[];
     keywords: string[];
+    keywordsInSquad: string[];
     character: string[];
+    pilot: string[];
     solitary: boolean;
+    limited: boolean;
     nonLimited: boolean;
     hasInitiative: boolean;
     initiativeMin: string;
@@ -212,8 +219,8 @@ function emptyRestrictionGroup(): RestrictionGroupState {
         enabledFields: [],
         factions: [], baseSizes: [], chassis: [], arcs: [],
         hasAction: false, actionType: 'Focus', actionDifficulty: '',
-        sides: [], equipped: [], keywords: [], character: [],
-        solitary: false, nonLimited: false,
+        sides: [], equipped: [], keywords: [], keywordsInSquad: [], character: [], pilot: [],
+        solitary: false, limited: false, nonLimited: false,
         hasInitiative: false, initiativeMin: '', initiativeMax: '',
         hasStat: false, statType: 'attack', statValue: '1',
         shipAbility: [],
@@ -230,8 +237,11 @@ function restrictionGroupFromData(r: any): RestrictionGroupState {
     if (Array.isArray(r.sides) && r.sides.length > 0) enabled.push('sides');
     if (Array.isArray(r.equipped) && r.equipped.length > 0) enabled.push('equipped');
     if (Array.isArray(r.keywords) && r.keywords.length > 0) enabled.push('keywords');
+    if (Array.isArray(r.keywordsInSquad) && r.keywordsInSquad.length > 0) enabled.push('keywordsInSquad');
     if (Array.isArray(r.character) && r.character.length > 0) enabled.push('character');
+    if (Array.isArray(r.pilot) && r.pilot.length > 0) enabled.push('pilot');
     if (r.solitary) enabled.push('solitary');
+    if (r.limited) enabled.push('limited');
     if (r['non-limited']) enabled.push('non-limited');
     if (r.initiative) enabled.push('initiative');
     if (r.stat) enabled.push('stat');
@@ -249,8 +259,11 @@ function restrictionGroupFromData(r: any): RestrictionGroupState {
         sides: Array.isArray(r.sides) ? r.sides : [],
         equipped: Array.isArray(r.equipped) ? r.equipped : [],
         keywords: Array.isArray(r.keywords) ? r.keywords : [],
+        keywordsInSquad: Array.isArray(r.keywordsInSquad) ? r.keywordsInSquad : [],
         character: Array.isArray(r.character) ? r.character : [],
+        pilot: Array.isArray(r.pilot) ? r.pilot : [],
         solitary: !!r.solitary,
+        limited: !!r.limited,
         nonLimited: !!r['non-limited'],
         hasInitiative: !!r.initiative,
         initiativeMin: r.initiative?.min?.toString() ?? '',
@@ -276,8 +289,11 @@ function restrictionGroupToData(g: RestrictionGroupState): any {
     if (g.sides.length > 0) result.sides = g.sides;
     if (g.equipped.length > 0) result.equipped = g.equipped;
     if (g.keywords.length > 0) result.keywords = g.keywords;
+    if (g.keywordsInSquad.length > 0) result.keywordsInSquad = g.keywordsInSquad;
     if (g.character.length > 0) result.character = g.character;
+    if (g.pilot.length > 0) result.pilot = g.pilot;
     if (g.solitary) result.solitary = true;
+    if (g.limited) result.limited = true;
     if (g.nonLimited) result['non-limited'] = true;
     if (g.hasInitiative) {
         const init: any = {};
@@ -289,6 +305,55 @@ function restrictionGroupToData(g: RestrictionGroupState): any {
     if (g.shipAbility.length > 0) result.shipAbility = g.shipAbility;
     // Only return if there's at least one field set
     return Object.keys(result).length > 0 ? result : null;
+}
+
+function TagListField({
+    label,
+    placeholder,
+    values,
+    onChange,
+}: {
+    label: string;
+    placeholder: string;
+    values: string[];
+    onChange: (values: string[]) => void;
+}) {
+    const [draft, setDraft] = useState('');
+    const add = () => {
+        const v = draft.trim();
+        if (v) onChange([...values, v]);
+        setDraft('');
+    };
+    return (
+        <div>
+            <Label className="text-xs">{label}</Label>
+            <div className="flex flex-wrap gap-2 mt-1">
+                {values.map((value, i) => (
+                    <Badge key={`${value}-${i}`} variant="secondary" className="gap-1 h-6 text-xs">
+                        {value}
+                        <button type="button" onClick={() => onChange(values.filter((_, idx) => idx !== i))} className="ml-0.5 hover:text-destructive">
+                            <XCircleIcon className="w-3 h-3" />
+                        </button>
+                    </Badge>
+                ))}
+                <div className="flex gap-1">
+                    <Input
+                        value={draft}
+                        onChange={e => setDraft(e.target.value)}
+                        onKeyDown={e => {
+                            if (e.key === 'Enter') {
+                                e.preventDefault();
+                                add();
+                            }
+                        }}
+                        placeholder={placeholder}
+                        className="w-[160px] h-6 text-xs"
+                    />
+                    <Button type="button" variant="outline" size="sm" className="h-6 text-xs" onClick={add}>Add</Button>
+                </div>
+            </div>
+        </div>
+    );
 }
 
 const GRANT_KINDS = ['slot', 'stat', 'action', 'arc'] as const;
@@ -1396,8 +1461,11 @@ export default function UpgradeEditPage() {
                                         case 'sides': updates.sides = []; break;
                                         case 'equipped': updates.equipped = []; break;
                                         case 'keywords': updates.keywords = []; break;
+                                        case 'keywordsInSquad': updates.keywordsInSquad = []; break;
                                         case 'character': updates.character = []; break;
+                                        case 'pilot': updates.pilot = []; break;
                                         case 'solitary': updates.solitary = false; break;
+                                        case 'limited': updates.limited = false; break;
                                         case 'non-limited': updates.nonLimited = false; break;
                                         case 'initiative': updates.hasInitiative = false; break;
                                         case 'stat': updates.hasStat = false; break;
@@ -1413,6 +1481,7 @@ export default function UpgradeEditPage() {
                                     switch (field) {
                                         case 'action': updates.hasAction = true; break;
                                         case 'solitary': updates.solitary = true; break;
+                                        case 'limited': updates.limited = true; break;
                                         case 'non-limited': updates.nonLimited = true; break;
                                         case 'initiative': updates.hasInitiative = true; break;
                                         case 'stat': updates.hasStat = true; break;
@@ -1638,6 +1707,22 @@ export default function UpgradeEditPage() {
                                                                 </div>
                                                             </div>
                                                         )}
+                                                        {field === 'keywordsInSquad' && (
+                                                            <TagListField
+                                                                label="Keywords in Squad"
+                                                                placeholder="Add keyword..."
+                                                                values={group.keywordsInSquad}
+                                                                onChange={keywordsInSquad => updateRestrictionGroup(gi, { keywordsInSquad })}
+                                                            />
+                                                        )}
+                                                        {field === 'pilot' && (
+                                                            <TagListField
+                                                                label="Pilot name (this ship)"
+                                                                placeholder="Add pilot name..."
+                                                                values={group.pilot}
+                                                                onChange={pilot => updateRestrictionGroup(gi, { pilot })}
+                                                            />
+                                                        )}
                                                         {field === 'shipAbility' && (
                                                             <div>
                                                                 <Label className="text-xs">Ship Ability</Label>
@@ -1665,6 +1750,11 @@ export default function UpgradeEditPage() {
                                                         {field === 'solitary' && (
                                                             <div className="flex items-center gap-1 text-xs pt-1">
                                                                 <Label className="text-xs">Solitary</Label>
+                                                            </div>
+                                                        )}
+                                                        {field === 'limited' && (
+                                                            <div className="flex items-center gap-1 text-xs pt-1">
+                                                                <Label className="text-xs">Limited</Label>
                                                             </div>
                                                         )}
                                                         {field === 'non-limited' && (

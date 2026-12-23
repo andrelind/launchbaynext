@@ -200,6 +200,8 @@ export const upgradesForSlot2 = (
           found = true;
         } else if (res['non-limited'] && ship.pilot?.limited === 0) {
           found = true;
+        } else if (res.limited && (ship.pilot?.limited ?? 0) > 0) {
+          found = true;
         } else if (ship.stats.find(s => res.stat && s.type === res.stat.type && s.value >= res.stat.value)) {
           found = true;
         } else if (res.initiative && ship?.pilot) {
@@ -237,6 +239,11 @@ export const upgradesForSlot2 = (
         }
 
         if (res.keywordsInSquad && ships.some(s => hasKeyword(s, res.keywordsInSquad!))) {
+          found = true;
+        }
+
+        // Unlike character, which matches anyone in the squad, pilot only matches this ship's pilot.
+        if (res.pilot && ship.pilot && res.pilot.includes(ship.pilot.name)) {
           found = true;
         }
 

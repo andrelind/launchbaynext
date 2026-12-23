@@ -114,6 +114,12 @@ export const UpgradeComponent: FC<Props> = ({
           </Text>
         );
       }
+      if (r.pilot) {
+        res.push(`Pilot: ${r.pilot.join(' or ')}`);
+      }
+      if (r.limited) {
+        res.push('Limited');
+      }
       if (r['non-limited']) {
         res.push('Non limited');
       }

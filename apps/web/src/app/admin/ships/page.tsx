@@ -16,6 +16,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useAdminTrpc } from '../_trpc';
+import { useStoredFilters } from '../_useStoredFilters';
 
 const FACTIONS = [
     'Rebel Alliance',
@@ -32,9 +33,15 @@ export default function ShipsPage() {
     const router = useRouter();
     const [ships, setShips] = useState<any[]>([]);
     const [loading, setLoading] = useState(false);
-    const [ruleset, setRuleset] = useState<'xwa' | 'legacy'>('xwa');
-    const [faction, setFaction] = useState<string>('');
-    const [search, setSearch] = useState('');
+    const { filters, setFilter, ready } = useStoredFilters('ships', {
+        ruleset: 'xwa' as 'xwa' | 'legacy',
+        faction: '',
+        search: '',
+    });
+    const { ruleset, faction, search } = filters;
+    const setRuleset = (value: 'xwa' | 'legacy') => setFilter('ruleset', value);
+    const setFaction = (value: string) => setFilter('faction', value);
+    const setSearch = (value: string) => setFilter('search', value);
 
     const shouldFetch = faction !== '' || search.length >= 2;
 
@@ -59,9 +66,9 @@ export default function ShipsPage() {
     };
 
     useEffect(() => {
-        loadShips();
+        if (ready) loadShips();
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [ruleset, faction]);
+    }, [ruleset, faction, ready]);
 
     return (
         <div>

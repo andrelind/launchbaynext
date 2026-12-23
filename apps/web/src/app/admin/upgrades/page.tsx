@@ -16,6 +16,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useAdminTrpc } from '../_trpc';
+import { useStoredFilters } from '../_useStoredFilters';
 
 const SLOTS = [
     'astromech', 'cannon', 'cargo', 'command', 'configuration', 'crew',
@@ -29,9 +30,15 @@ export default function UpgradesPage() {
     const router = useRouter();
     const [upgrades, setUpgrades] = useState<any[]>([]);
     const [loading, setLoading] = useState(false);
-    const [ruleset, setRuleset] = useState<'xwa' | 'legacy'>('xwa');
-    const [slot, setSlot] = useState<string>('');
-    const [search, setSearch] = useState('');
+    const { filters, setFilter, ready } = useStoredFilters('upgrades', {
+        ruleset: 'xwa' as 'xwa' | 'legacy',
+        slot: '',
+        search: '',
+    });
+    const { ruleset, slot, search } = filters;
+    const setRuleset = (value: 'xwa' | 'legacy') => setFilter('ruleset', value);
+    const setSlot = (value: string) => setFilter('slot', value);
+    const setSearch = (value: string) => setFilter('search', value);
 
     const shouldFetch = slot !== '' || search.length >= 2;
 
@@ -56,9 +63,9 @@ export default function UpgradesPage() {
     };
 
     useEffect(() => {
-        loadUpgrades();
+        if (ready) loadUpgrades();
         // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [ruleset, slot]);
+    }, [ruleset, slot, ready]);
 
     const getTitle = (upgrade: any) => {
         const sides = upgrade.Sides as any[];

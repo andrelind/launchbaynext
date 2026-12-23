@@ -1,0 +1,112 @@
+# XWA legality restore, applied
+
+## Restored to the value from before the 4.0 baseline sync (72)
+
+- pilot rebelalliance/mandalorianresistancepilot Limited: `0` → `1`
+- pilot rebelalliance/treborzednem-epicsl Initiative: `0` → `7`
+- pilot scumandvillainy/ig88a Standard: `false` → `true`
+- pilot scumandvillainy/cikatrovizago-epicsl Initiative: `0` → `7`
+- pilot scumandvillainy/hondoohnaka Slots: `["Cannon","Cannon","Missile","Crew","Device","Illicit","Illicit","Modification","Title"]` → `["Cannon","Crew","Illicit","Missile","Modification","Device","Title"]`
+- pilot scumandvillainy/sorctormo-epicsl Initiative: `0` → `8`
+- pilot galacticempire/rikvirgilio-epicsl Initiative: `0` → `7`
+- pilot galacticempire/idenversio-epicsl Initiative: `0` → `8`
+- pilot galacticempire/academypilot Slots: `["Modification"]` → `[]`
+- pilot resistance/orafdesyk-epicsl Initiative: `0` → `7`
+- pilot resistance/hansolo-scavengedyt1300 Standard: `false` → `true`
+- pilot firstorder/epsilonsquadroncadet Slots: `["Tech"]` → `[]`
+- pilot separatistalliance/haorchallprototype-siegeofcoruscant Limited: `1` → `2`
+- pilot separatistalliance/dbs404 Slots: `["Torpedo","Missile","Device","Modification","Configuration"]` → `["Modification","Device","Configuration","Torpedo"]`
+- pilot separatistalliance/phlacarphoccprototype Standard: `false` → `true`
+- pilot separatistalliance/dis347 Slots: `["Talent","Sensor","Missile","Modification","Modification","Configuration"]` → `["Talent","Sensor","Modification","Modification","Missile","Cannon","Configuration"]`
+- pilot separatistalliance/asajjventress-epicsl Initiative: `0` → `8`
+- pilot separatistalliance/deathwatchwarrior Initiative: `1` → `2`
+- pilot galacticrepublic/saeseetiin-delta7baethersprite Standard: `false` → `true`
+- pilot galacticrepublic/oddball-nimbusclassvwing Keywords: `["Clone"]` → `["Clone","TIE"]`
+- pilot galacticrepublic/contrail Keywords: `["Clone"]` → `["Clone","TIE"]`
+- pilot galacticrepublic/klick Keywords: `["Clone"]` → `["Clone","TIE"]`
+- pilot galacticrepublic/shadowsquadronescort Keywords: `["Clone"]` → `["Clone","TIE"]`
+- pilot galacticrepublic/klick-siegeofcoruscant Keywords: `["Clone"]` → `["Clone","TIE"]`
+- pilot galacticrepublic/contrail-siegeofcoruscant Keywords: `["Clone"]` → `["Clone","TIE"]`
+- pilot galacticrepublic/reapersquadronscout Slots: `["Talent","Sensor"]` → `["Talent","Modification","Sensor"]`
+- upgrade astromech/l4er5 Restrictions: `[{"action":{"type":"Rotate Arc"},"factions":["resistance"]}]` → `[{"factions":["resistance"]},{"action":{"type":"Rotate Arc"}}]`
+- upgrade astromech/r2a3-battleoverendor Limited: `1` → `0`
+- upgrade astromech/stabilizingastromech-battleoverendor Limited: `1` → `0`
+- upgrade astromech/modifiedr4punit-battleoverendor Limited: `1` → `0`
+- upgrade configuration/swivelwing Standarized: `false` → `true`
+- upgrade configuration/delta7b Restrictions: `[{"chassis":["delta7aethersprite"]}]` → `[{"chassis":["delta7aethersprite"]},{"baseSizes":["Huge"]}]`
+- upgrade configuration/corsairrefit Extended: `true` → `false`
+- upgrade configuration/enhancedjammingsuite Standarized: `false` → `true`
+- upgrade crew/generalhux Restrictions: `[{"factions":["firstorder"]}]` → `[{"factions":["firstorder"]},{"action":{"type":"Coordinate"}}]`
+- upgrade crew/seasonednavigator Standard: `false` → `true`
+- upgrade crew/supremeleadersnoke Standard: `false` → `true`
+- upgrade crew/tobiasbeckett Standard: `false` → `true`
+- upgrade crew/kaydelconnix Standard: `false` → `true`
+- upgrade crew/torynfarr Extended: `true` → `false`
+- upgrade crew/jangofett Restrictions: `[{"factions":["scumandvillainy","separatistalliance"]}]` → `[{"factions":["separatistalliance","scumandvillainy"]}]`
+- upgrade crew/zamwesell Restrictions: `[{"factions":["scumandvillainy","separatistalliance"]}]` → `[{"factions":["separatistalliance","scumandvillainy"]}]`
+- upgrade crew/protectorategleb Restrictions: `[{"factions":["scumandvillainy","galacticempire","firstorder"]}]` → `[{"factions":["galacticempire","firstorder","scumandvillainy"]}]`
+- upgrade crew/primeministeralmec Restrictions: `[{"factions":["scumandvillainy","galacticrepublic"]}]` → `[{"factions":["galacticrepublic","scumandvillainy"]}]`
+- upgrade crew/bokatankryze-rebel-scum Restrictions: `[{"factions":["scumandvillainy","rebelalliance"]}]` → `[{"factions":["rebelalliance","scumandvillainy"]}]`
+- upgrade crew/talmerrik Standard: `false` → `true`
+- upgrade crew/fennrau Restrictions: `[{"factions":["scumandvillainy","rebelalliance"]}]` → `[{"factions":["rebelalliance","scumandvillainy"]}]`
+- upgrade crew/ahsokatano-crew Restrictions: `[{"factions":["scumandvillainy","galacticrepublic"]}]` → `[{"factions":["galacticrepublic","scumandvillainy"]}]`
+- upgrade device/electroprotonbomb Restrictions: `[{"action":{"type":"Reload","difficulty":"White"}}]` → `[{"action":{"type":"Reload"}}]`
+- upgrade gunner/dt798 Limited: `0` → `1`
+- upgrade hardpoint/tractortentacles Restrictions: `[{"baseSizes":["Huge"]},{"chassis":["tridentclassassaultship"]}]` → `[{"chassis":["tridentclassassaultship"]}]`
+- upgrade hardpoint/tractortentacles Sides[1].slots: `["Hardpoint"]` → `[]`
+- upgrade hardpoint/protoncannonbattery Sides[1].slots: `["Hardpoint","Cargo"]` → `[]`
+- upgrade hardpoint/enhancedpropulsion Restrictions: `[{"baseSizes":["Huge"]},{"chassis":["tridentclassassaultship"]}]` → `[{"chassis":["tridentclassassaultship"]}]`
+- upgrade hardpoint/enhancedpropulsion Sides[1].slots: `["Hardpoint","Cargo"]` → `[]`
+- upgrade hardpoint/drillbeak Restrictions: `[{"baseSizes":["Huge"]},{"chassis":["tridentclassassaultship"]}]` → `[{"chassis":["tridentclassassaultship"]}]`
+- upgrade hardpoint/drillbeak Sides[1].slots: `["Hardpoint","Cargo"]` → `[]`
+- upgrade hyperdrive/syliure31hyperdrive Extended: `false` → `true`
+- upgrade illicit/quickreleaselocks Extended: `true` → `false`
+- upgrade illicit/saboteursmap Extended: `true` → `false`
+- upgrade illicit/scannerbaffler Extended: `true` → `false`
+- upgrade illicit/babufrik Restrictions: `[{"factions":["scumandvillainy","resistance"]}]` → `[{"factions":["resistance","scumandvillainy"]}]`
+- upgrade missile/energyshellcharges Sides[0].slots: `["Missile"]` → `["Missile","Modification"]`
+- upgrade modification/advancedslam Restrictions: `[{"action":{"type":"SLAM","difficulty":"White"}}]` → `[{"action":{"type":"SLAM"}}]`
+- upgrade modification/angleddeflectors Restrictions: `[{"baseSizes":["Small","Medium"]}]` → `[{"baseSizes":["Small","Medium"]},{"stat":{"type":"shields","value":1}}]`
+- upgrade modification/angleddeflectors Sides[0].restrictions: `[{"baseSizes":["Small","Medium"]}]` → `null`
+- upgrade talent/ensnare Limited: `0` → `2`
+- upgrade title/assailer Extended: `true` → `false`
+- upgrade title/nightbrother Restrictions: `[{"factions":["scumandvillainy","rebelalliance"]},{"chassis":["gauntletfighter"]}]` → `[{"factions":["rebelalliance","scumandvillainy"]},{"chassis":["gauntletfighter"]}]`
+- upgrade title/nightbrother Standarized: `false` → `true`
+- upgrade title/gauntlet Standarized: `false` → `true`
+- upgrade title/millenniumfalcon-battleoverendor Limited: `1` → `0`
+
+## Restrictions (5)
+
+- slavei: `[{"factions":["scumandvillainy"]},{"chassis":["firesprayclasspatrolcraft"]},{"character":["Boba Fett","Jango Fett"]}]` → `[{"factions":["scumandvillainy"]},{"chassis":["firesprayclasspatrolcraft"]},{"pilot":["Boba Fett","Jango Fett"]}]`
+- slavei-swz82: `[{"factions":["scumandvillainy","separatistalliance"]},{"chassis":["firesprayclasspatrolcraft"]},{"character":["Boba Fett","Aurra Sing","Hondo Ohnaka","Zam Wesell","Jango Fett"]}]` → `[{"factions":["scumandvillainy","separatistalliance"]},{"chassis":["firesprayclasspatrolcraft"]},{"pilot":["Boba Fett","Aurra Sing","Hondo Ohnaka","Zam Wesell","Jango Fett"]}]`
+- marauder: `[{"factions":["scumandvillainy"]},{"chassis":["firesprayclasspatrolcraft"]},{"character":["Kath Scarlet"]}]` → `[{"factions":["scumandvillainy"]},{"chassis":["firesprayclasspatrolcraft"]},{"pilot":["Kath Scarlet"]}]`
+- andrasta: `[{"factions":["scumandvillainy"]},{"chassis":["firesprayclasspatrolcraft"]},{"character":["Emon Azzameen"]}]` → `[{"factions":["scumandvillainy"]},{"chassis":["firesprayclasspatrolcraft"]},{"pilot":["Emon Azzameen"]}]`
+- intimidation: `[{"baseSizes":["Small","Medium"]}]` → `[{"baseSizes":["Small","Medium"]},{"limited":true}]`
+
+## Changed in admin since the sync, kept as they are (25)
+
+- pilot rebelalliance/esegetuketu Slots: now `["Torpedo","Missile","Crew","Device","Modification","Gunner","Device","Modification","Configuration"]`, before the sync `["Torpedo","Missile","Missile","Device","Device","Modification","Gunner","Crew"]`
+- pilot rebelalliance/mirandadoni Slots: now `["Torpedo","Missile","Crew","Device","Device","Modification","Gunner","Modification","Talent","Configuration"]`, before the sync `["Torpedo","Missile","Missile","Device","Device","Modification","Gunner","Crew","Talent"]`
+- pilot rebelalliance/wardensquadronpilot Slots: now `["Torpedo","Missile","Device","Device","Gunner","Modification","Crew","Modification","Configuration"]`, before the sync `["Torpedo","Missile","Missile","Device","Device","Modification","Gunner","Crew"]`
+- pilot rebelalliance/rebelscout Slots: now `["Device","Modification","Crew"]`, before the sync `["Crew","Modification","Device","Device"]`
+- pilot rebelalliance/greensquadronpilot Slots: now `["Talent","Modification","Configuration"]`, before the sync `["Talent","Modification","Missile","Configuration"]`
+- pilot rebelalliance/thanekyrell Slots: now `["Talent","Astromech","Modification","Missile","Configuration"]`, before the sync `["Astromech","Modification","Torpedo","Configuration","Talent"]`
+- pilot scumandvillainy/jinatasecurityofficer Slots: now `["Astromech","Modification","Tech","Device","Turret","Torpedo"]`, before the sync `["Astromech","Modification","Device","Torpedo","Turret"]`
+- pilot scumandvillainy/torkilmux Slots: now `["Crew","Device","Illicit","Modification","Talent"]`, before the sync `["Crew","Illicit","Modification","Device"]`
+- pilot galacticempire/sienarspecialist Slots: now `["Turret","Modification","Gunner","Sensor"]`, before the sync `["Gunner","Turret","Missile","Missile","Sensor","Modification"]`
+- pilot galacticempire/nightbeast Slots: now `["Modification","Modification"]`, before the sync `["Modification"]`
+- pilot galacticempire/captainjonus Slots: now `["Talent","Torpedo","Missile","Device","Device","Modification","Gunner"]`, before the sync `["Torpedo","Missile","Device","Device","Modification","Talent"]`
+- pilot galacticempire/majorrhymer Slots: now `["Talent","Torpedo","Missile","Device","Modification","Gunner","Device"]`, before the sync `["Torpedo","Missile","Device","Device","Modification","Talent"]`
+- pilot galacticempire/tomaxbren Slots: now `["Talent","Missile","Device","Device","Modification","Gunner","Torpedo"]`, before the sync `["Torpedo","Missile","Device","Device","Modification","Talent"]`
+- pilot galacticempire/countdown Slots: now `["Device","Gunner","Modification"]`, before the sync `["Gunner","Device"]`
+- pilot resistance/bluesquadronrecruit Slots: now `["Talent","Tech","Modification"]`, before the sync `["Missile","Tech","Modification","Talent"]`
+- pilot firstorder/midnight Slots: now `["Talent","Modification","Modification","Tech","Sensor"]`, before the sync `["Sensor","Tech","Modification","Talent","Missile","Modification"]`
+- pilot firstorder/zetasquadronsurvivor Slots: now `["Sensor","Gunner","Modification","Talent","Missile"]`, before the sync `["Sensor","Gunner","Modification","Tech","Missile"]`
+- pilot firstorder/wrath Slots: now `["Talent","Tech","Tech","Configuration","Gunner","Modification","Missile"]`, before the sync `["Gunner","Tech","Tech","Modification","Configuration","Talent","Cannon"]`
+- pilot firstorder/redfuryzealot Slots: now `["Tech","Tech","Configuration","Gunner","Modification","Missile"]`, before the sync `["Gunner","Tech","Tech","Modification","Missile"]`
+- pilot separatistalliance/durge-separatistalliance Slots: now `["Talent","Cannon","Cannon","Illicit","Modification","Modification","Illicit","Title"]`, before the sync `["Cannon","Cannon","Illicit","Illicit","Modification","Modification","Talent"]`
+- pilot galacticrepublic/tucker Slots: now `["Talent","Missile","Modification","Modification"]`, before the sync `["Missile","Modification","Modification"]`
+- pilot galacticrepublic/bluesquadronprotector Slots: now `["Talent","Modification","Modification","Missile"]`, before the sync `["Missile","Missile","Modification","Modification","Talent"]`
+- pilot galacticrepublic/goldsquadrontrooper Slots: now `["Missile","Modification","Modification"]`, before the sync `["Talent","Missile","Modification","Modification"]`
+- pilot galacticrepublic/broadside Slots: now `["Talent","Turret","Astromech","Device","Modification","Gunner"]`, before the sync `["Astromech","Gunner","Modification","Device","Torpedo","Turret"]`
+- upgrade title/slavei-swz82 Restrictions: now `[{"factions":["scumandvillainy","separatistalliance"]},{"chassis":["firesprayclasspatrolcraft"]},{"character":["Boba Fett","Aurra Sing","Hondo Ohnaka","Zam Wesell","Jango Fett"]}]`, before the sync `[{"factions":["separatistalliance","scumandvillainy"]},{"chassis":["firesprayclasspatrolcraft"]}]`

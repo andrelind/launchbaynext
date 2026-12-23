@@ -139,7 +139,9 @@ export type Restrictions = {
   solitary?: boolean;
   initiative?: { min?: number; max?: number };
   stat?: { type: StatType; value: number };
+  limited?: boolean;
   'non-limited'?: boolean;
+  pilot?: string[];
   shipAbility?: string[];
 };
 
