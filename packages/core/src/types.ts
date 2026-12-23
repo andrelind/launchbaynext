@@ -135,6 +135,7 @@ export type Restrictions = {
   factions?: FactionKey[];
   sides?: Side[];
   keywords?: string[];
+  keywordsInSquad?: string[];
   solitary?: boolean;
   initiative?: { min?: number; max?: number };
   stat?: { type: StatType; value: number };

@@ -129,6 +129,9 @@ export const UpgradeComponent: FC<Props> = ({
       if (r.solitary) {
         res.push('Solitary');
       }
+      if (r.keywordsInSquad) {
+        res.push(`Squad including ${r.keywordsInSquad.join(', ')}`);
+      }
       if (r.stat) {
         res.push(
           <View style={tw`flex-row items-center`}>

@@ -44,6 +44,13 @@ export const getUpgradeCost = (cost: any) => {
   }
 };
 
+const hasKeyword = (ship: TShip, keywords: string[]) =>
+  keywords.some(
+    keyword =>
+      ship.pilot?.keywords?.includes(keyword) ||
+      slotKeys.some(key => ship.upgrades?.[key]?.some(upgrade => upgrade.keywords?.includes(keyword))),
+  );
+
 export const upgradesForSlot2 = (
   ship: TShip,
   slot: Slot,
@@ -216,6 +223,10 @@ export const upgradesForSlot2 = (
               });
             }
           });
+        }
+
+        if (res.keywordsInSquad && ships.some(s => hasKeyword(s, res.keywordsInSquad!))) {
+          found = true;
         }
 
         if (res.character) {
